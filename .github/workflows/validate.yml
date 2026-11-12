@@ -1,0 +1,35 @@
+name: Validate knowledge base
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: JSON formatting
+        run: python tools/format_json.py --check
+      - name: Schema, markdown and cross-reference validation (warnings fail the build)
+        run: python tools/validate.py --strict
+      - name: Manifest is up to date
+        run: python tools/build_manifest.py --check
+      - name: Rule tests
+        run: pytest -q
+      - name: Staleness report (informational)
+        run: python tools/validate.py --report-stale | grep '^NOTE' || true

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:patch",
+  "title": "Patch",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "patch"
+        },
+        "game_version": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "release_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "title": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+          }
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "entity_type": {
+                "$ref": "urn:wuwa-kb:common#/$defs/refType"
+              },
+              "entity_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "change_type": {
+                "enum": [
+                  "added",
+                  "changed",
+                  "removed",
+                  "fixed",
+                  "rebalanced",
+                  "announced"
+                ]
+              },
+              "summary": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "urn:wuwa-kb:common#/$defs/id"
+                }
+              }
+            },
+            "required": [
+              "entity_type",
+              "entity_id",
+              "change_type",
+              "summary"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "game_version",
+          "changes"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

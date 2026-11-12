@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:region",
+  "title": "Region",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "region"
+        },
+        "parent_region_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "description": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "points_of_interest": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "names": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              },
+              "poi_type": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "names"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "description"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

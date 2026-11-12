@@ -1,0 +1,63 @@
+name: Build and publish knowledge bundle
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "knowledge/**", "schemas/**", "sources/**", "knowledge.config.json", "manifest.json", "tools/**"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gate on validation
+        run: |
+          python tools/validate.py --strict
+          python tools/build_manifest.py --check
+      - name: Build RAG chunks and bundle
+        run: make bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wuwa-knowledge-bundle
+          path: |
+            dist/wuwa-knowledge-bundle.tar.gz
+            dist/rag/chunks.jsonl
+            dist/rag/chunks.meta.json
+            manifest.json
+          retention-days: 30
+
+  release:
+    # Tag pushes (e.g. v2026.11.12) create an immutable, versioned release for the consuming API to pin.
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: bundle
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: wuwa-knowledge-bundle
+          path: release
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            release/dist/wuwa-knowledge-bundle.tar.gz release/dist/rag/chunks.jsonl release/dist/rag/chunks.meta.json release/manifest.json \
+            --title "$GITHUB_REF_NAME" --generate-notes

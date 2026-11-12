@@ -1,0 +1,36 @@
+{
+  "manifest_version": "1.0",
+  "project": "wuwa-knowledge",
+  "game": "Wuthering Waves",
+  "tracked_game_version": null,
+  "knowledge_updated": null,
+  "schema_bundle_sha256": "e4e009138631a032be831ffe5fd11f9919ba10ca8efe0455077c2d68dc97f45d",
+  "counts": {
+    "total": 0,
+    "by_type": {},
+    "by_record_status": {},
+    "by_fact_class": {}
+  },
+  "files": [
+    {
+      "path": "data/taxonomy/element.json",
+      "kind": "taxonomy",
+      "id": "element",
+      "sha256": "f9e5864e7d6fdf6e147453e20bdb38b18ccb7175d7e041fb15832766588e0271",
+      "bytes": 758
+    },
+    {
+      "path": "data/taxonomy/weapon-type.json",
+      "kind": "taxonomy",
+      "id": "weapon-type",
+      "sha256": "0ded0ae0d68e0954e31377ac073aaa3a663b8cd610f2e13bcc754a187d31968e",
+      "bytes": 694
+    },
+    {
+      "path": "sources/sources.json",
+      "kind": "source_registry",
+      "sha256": "0a12ec538c8357746dadc64589fb0f9f9fbe9bc012eefac67bd0d29952a5c7f9",
+      "bytes": 47
+    }
+  ]
+}

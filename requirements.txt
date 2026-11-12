@@ -1,0 +1,4 @@
+jsonschema>=4.20,<5
+referencing>=0.30
+PyYAML>=6.0
+pytest>=8.0

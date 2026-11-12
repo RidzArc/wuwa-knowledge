@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:config",
+  "title": "Repository configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "game",
+    "default_language",
+    "languages",
+    "tracked_game_version",
+    "rag"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "game": {
+      "type": "string",
+      "minLength": 1
+    },
+    "default_language": {
+      "$ref": "urn:wuwa-kb:common#/$defs/langCode"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:wuwa-kb:common#/$defs/langCode"
+      },
+      "minItems": 1
+    },
+    "tracked_game_version": {
+      "anyOf": [
+        {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Latest game version the knowledge base is maintained against. null until set."
+    },
+    "rag": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "chunk_max_chars": {
+          "type": "integer",
+          "minimum": 400
+        },
+        "exclude_record_statuses": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/recordStatus"
+          }
+        }
+      },
+      "required": [
+        "chunk_max_chars",
+        "exclude_record_statuses"
+      ]
+    }
+  }
+}

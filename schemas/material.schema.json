@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:material",
+  "title": "Material",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "material"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rarity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "description": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "obtain_methods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "method": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_entity": {
+                "$ref": "urn:wuwa-kb:common#/$defs/entityRef"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "method"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "category"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

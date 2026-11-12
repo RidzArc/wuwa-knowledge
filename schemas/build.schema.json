@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:build",
+  "title": "Build",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "build"
+        },
+        "character_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "weapon_options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "weapon_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "priority": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "weapon_id"
+            ]
+          }
+        },
+        "echo_sets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sonata_effect_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "urn:wuwa-kb:common#/$defs/id"
+                },
+                "minItems": 1
+              },
+              "main_echo_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "cost_layout": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sonata_effect_ids"
+            ]
+          }
+        },
+        "stat_priority": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "rationale": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "character_id",
+          "rationale"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

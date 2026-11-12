@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "id": "REPLACE-with-kebab-case-id",
+  "entity_type": "character",
+  "names": { "en": "REPLACE" },
+  "record_status": "stub"
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:enemy",
+  "title": "Enemy",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "enemy"
+        },
+        "enemy_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "is_boss": {
+          "type": "boolean"
+        },
+        "weaknesses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "abilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "names": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              },
+              "description": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              }
+            },
+            "required": [
+              "names"
+            ]
+          }
+        },
+        "locations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "region_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "region_id"
+            ]
+          }
+        },
+        "drops": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "material_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "material_id"
+            ]
+          }
+        },
+        "echo_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "stats": {
+          "$ref": "urn:wuwa-kb:common#/$defs/stats"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "is_boss"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

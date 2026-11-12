@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:weapon",
+  "title": "Weapon",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "weapon"
+        },
+        "weapon_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rarity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "stats": {
+          "$ref": "urn:wuwa-kb:common#/$defs/stats"
+        },
+        "passive": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "names": {
+              "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+            },
+            "description": {
+              "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+            }
+          },
+          "required": [
+            "names"
+          ]
+        },
+        "signature_for": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "weapon_type",
+          "rarity"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:achievement",
+  "title": "Achievement",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "achievement"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "reward": {
+          "$ref": "urn:wuwa-kb:common#/$defs/qty"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "category",
+          "description"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "project": "wuwa-knowledge",
+  "game": "Wuthering Waves",
+  "default_language": "en",
+  "languages": [
+    "en"
+  ],
+  "tracked_game_version": null,
+  "rag": {
+    "chunk_max_chars": 1800,
+    "exclude_record_statuses": [
+      "stub",
+      "deprecated"
+    ]
+  }
+}

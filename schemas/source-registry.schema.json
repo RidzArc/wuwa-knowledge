@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:source-registry",
+  "title": "Source registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_type": {
+            "enum": [
+              "official_site",
+              "official_social",
+              "official_in_game",
+              "official_patch_notes",
+              "datamine",
+              "community_wiki",
+              "community_guide",
+              "community_tool",
+              "video",
+              "other"
+            ]
+          },
+          "default_fact_class": {
+            "$ref": "urn:wuwa-kb:common#/$defs/factClass"
+          },
+          "reliability_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "license_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "active",
+              "dead",
+              "retired"
+            ]
+          },
+          "added_at": {
+            "$ref": "urn:wuwa-kb:common#/$defs/date"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "source_type",
+          "default_fact_class",
+          "added_at"
+        ]
+      }
+    }
+  }
+}

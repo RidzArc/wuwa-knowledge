@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:document",
+  "title": "Markdown document front matter",
+  "type": "object",
+  "unevaluatedProperties": false,
+  "allOf": [
+    {
+      "properties": {
+        "schema_version": {
+          "const": "1.0"
+        },
+        "id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doc_type": {
+          "enum": [
+            "mechanic",
+            "guide",
+            "combat_guide",
+            "strategy",
+            "explainer",
+            "glossary",
+            "faq"
+          ]
+        },
+        "language": {
+          "$ref": "urn:wuwa-kb:common#/$defs/langCode"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400
+        },
+        "record_status": {
+          "$ref": "urn:wuwa-kb:common#/$defs/recordStatus"
+        },
+        "fact_class": {
+          "$ref": "urn:wuwa-kb:common#/$defs/factClass"
+        },
+        "applies_from": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "applies_to": {
+          "anyOf": [
+            {
+              "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_verified_version": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "last_verified_at": {
+          "$ref": "urn:wuwa-kb:common#/$defs/date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/sourceRef"
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/entityRef"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "title",
+        "doc_type",
+        "summary",
+        "record_status"
+      ]
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "fact_class",
+          "sources",
+          "last_verified_version",
+          "last_verified_at",
+          "applies_from"
+        ],
+        "properties": {
+          "sources": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

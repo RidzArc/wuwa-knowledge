@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:quest",
+  "title": "Quest",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "quest"
+        },
+        "quest_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/entityRef"
+          }
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/qty"
+          }
+        },
+        "walkthrough_doc": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "quest_type"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}
