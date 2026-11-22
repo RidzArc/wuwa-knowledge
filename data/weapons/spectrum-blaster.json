@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "spectrum-blaster",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Spectrum Blaster"
+  },
+  "summary": {
+    "en": "5-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Spectrum Blaster / Attendance Exemption Protocol (guides: Lynae)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/6b94b82c68eb83e1d3ad74847a44af79/04490ea39fc3c85aea74fc9dcf1ca20e.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "pistols",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Attendance Exemption Protocol"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Casting Intro Skill or dealing Basic Attack DMG to targets increases the wielder's Basic Attack DMG Bonus by (36%/45%/54%/63%/72%) for (4/4/4/4/4)s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by (8%/10%/12%/14%/16%) for (30/30/30/30/30)s, up to (3/3/3/3/3) stacks. Effects of the same name cannot be stacked."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "feather-edge",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Feather Edge"
+  },
+  "summary": {
+    "en": "4-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Feather Edge / Oath of Tide Hunters (guides: Aemeath)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/893504c031fc38e3d33c0aac7862239e/041c9962ec2333843126f3488dd90fa1.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Oath of Tide Hunters"
+    },
+    "description": {
+      "en": "Casting Resonance Liberation increases ATK by (7.2%/11.1%/15.1%/19%/23%) and grants (10.8%/16.7%/22.6%/28.6%/34.5%) Resonance Liberation DMG Bonus for (15/15/15/15/15)s."
+    }
+  }
+}

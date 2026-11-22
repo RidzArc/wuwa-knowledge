@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "flamewing-s-shadow",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Flamewing's Shadow"
+  },
+  "summary": {
+    "en": "Sonata Effect with piece-based bonuses from the Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.sonataSets (Flamewing's Shadow) in guides: Galbrena",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/15d54498227df4c02ecc74e4f065a7ec/75c168b671d4ce827fca23907d85f114.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 3,
+      "description": {
+        "en": "Dealing Echo Skill DMG increases Heavy Attack Crit. Rate by 20% for 6s. Dealing Heavy Attack DMG increases Echo Skill Crit. Rate by 20% for 6s. While both effects are active, gain 16% Fusion DMG Bonus."
+      }
+    }
+  ]
+}

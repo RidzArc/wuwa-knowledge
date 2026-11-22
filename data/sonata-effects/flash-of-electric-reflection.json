@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "flash-of-electric-reflection",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Flash of Electric Reflection"
+  },
+  "summary": {
+    "en": "Sonata Effect with piece-based bonuses from the Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.sonataSets (Flash of Electric Reflection) in guides: Rover: Electro",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/54923d0a0299b1b1cc566702fe83d5ba/878db57f016bde338e41fca2c358bbde.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 2,
+      "description": {
+        "en": "Electro DMG + 10%"
+      }
+    },
+    {
+      "pieces": 5,
+      "description": {
+        "en": "When the Resonator inflicts Electro Flare on enemies, they gain the following effects: Gain 10% Electro DMG Bonus for 15s. While this effect is active, casting Outro Skill grants the incoming Resonator 25% Electro DMG Bonus for 15s."
+      }
+    }
+  ]
+}

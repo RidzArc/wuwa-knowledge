@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "undying-flame",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Undying Flame"
+  },
+  "summary": {
+    "en": "4-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Undying Flame / Loyalty (guides: Chixia, Mortefi)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/6a48a41ff3cef2b98bbc03fed9fc385f.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "pistols",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Loyalty"
+    },
+    "description": {
+      "en": "When Intro Skill is cast, increases Resonance Skill DMG Bonus by (20%/25%/30%/35%/40%) for (15/15/15/15/15)s."
+    }
+  }
+}

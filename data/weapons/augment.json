@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "augment",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Augment"
+  },
+  "summary": {
+    "en": "4-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Augment / Forgiving Resilience (guides: Denia, Encore, Phrolova, Yinlin, Zhezhi)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/c41fd0e1390e1ae46b64a913946ee7a7.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Forgiving Resilience"
+    },
+    "description": {
+      "en": "Casting Resonance Liberation increases the wielder's ATK by (15%/23.25%/31.5%/39.75%/48%), lasting for (15/15/15/15/15)s."
+    }
+  }
+}

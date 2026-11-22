@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "static-mist",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Static Mist"
+  },
+  "summary": {
+    "en": "5-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Static Mist / Stormy Resolution (guides: Aalto, Carlotta, Chixia, Ciaccona, Galbrena, Lynae, Mortefi, Rebecca)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Static Mist / Stormy Symphony (guides: Lily)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/a1bccdbd9290f4edcb5e00d86df13430.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {
+    "/passive": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-guide-server"
+      ],
+      "note": "Guide entries disagree on the passive name. Selected the value appearing most often. Observed variants: 8 guide(s) for Aalto, Carlotta, Chixia, Ciaccona, Galbrena, Lynae, Mortefi, Rebecca: \"Stormy Resolution\" | 1 guide(s) for Lily: \"Stormy Symphony\". Flagged for manual review; no value was invented. Guide entries disagree on the passive description. Selected the value appearing most often. Observed variants: 8 guide(s) for Aalto, Carlotta, Chixia, Ciaccona, Galbrena, Lynae, Mortefi, Rebecca: \"Increases Energy Regen by (12.8%/16%/19.2%/22.4%/25.6%). Incoming Resonator's ATK is increased by (10%/12.5%/15%/17.5%/20%) for (14/14/14/14/14)s, stackable for up to (1/1/1/1/1) times after the wielder casts Outro Skill.\" | 1 guide(s) for Lily: \"Increases Energy Regen by (12.8%/16%/19.2%/22.4%/25.6%). When Outro Skill is released, increases the incoming Resonator's ATK by (10%/12.5%/15%/17.5%/20%) for 14s.\". Flagged for manual review; no value was invented."
+    }
+  },
+  "weapon_type": "pistols",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Stormy Resolution"
+    },
+    "description": {
+      "en": "Increases Energy Regen by (12.8%/16%/19.2%/22.4%/25.6%). Incoming Resonator's ATK is increased by (10%/12.5%/15%/17.5%/20%) for (14/14/14/14/14)s, stackable for up to (1/1/1/1/1) times after the wielder casts Outro Skill."
+    }
+  }
+}

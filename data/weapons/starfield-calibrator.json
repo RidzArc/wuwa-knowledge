@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "starfield-calibrator",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Starfield Calibrator"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Starfield Calibrator / Definite Solution (guides: Mornye)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/97ce591b46df96187200305bb0b1174c/0030e6cac2b757c2335c99961a2024aa.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Definite Solution"
+    },
+    "description": {
+      "en": "Increases DEF by (16%/20%/24%/28%/32%). Casting Resonance Skill restores (8/10/12/14/16) points of Concerto Energy. This effect can be triggered (1/1/1/1/1) {Cus:Sap,S=time P=times SapTag=3} every (20/20/20/20/20)s. When the wielder heals Resonators, increases Crit. DMG of all nearby Resonators in the team by (20%/25%/30%/35%/40%) for (4/4/4/4/4)s. Effects of the same name cannot be stacked."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "emerald-of-genesis",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Emerald of Genesis"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Emerald of Genesis / Stormy Resolution (guides: Aemeath, Brant, Camellya, Changli, Danjin, Hiyuki, Qingxiao, Qiuyuan, Rover: Aero, Rover: Electro, Rover: Havoc, Sanhua, Suoming, Yangyang, Yangyang: Xuanling)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/c57dd8a05bb1b1ebafa80d13d2584ec6.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Stormy Resolution"
+    },
+    "description": {
+      "en": "Increases Energy Regen by (12.8%/16%/19.2%/22.4%/25.6%). When Resonance Skill is cast, increases ATK by (6%/7.5%/9%/10.5%/12%), stacking up to (2/2/2/2/2) time(s). This effect lasts for (10/10/10/10/10)s."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "spectral-trigger",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Spectral Trigger"
+  },
+  "summary": {
+    "en": "5-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Spectral Trigger / Sunken Dream (guides: Lucy)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/57c7a21dc61541f5d6fae771d97cc19f/2dc17b2d535b3cf8db0784a1acaa126a.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "pistols",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Sunken Dream"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Casting Resonance Skill grants (20%/25%/30%/35%/40%) Spectro DMG Bonus to the wielder for (14/14/14/14/14)s, stacking up to (2/2/2/2/2) times. Inflicting Hack - Shifting grants (30%/37.5%/45%/52.5%/60%) Heavy Attack DMG Amplification to the wielder for (14/14/14/14/14)s, during which Heavy Attack DMG ignores (10/12.5/15/17.5/20)% of the target's DEF."
+    }
+  }
+}

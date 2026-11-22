@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "jinzhou-keeper",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Jinzhou Keeper"
+  },
+  "summary": {
+    "en": "4-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Jinzhou Keeper / Guardian (guides: Yinlin)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/f9fe8adf4f88be4d68ce0926d3d049c3.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Guardian"
+    },
+    "description": {
+      "en": "Casting Intro Skill increases the wielder's ATK by (8%/10%/12%/14%/16%) and HP by (10%/12.5%/15%/17.5%/20%), lasting for (15/15/15/15/15)s."
+    }
+  }
+}

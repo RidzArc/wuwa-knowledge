@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "thunderflare-dominion",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Thunderflare Dominion"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Thunderflare Dominion / Thunderblaze Eminence (guides: Augusta, Jingran)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/893504c031fc38e3d33c0aac7862239e/c1897c17d6152065ce8b2be1eeb6fc6f.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Thunderblaze Eminence"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by (20%/25%/30%/35%/40%) for (15/15/15/15/15)s. Obtaining Shield allows Heavy Attack DMG to ignore (7.2%/8.4%/9.6%/10.8%/12%) of the target's DEF for (7/7/7/7/7)s, stacking up to (5/5/5/5/5) times. This effect is triggered once every 0.5s"
+    }
+  }
+}

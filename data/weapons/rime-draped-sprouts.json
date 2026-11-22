@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "rime-draped-sprouts",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Rime-Draped Sprouts"
+  },
+  "summary": {
+    "en": "5-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Rime-Draped Sprouts / Panorama (guides: Cantarella, Phoebe, Zhezhi)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/c2c23ae05a96e29b6730902c2ab0d353.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Panorama"
+    },
+    "description": {
+      "en": "Increase ATK by (12%/15%/18%/21%/24%). While the wielder is on the field, using Resonance Skill grants (12%/15%/18%/21%/24%) Basic Attack DMG Bonus, stacking up to (3/3/3/3/3) times for (6/6/6/6/6)s. At (3/3/3/3/3) stacks or above, casting Outro Skill consumes all stacks of this effect and grants the wielder (52%/65%/78%/91%/104%) Basic Attack DMG Bonus for (27/27/27/27/27)s, effective when the wielder is off the field."
+    }
+  }
+}
