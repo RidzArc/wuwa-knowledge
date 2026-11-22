@@ -37,6 +37,47 @@
             "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
           }
         },
+        "artwork": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Official artwork references from the Kuro guide CDN. URLs only; images are never rehosted.",
+          "properties": {
+            "splash_art": {
+              "type": "string",
+              "format": "uri"
+            },
+            "card_portrait": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "combat_combo": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText",
+          "description": "Official suggested combat sequence from the in-game guide (e.g. Intro > Skill > Liberation > Outro)."
+        },
+        "sequence_nodes": {
+          "type": "array",
+          "description": "In-game Resonance Chain (sequence node) descriptions, S1 through S6.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "node": {
+                "type": "string",
+                "pattern": "^S[1-6]$"
+              },
+              "description": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              }
+            },
+            "required": [
+              "node",
+              "description"
+            ]
+          },
+          "uniqueItems": true
+        },
         "skills": {
           "type": "array",
           "items": {
