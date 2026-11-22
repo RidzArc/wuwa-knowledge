@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "shorekeeper-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Shorekeeper — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Shorekeeper from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1505 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "shorekeeper",
+  "weapon_options": [
+    {
+      "weapon_id": "variation",
+      "priority": 1
+    },
+    {
+      "weapon_id": "stellar-symphony",
+      "priority": 2
+    },
+    {
+      "weapon_id": "call-of-the-abyss",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "rejuvenating-glow"
+      ],
+      "main_echo_id": "fallacy-of-no-return",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen (Until 250)",
+    "HP%",
+    "FLAT HP (Crit. DMG only for Damage focused builds)\nHer 4 Cost determines her Energy requirements. Since her inherent skill gives her 10% Energy regen in her liberation and The Fallacy of no Return another 10% so she can be built with 230% Energy regen instead of 250%\nC4 Hp = Balanced healing + damage Crit Damage = More Damage Healing Bonus = Pure Heal\nC3 2x Energy regen or Energy regen + hp for more healing (only if Er overcap 250+) or Energy regen + Spectro for more Dmg"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Shorekeeper, Variation is rated best-in-slot; alternatives: Stellar Symphony, Call of the Abyss. Recommended Echo: Fallacy of No Return with Rejuvenating Glow (4-3-3-1-1)."
+  }
+}

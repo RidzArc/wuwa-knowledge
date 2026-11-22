@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "tragicomedy",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Tragicomedy"
+  },
+  "summary": {
+    "en": "5-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Tragicomedy / Fool's Warble (guides: Roccia, Xiangli Yao, Zani)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/20d6e756eb1fee8a07e84d8a9aa2e909.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Fool's Warble"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by (48%/60%/72%/84%/96%) for (3/3/3/3/3)s."
+    }
+  }
+}

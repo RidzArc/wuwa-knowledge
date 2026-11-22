@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "glint-of-clouds",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Glint of Clouds"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Glint of Clouds / Evil's Scourge (guides: Qingxiao)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/0f5a89b31fd000c8e600140f92d10e4d/03f7877b8e05bfc02c7d5fce3eea1a0f.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Evil's Scourge"
+    },
+    "description": {
+      "en": "ATK is increased by (12%/15%/18%/21%/24%). Inflicting Tune Strain - Shifting grants (11.2%/14%/16.8%/19.6%/22.4%) Aero DMG Bonus for (2/2/2/2/2)s, stacking up to (5/5/5/5/5) times. This effect can be triggered once every (0.5/0.5/0.5/0.5/0.5)s. Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to (30/30/30/30/30)s.\n- Aero DMG ignores (10%/12.5%/15%/17.5%/20%) of the target's DEF during this effect."
+    }
+  }
+}

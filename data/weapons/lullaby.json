@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "lullaby",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Lullaby"
+  },
+  "summary": {
+    "en": "5-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "3.8",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Lullaby / Floral Symphony (guides: Lily)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/6b94b82c68eb83e1d3ad74847a44af79/04490ea39fc3c85aea74fc9dcf1ca20e.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
+      "locator": "Version 3.8 — New 5-star weapon: Lullaby (Pistols), Lily's signature weapon",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro patch notes; verifies the debut version."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Official Kuro patch notes verify the debut version 3.8."
+    }
+  },
+  "weapon_type": "pistols",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Floral Symphony"
+    },
+    "description": {
+      "en": "Increase ATK by (12%/15%/18%/21%/24%). When dealing Basic Attack or Resonance Skill DMG, increases Spectro DMG Bonus by (10%/12.5%/15%/17.5%/20%) for 14s. When Concerto Energy is consumed, grants all team members (15%/18.75%/22.5%/26.25%/30%) Spectro DMG Amplification for 15s."
+    }
+  }
+}

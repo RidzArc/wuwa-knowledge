@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "moongazer-s-sigil",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Moongazer's Sigil"
+  },
+  "summary": {
+    "en": "5-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Moongazer's Sigil / Plenilune Radiance (guides: Iuno)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/893504c031fc38e3d33c0aac7862239e/04ed052e293f4a30f8272dd326d1afdb.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Plenilune Radiance"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by (20%/25%/30%/35%/40%) for (15/15/15/15/15)s. Obtaining Shield allows Resonance Liberation DMG to ignore (7.2%/8.4%/9.6%/10.8%/12.0%) of the target's DEF for (7/7/7/7/7)s, stacking up to (5/5/5/5/5) times. This effect is triggered once every (0.5/0.5/0.5/0.5/0.5)s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for (3/3/3/3/3)s."
+    }
+  }
+}

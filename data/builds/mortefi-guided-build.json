@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "mortefi-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Mortefi — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Mortefi from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1204 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "mortefi",
+  "weapon_options": [
+    {
+      "weapon_id": "static-mist",
+      "priority": 1
+    },
+    {
+      "weapon_id": "cadenza",
+      "priority": 2
+    },
+    {
+      "weapon_id": "undying-flame",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "moonlit-clouds"
+      ],
+      "main_echo_id": "impermanence-heron",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen",
+    "Crit. Rate/Crit. DMG",
+    "ATK%"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Mortefi, Static Mist is rated best-in-slot; alternatives: Cadenza, Undying Flame. Recommended Echo: Impermanence Heron with Moonlit Clouds (4-3-3-1-1)."
+  }
+}

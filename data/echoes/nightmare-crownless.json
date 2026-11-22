@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "nightmare-crownless",
+  "entity_type": "echo",
+  "names": {
+    "en": "Nightmare: Crownless"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.skill (Nightmare: Crownless) in guides: Camellya, Cantarella, Danjin",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/526f4dcd93bf086e215372c967ae67b5/ce1f2d7954dcddf9e4e16eb2b5ffcf10.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Nightmare: Crownless"
+    },
+    "description": {
+      "en": "Transform into Nightmare: Crownless and attack enemies in front, dealing 264.60% Havoc DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nThis skill has 3 initial charges, replenished once every 12s, max 3 charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by 20.00%. This effect lasts for 2s and does not stack.\n\nCD: 12s."
+    },
+    "cooldown_seconds": 12
+  }
+}

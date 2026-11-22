@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "thousand-puppet-pavilion",
+  "entity_type": "echo",
+  "names": {
+    "en": "Thousand-Puppet Pavilion"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.skill (Thousand-Puppet Pavilion) in guides: Yangyang: Xuanling",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/01df3b8679baec0ef6c69d49152d3c91/65ef1dcbfed1327b010b48ed74d92d96.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Thousand-Puppet Pavilion"
+    },
+    "description": {
+      "en": "Use Echo Skill to attack nearby enemies, dealing 109.44% Havoc DMG and summoning 4 Blades of Thousand Memories that last 15s.\n\nWhile Blades of Thousand Memories last, when the Resonator inflicts Havoc Bane, consume 1 Blade of Thousand Memories to deal 41.04% Havoc DMG once to the target. This effect can be triggered once every 1s.\n\nResonators with this Echo equipped in the main slot gain 12.00% Havoc DMG and 12.00% Heavy Attack DMG.\n\nCD: 20s"
+    },
+    "cooldown_seconds": 20
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "amity-accord",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Amity Accord"
+  },
+  "summary": {
+    "en": "4-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Amity Accord / Camaraderie (guides: Yuanwu)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/6e7673dcc94fb6b4435feb766505f446.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Camaraderie"
+    },
+    "description": {
+      "en": "When Intro Skill is cast, increases Resonance Liberation DMG Bonus by (20%/25%/30%/35%/40%), lasting for (15/15/15/15/15)s."
+    }
+  }
+}

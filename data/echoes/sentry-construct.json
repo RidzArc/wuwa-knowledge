@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "sentry-construct",
+  "entity_type": "echo",
+  "names": {
+    "en": "Sentry Construct"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.skill (Sentry Construct) in guides: Carlotta",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/526f4dcd93bf086e215372c967ae67b5/381a49f5bba1c253180192c8f8472512.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Sentry Construct"
+    },
+    "description": {
+      "en": "Transform into Sentry Construct and attack enemies in front, dealing 405.00% Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it charges the Strike Capacitor.\n\nOnce Strike Capacitor is at max level, the Echo Skill cooldown will be reset. Use Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing 405.00% Glacio DMG and freezing the target.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+    },
+    "cooldown_seconds": 25
+  }
+}

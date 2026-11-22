@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "luminous-hymn",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Luminous Hymn"
+  },
+  "summary": {
+    "en": "5-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Luminous Hymn / Homebuilder's Anthem (guides: Phoebe)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/378c30a08a77ad2661964608aa7bbfa1.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Homebuilder's Anthem"
+    },
+    "description": {
+      "en": "Increase ATK by (12%/15%/18%/21%/24%). Dealing DMG to targets with Spectro Frazzle grants the wielder (14%/17.5%/21%/24.5%/28%) Basic Attack DMG Bonus and (14%/17.5%/21%/24.5%/28%) Heavy Attack DMG Bonus, stacking up to (3/3/3/3/3) {Cus:Sap,S=time P=times SapTag=2} for (6/6/6/6/6)s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by (30%/37.5%/45%/52.5%/60%) for (30/30/30/30/30)s. Effects of the same name cannot be stacked."
+    }
+  }
+}

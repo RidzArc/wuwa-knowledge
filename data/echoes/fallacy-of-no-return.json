@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "fallacy-of-no-return",
+  "entity_type": "echo",
+  "names": {
+    "en": "Fallacy of No Return"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.skill (Fallacy of No Return) in guides: Buling, Rover: Aero, Shorekeeper, Youhu",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/526f4dcd93bf086e215372c967ae67b5/d908f5ddd741a499100fe82a8e54a021.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Fallacy of No Return"
+    },
+    "description": {
+      "en": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to 15.86% of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to 1.58% of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to 19.82% of max HP.\n\nCD: 20s"
+    },
+    "cooldown_seconds": 20
+  }
+}

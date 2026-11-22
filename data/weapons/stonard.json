@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "stonard",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Stonard"
+  },
+  "summary": {
+    "en": "4-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Stonard / Wallbreaker (guides: Jianxin, Lingyang, Roccia, Xiangli Yao, Yuanwu)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/e8eda79a9f0821eefe771629893f3ebf.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Wallbreaker"
+    },
+    "description": {
+      "en": "Casting Resonance Skill increases the wielder's Resonance Liberation DMG Bonus by (18%/27%/36%/45%/54%), lasting for (15/15/15/15/15)s."
+    }
+  }
+}

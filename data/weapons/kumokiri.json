@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "kumokiri",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Kumokiri"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Kumokiri / Thread of Fate (guides: Chisa)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/fe547baef11ea31381ec0383ea35315a/d8265f01d2200cb991d13859a51e9327.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Thread of Fate"
+    },
+    "description": {
+      "en": "ATK is increased by (12%/15%/18%/21%/24%). When the wielder casts Intro Skill or inflicts Negative Statuses, they gain (8%/10%/12%/14%/16%) Resonance Liberation DMG Bonus, stacking up to (3/3/3/3/3) times for (15/15/15/15/15)s.\nAt max stacks, when Resonators in the team inflict Negative Statuses, they gain (24%/30%/36%/42%/48%) All-Attribute DMG Bonus for (15/15/15/15/15)s. Effects of the same name cannot be stacked."
+    }
+  }
+}

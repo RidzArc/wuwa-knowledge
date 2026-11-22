@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "blazing-brilliance",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Blazing Brilliance"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Blazing Brilliance / Crimson Phoenix (guides: Changli, Rover: Aero, Rover: Electro, Rover: Havoc, Sanhua)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/5c55ba3c1d477731d683752375c8c22f.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/996",
+      "locator": "Version 1.1 — New weapons: Blazing Brilliance (Sword)",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro patch notes; verifies the debut version."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Official Kuro patch notes verify the debut version 1.1."
+    }
+  },
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Crimson Phoenix"
+    },
+    "description": {
+      "en": "ATK increased by (12%/15%/18%/21%/24%). The wielder gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives (4%/5%/6%/7%/8%) additional Resonance Skill DMG Bonus for up to 14 stacks. After reaching the max stacks, all stacks will be removed in (12/12/12/12/12)s."
+    }
+  }
+}

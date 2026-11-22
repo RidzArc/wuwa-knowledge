@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "crown-of-valor",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Crown of Valor"
+  },
+  "summary": {
+    "en": "Sonata Effect with piece-based bonuses from the Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.sonataSets (Crown of Valor) in guides: Augusta, Iuno",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/27fa8ae088d8e1aeddf39920a8fb92a4/079f4fb55b755f6f198bee97d7c95390.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 3,
+      "description": {
+        "en": "Upon gaining a Shield, increase the Resonator's ATK by 6% and Crit. DMG by 4% for 4s. This effect can be triggered once every 0.5s and stacks up to 5 times."
+      }
+    }
+  ]
+}

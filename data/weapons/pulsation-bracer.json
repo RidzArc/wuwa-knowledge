@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "pulsation-bracer",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Pulsation Bracer"
+  },
+  "summary": {
+    "en": "5-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Pulsation Bracer / Barrier Breacher (guides: Luuk Herssen)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/6b94b82c68eb83e1d3ad74847a44af79/2c54b94e0580bb0bd59b16bb777accfb.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Barrier Breacher"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). Dealing damage to targets under Tune Strain - Interfered grants (6%/6.7%/7.5%/8.2%/9%) Basic Attack DMG Bonus for (3/3/3/3/3)s, stacking up to (4/4/4/4/4) times. This effect can be triggered <SapTag=5>(1/1/1/1/1)</SapTag> {Cus:Sap,S=time P=times SapTag=5} every (0.5/0.5/0.5/0.5/0.5)s. Retriggering the effect resets its duration."
+    }
+  }
+}

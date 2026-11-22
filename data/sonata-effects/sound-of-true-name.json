@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "sound-of-true-name",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Sound of True Name"
+  },
+  "summary": {
+    "en": "Sonata Effect with piece-based bonuses from the Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.sonataSets (Sound of True Name) in guides: Sigrika",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/f48a4af5f273b532924f63a55d6944d1/5004a2bbca35d7d745207c2f34e2b909.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 2,
+      "description": {
+        "en": "Aero DMG + 10%"
+      }
+    },
+    {
+      "pieces": 5,
+      "description": {
+        "en": "Dealing Echo Skill DMG to enemies increases the Resonator's Echo Skill Crit. Rate by 20%, and grants 15% Aero DMG Bonus for 5s."
+      }
+    }
+  ]
+}

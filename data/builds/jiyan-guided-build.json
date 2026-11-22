@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "jiyan-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Jiyan — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Jiyan from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1404 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "jiyan",
+  "weapon_options": [
+    {
+      "weapon_id": "verdant-summit",
+      "priority": 1
+    },
+    {
+      "weapon_id": "lustrous-razor",
+      "priority": 2
+    },
+    {
+      "weapon_id": "autumntrace",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "sierra-gale"
+      ],
+      "main_echo_id": "feilian-beringal",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Crit. Rate/Crit. DMG",
+    "ATK%",
+    "Heavy Attack DMG Bonus",
+    "Energy Regen"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Jiyan, Verdant Summit is rated best-in-slot; alternatives: Lustrous Razor, Autumntrace. Recommended Echo: Feilian Beringal with Sierra Gale (4-3-3-1-1)."
+  }
+}

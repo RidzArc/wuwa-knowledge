@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "forged-dwarf-star",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Forged Dwarf Star"
+  },
+  "summary": {
+    "en": "5-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Forged Dwarf Star / Dissolution (guides: Denia)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/3f141be1af2fda93b4da99e79c169fa7/67fbad3fe22db9ff5a338a19227c8282.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Dissolution"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). After the wielder inflicts Fusion Burst or Tune Strain - Shifting on the target, their Resonance Liberation DMG Bonus is increased by (36%/45%/54%/63%/72%) for (5/5/5/5/5)s. While this effect lasts, after Resonators in the team inflict Fusion Burst or Tune Strain - Shifting, their ATK is increased by (24%/30%/36%/42%/48%) for (15/15/15/15/15)s. Effects of the same name cannot be stacked."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "ciaccona-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Ciaccona — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Ciaccona from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1407 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "ciaccona",
+  "weapon_options": [
+    {
+      "weapon_id": "woodland-aria",
+      "priority": 1
+    },
+    {
+      "weapon_id": "static-mist",
+      "priority": 2
+    },
+    {
+      "weapon_id": "romance-in-farewell",
+      "priority": 3
+    },
+    {
+      "weapon_id": "relativistic-jet",
+      "priority": 4
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "gusts-of-welkin"
+      ],
+      "main_echo_id": "reminiscence-fleurdelys",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Crit. Rate/Crit. DMG",
+    "ATK%",
+    "Resonance Liberation DMG Bonus",
+    "Energy Regen"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Ciaccona, Woodland Aria is rated best-in-slot; alternatives: Static Mist, Romance in Farewell, Relativistic Jet. Recommended Echo: Reminiscence: Fleurdelys with Gusts of Welkin (4-3-3-1-1)."
+  }
+}

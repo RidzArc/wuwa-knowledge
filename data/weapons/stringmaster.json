@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "stringmaster",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Stringmaster"
+  },
+  "summary": {
+    "en": "5-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Stringmaster / Electric Amplification (guides: Buling, Cantarella, Denia, Encore, Hsin, Lucilla, Phoebe, Phrolova, Yinlin, Zhezhi)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/f393e95a01ba94d084822996d25c5fa4.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Electric Amplification"
+    },
+    "description": {
+      "en": "Grants (12%/15%/18%/21%/24%) Attribute DMG Bonus. When dealing Resonance Skill DMG, increases ATK by (12%/15%/18%/21%/24%), stacking up to (2/2/2/2/2) times. This effect lasts for (5/5/5/5/5)s. When the wielder is not on the field, increases their ATK by an additional (12%/15%/18%/21%/24%)."
+    }
+  }
+}

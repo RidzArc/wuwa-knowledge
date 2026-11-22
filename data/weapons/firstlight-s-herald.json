@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "firstlight-s-herald",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Firstlight's Herald"
+  },
+  "summary": {
+    "en": "5-star Rectifier weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Firstlight's Herald / Spring Wreath (guides: Suisui)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/acd90e7d0fcc4a40b815bb6d6787ed13/9d07112dee5498e579842a5656cb44aa.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "rectifier",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Spring Wreath"
+    },
+    "description": {
+      "en": "Increases Max HP by (12%/15%/18%/21%/24%). Casting Resonance Liberation restores (8/10/12/14/16) points of Concerto Energy, triggered once every 20s. Inflicting Glacio Chafe grants Snow Taint for 6s. Applying healing grants Ripples for 6s. If the wielder has done both while on the field, the next Outro Skill grants both effects for 6s. When the wielder has both Snow Taint and Ripples, the ATK of all nearby Resonators in the team is increased by (20%/25%/30%/35%/40%). Effects of the same name do not stack."
+    }
+  }
+}

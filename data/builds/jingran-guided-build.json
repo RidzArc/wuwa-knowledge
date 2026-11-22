@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "jingran-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Jingran — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Jingran from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1212 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "jingran",
+  "weapon_options": [
+    {
+      "weapon_id": "thousandfold-deliverance",
+      "priority": 1
+    },
+    {
+      "weapon_id": "thunderflare-dominion",
+      "priority": 2
+    },
+    {
+      "weapon_id": "verdant-summit",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "lamp-of-nether-road"
+      ],
+      "main_echo_id": "myriad-snare-rustfire-chassis",
+      "cost_layout": "4-4-1-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen",
+    "= 118%",
+    "Crit DMG / Crit Rate",
+    "HP",
+    "Heavy Attack Bonus"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Jingran, Thousandfold Deliverance is rated best-in-slot; alternatives: Thunderflare Dominion, Verdant Summit. Recommended Echo: Myriad Snare: Rustfire Chassis with Lamp of Nether Road (4-4-1-1-1)."
+  }
+}

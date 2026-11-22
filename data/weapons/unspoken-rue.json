@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "unspoken-rue",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Unspoken Rue"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Unspoken Rue / Locked Thunder, Trapped Rain (guides: Suoming)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/12ca6159bb0fd2af924a94d26db3cebb/9b6170b1c831d07bf110e6a4ea3c92e3.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Locked Thunder, Trapped Rain"
+    },
+    "description": {
+      "en": "ATK is increased by (12%/15%/18%/21%/24%). When the wielder gains Unison while not already having it, they gain (30%/37.5%/45%/52.5%/60%) Electro DMG Bonus for (30/30/30/30/30)s.\nWhen the wielder gains Unison while not already having it, they remove Yearning Mind and grant all Resonators in the team the Binding Mind effect, granting (24%/30%/36%/42%/48%) Electro DMG Bonus for (30/30/30/30/30)s. Effects with the same name cannot stack.\nWhen the wielder consumes fewer than (100/100/100/100/100) points of Concerto Energy, they remove Binding Mind from all Resonators on the team and gain the Yearning Mind effect, additionally gaining (40%/50%/60%/70%/80%) Electro DMG Bonus for (14/14/14/14/14)s. Switching to another Resonator ends this effect early."
+    }
+  }
+}

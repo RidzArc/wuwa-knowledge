@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "zani-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Zani — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Zani from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1507 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "zani",
+  "weapon_options": [
+    {
+      "weapon_id": "blazing-justice",
+      "priority": 1
+    },
+    {
+      "weapon_id": "tragicomedy",
+      "priority": 2
+    },
+    {
+      "weapon_id": "legend-of-drunken-hero",
+      "priority": 3
+    },
+    {
+      "weapon_id": "celestial-spiral",
+      "priority": 4
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "eternal-radiance"
+      ],
+      "main_echo_id": "capitaneus",
+      "cost_layout": "3-4-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Crit. Rate/Crit. DMG",
+    "ATK%",
+    "Heavy Attack DMG Bonus",
+    "Energy Regen"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Zani, Blazing Justice is rated best-in-slot; alternatives: Tragicomedy, Legend of Drunken Hero, Celestial Spiral. Recommended Echo: Capitaneus with Eternal Radiance (3-4-3-1-1)."
+  }
+}

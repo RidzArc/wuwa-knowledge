@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "iuno-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Iuno — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Iuno from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1410 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "iuno",
+  "weapon_options": [
+    {
+      "weapon_id": "moongazer-s-sigil",
+      "priority": 1
+    },
+    {
+      "weapon_id": "verity-s-handle",
+      "priority": 2
+    },
+    {
+      "weapon_id": "aether-strike",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "crown-of-valor",
+        "sierra-gale"
+      ],
+      "main_echo_id": "lady-of-the-sea",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen （Before 120%）",
+    "Crit Rate / DMG &nbsp;",
+    "ATK",
+    "Resonance Liberation DMG"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Iuno, Moongazer's Sigil is rated best-in-slot; alternatives: Verity's Handle, Aether Strike. Recommended Echo: Lady of the Sea with Crown of Valor, Sierra Gale (4-3-3-1-1)."
+  }
+}
