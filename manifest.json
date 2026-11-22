@@ -2,19 +2,20 @@
   "manifest_version": "1.0",
   "project": "wuwa-knowledge",
   "game": "Wuthering Waves",
-  "tracked_game_version": null,
+  "tracked_game_version": "3.8",
   "knowledge_updated": "2026-11-23",
   "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
-    "total": 1,
+    "total": 3,
     "by_type": {
-      "character": 1
+      "character": 1,
+      "patch": 2
     },
     "by_record_status": {
-      "verified": 1
+      "verified": 3
     },
     "by_fact_class": {
-      "official": 1
+      "official": 3
     }
   },
   "files": [
@@ -30,6 +31,32 @@
       "last_verified_at": "2026-11-23",
       "sha256": "fb8f56738a01c30e23030c6a23f3f43fe9eb404ebd0e620eeda735fa3044479b",
       "bytes": 7332
+    },
+    {
+      "path": "data/patches/patch-1-1.json",
+      "kind": "entity",
+      "type": "patch",
+      "id": "patch-1-1",
+      "record_status": "verified",
+      "fact_class": "official",
+      "introduced_in": "1.1",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "e03385460e8a75d9ef0ae94a0cee473f2aec6fa2501fa2a617e7b316a1d8881c",
+      "bytes": 1980
+    },
+    {
+      "path": "data/patches/patch-3-8.json",
+      "kind": "entity",
+      "type": "patch",
+      "id": "patch-3-8",
+      "record_status": "verified",
+      "fact_class": "official",
+      "introduced_in": "3.8",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "d1c1fcd6a26dd634825e8eb3d1195c2aaa6ee03a09dc8f3f2bb3feaf8cd820b1",
+      "bytes": 2712
     },
     {
       "path": "data/taxonomy/element.json",
