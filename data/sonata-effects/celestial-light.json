@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "celestial-light",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Celestial Light"
+  },
+  "summary": {
+    "en": "Sonata Effect with Spectro DMG bonuses for its 2-piece and 5-piece sets."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1304 — echo.sonataSets (Celestial Light, 2-piece and 5-piece)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL referenced by the guide server",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 2,
+      "description": {
+        "en": "Spectro DMG + 10%."
+      }
+    },
+    {
+      "pieces": 5,
+      "description": {
+        "en": "Spectro DMG + 30% for 15s after releasing Intro Skill."
+      }
+    }
+  ]
+}
