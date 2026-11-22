@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-1-3",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 1.3"
+  },
+  "summary": {
+    "en": "Version 1.3 of Wuthering Waves. Debut Resonators listed by SenseOS: The Shorekeeper, Youhu."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.3",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "1.3",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: The Shorekeeper, Youhu."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "shorekeeper",
+      "change_type": "added",
+      "summary": {
+        "en": "The Shorekeeper debuted in Version 1.3."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "youhu",
+      "change_type": "added",
+      "summary": {
+        "en": "Youhu debuted in Version 1.3."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 1.3",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

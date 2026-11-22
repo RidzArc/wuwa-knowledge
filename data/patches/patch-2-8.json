@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-2-8",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 2.8"
+  },
+  "summary": {
+    "en": "Version 2.8 of Wuthering Waves. Debut Resonators listed by SenseOS: Buling, Chisa."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.8",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "2.8",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Buling, Chisa."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "buling",
+      "change_type": "added",
+      "summary": {
+        "en": "Buling debuted in Version 2.8."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "chisa",
+      "change_type": "added",
+      "summary": {
+        "en": "Chisa debuted in Version 2.8."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 2.8",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

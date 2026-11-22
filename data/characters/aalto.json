@@ -8,8 +8,9 @@
   "summary": {
     "en": "Aalto is a 4-star Aero Pistols Resonator in Wuthering Waves."
   },
-  "record_status": "draft",
+  "record_status": "verified",
   "fact_class": "official",
+  "introduced_in": "1.0",
   "last_verified_version": "3.8",
   "last_verified_at": "2026-11-23",
   "sources": [
@@ -17,15 +18,31 @@
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1403 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
       "retrieved_at": "2026-11-23",
-      "note": "Generated from the app's bundled export of Kuro's official guide data. Not yet individually reviewed; debut version omitted until sourced."
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
     },
     {
       "source_id": "kuro-guide-res-cdn",
       "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1403",
       "retrieved_at": "2026-11-23",
       "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Aalto — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
     }
   ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  },
   "rarity": 4,
   "element": "aero",
   "weapon_type": "pistols",

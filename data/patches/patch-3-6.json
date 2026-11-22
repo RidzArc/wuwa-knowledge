@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-3-6",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 3.6"
+  },
+  "summary": {
+    "en": "Version 3.6 of Wuthering Waves. Debut Resonators listed by SenseOS: Jingran, Qingxiao."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "3.6",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Jingran, Qingxiao."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "jingran",
+      "change_type": "added",
+      "summary": {
+        "en": "Jingran debuted in Version 3.6."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "qingxiao",
+      "change_type": "added",
+      "summary": {
+        "en": "Qingxiao debuted in Version 3.6."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 3.6",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

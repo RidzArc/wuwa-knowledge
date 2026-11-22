@@ -72,6 +72,18 @@
       "license_note": "Community-maintained dataset. Summarise with attribution.",
       "status": "active",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "senseos-wuwa",
+      "title": "SenseOS — Wuthering Waves Resonators",
+      "publisher": "SenseOS",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "source_type": "community_wiki",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community-maintained roster of every Resonator with debut version, rarity, element and weapon, compiled from Kuro's patch notes and Convene notices. The full roster page and the Rover detail page were opened for this pass; the site states it was checked on 21 November 2026.",
+      "license_note": "Unofficial fan content. Summarise version facts with attribution; do not reproduce artwork.",
+      "status": "active",
+      "added_at": "2026-11-23"
     }
   ]
 }
