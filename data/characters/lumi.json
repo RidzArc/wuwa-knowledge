@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "lumi",
+  "entity_type": "character",
+  "names": {
+    "en": "Lumi"
+  },
+  "summary": {
+    "en": "Lumi is a 4-star Electro Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1504 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Not yet individually reviewed; debut version omitted until sourced."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1504",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    }
+  ],
+  "rarity": 4,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/16d26d0d0948c1242774840c50601c97.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/16d26d0d0948c1242774840c50601c97.png"
+  },
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "skills": [
+    {
+      "id": "lumi-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Signal Light"
+      },
+      "description": {
+        "en": "Energized Pounce\n\nWhen Yellow Light Spark is fully recovered, replace Resonance Skill with Resonance Skill Energized Pounce that deals Electro DMG and enter Red Spotlight Mode. The DMG dealt is considered Basic Attack DMG.\n\nWhen in Red Spotlight Mode, the DMG Multiplier of Red Light: Basic Attack and Red Light: Heavy Attack is increased, with an extra amount of Sparks recovered.\n\nRed Spotlight Mode ends after performing altogether 4 Basic Attacks and/or Heavy Attacks.\n\n\n\nEnergized Rebound\n\nWhen Red Light Spark is fully recovered, replace Resonance Skill with Resonance Skill Energized Rebound that deals Electro DMG and enter Yellow Spotlight Mode. The DMG dealt is considered Basic Attack DMG.\n\nWhen in Yellow Spotlight Mode, Glitter is replaced by Glare, with an increased DMG Multiplier and an extra amount of Sparks recovered.\n\nYellow Spotlight Mode ends after shooting 6 Glares.\n\n\n\nLaser\n\nCasting Outro Skill consumes all Sparks obtained in the current mode.\n\nLaser can be cast when the amount of consumed Sparks is greater than or equal to 25, dealing Electro DMG. The DMG dealt is considered Basic Attack DMG. \n\nEvery 25 Sparks consumed generates 1 extra Laser beam, up to 4 Laser beams.\n\n\n\nYellow Light Spark\n\nLumi can hold up to 100 Yellow Light Sparks.\n\nLumi obtains Yellow Light Spark under the following conditions: \n\nWhen Yellow Light: Basic Attack hits the target;\n\nWhen Glitter hits the target;\n\nWhen Glare hits the target;\n\nWhen Resonance Skill Energized Rebound hits the target;\n\nWhen casting Intro Skill Special Delivery.\n\n\n\nRed Light Spark\n\nLumi can hold up to 100 Red Light Sparks.\n\nLumi obtains Red Light Spark under the following conditions:\n\nWhen Normal Attack Navigation Support hits the target in Red Light Mode or Red Spotlight Mode."
+      }
+    },
+    {
+      "id": "lumi-skill-2",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Navigation Support"
+      },
+      "description": {
+        "en": "Yellow Light: Basic Attack\n\nSummon Squeakie to shoot three shots in a row, dealing Electro DMG.\n\n\n\nYellow Light: Sprint \n\nDodge to perform Sprint and enter Zoom Mode. Lumi is unable to Dodge when performing Sprint.\n\n\n\nYellow Light: Zoom\n\nWhen in this state, automatically shoot Glitters at a locked-on target and deal Electro DMG, considered Basic Attack DMG.\n\n\n\nYellow Light: Plunging Attack\n\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\n\n\nRed Light: Basic Attack\n\nPerform up to 3 consecutive attacks, dealing Electro DMG.\n\n\n\nRed Light: Heavy Attack\n\nConsume STA to strike the ground with Squeakie, causing an impact dealing Electro DMG, considered Basic Attack DMG.\n\n\n\nRed Light: Plunging Attack\n\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\n\n\nRed Light: Dodge Counter\n\nUse Basic Attack right after a successful Dodge to attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "lumi-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Squeakie Express"
+      },
+      "description": {
+        "en": "Throw the giant Squeakie at the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "lumi-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Searchlight Service"
+      },
+      "description": {
+        "en": "Pounce\n\nWhen in Yellow Light Mode, use Resonance Skill to perform Pounce, which consumes STA to pounce on the target before switching to Red Light Mode.\n\nLumi will perform a Pounce without STA cost when switched onto the field.\n\n\n\nRebound\n\nWhen in Red Light Mode, use Resonance Skill to perform Rebound, which consumes STA to leap backward and attack the target before switching to Yellow Light Mode.\n\n\n\nYellow Light Mode\n\nPerform ranged attacks when in Yellow Light Mode.\n\n\n\nRed Light Mode\n\nPerform melee attacks when in Red Light Mode."
+      }
+    },
+    {
+      "id": "lumi-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Special Delivery"
+      },
+      "description": {
+        "en": "Enter Yellow Light Mode and attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "lumi-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Pathfinding"
+      }
+    },
+    {
+      "id": "lumi-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Expediting"
+      }
+    },
+    {
+      "id": "lumi-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Escorting"
+      }
+    },
+    {
+      "id": "lumi-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "After casting Energized Rebound, additionally recovers 60 STA within 3s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Energized Pounce and Energized Rebound ignore 20% of the target's DEF."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG of Resonance Liberation Squeakie Express is increased by 30%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Gain 30% Basic Attack DMG Bonus."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When Spark is fully recovered, Laser DMG Multiplier is increased by 100%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Casting Resonance Liberation Squeakie Express increases all team members' ATK by 20% for 20s."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Resonance Skill → Basic Attack*3 → Resonance Skill → Dodge/Move → Resonance Skill → Basic Attack*3 → Resonance Liberation"
+  }
+}

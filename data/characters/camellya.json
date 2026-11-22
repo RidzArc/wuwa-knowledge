@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "camellya",
+  "entity_type": "character",
+  "names": {
+    "en": "Camellya"
+  },
+  "summary": {
+    "en": "Camellya is a 5-star Havoc Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1603 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Not yet individually reviewed; debut version omitted until sourced."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1603",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/c4cb80b5c5cfe32ba1308f10dd509e1d.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/c4cb80b5c5cfe32ba1308f10dd509e1d.png"
+  },
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "skills": [
+    {
+      "id": "camellya-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Vegetative Universe"
+      },
+      "description": {
+        "en": "Hitting a target with Normal Attack, Basic Attack Vining Waltz, Basic Attack Blazing Waltz, Basic Attack Vining Ronde, Dodge Counter Atonement , Resonance Skill Crimson Blossom, and Resonance Skill Floral Ravage consumes Crimson Pistils. The Energy Regen Multiplier of this attack is increased by 150%.\n\nConsuming 10 Crimson Pistils recovers 4 Concerto Energy and obtains 1 Crimson Bud(s). Each bud lasts for 15s, stacking up to 10 times.\n\n\n\nForte Circuit: Ephemeral\n\nWhen Concerto Energy is fully recovered, and Ephemeral is not on Cooldown, Resonance Skill is replaced with Ephemeral.\n\nCasting Ephemeral consumes 70 Concerto Energy and deals Havoc DMG to the targets. This damage is considered Basic Attack DMG.\n\nCamellya enters Budding Mode after casting Ephemeral.\n\nThis can be cast in mid-air.\n\n\n\nBudding Mode\n\n- Sweet Dream: Increase the DMG Multiplier of Normal Attack, Basic Attack Vining Waltz, Basic Attack Blazing Waltz, Basic Attack Vining Ronde, Dodge Counter Atonement, Resonance Skill Crimson Blossom, and Resonance Skill Floral Ravage by 50%.\n\n- Casting Ephemeral consumes all Crimson Buds. Each Crimson Bud consumed additionally increases the DMG Multiplier of Sweet Dream by 5%, up to 50%. \n\n- When in Budding Mode, Camellya cannot gain Crimson Buds.\n\n- When in Budding Mode, the Energy Regen Multiplier of Normal Attack, Basic Attack Vining Waltz, Basic Attack Blazing Waltz, Basic Attack Vining Ronde, Dodge Counter Atonement, Resonance Skill Crimson Blossom, and Resonance Skill Floral Ravage is reduced to 0%.\n\n- Budding Mode ends when Camellya is switched off the field.\n\n- Budding Mode ends when all Crimson Pistils are consumed.\n\n\n\nCrimson Pistil\n\nCamellya can hold up to 100 Crimson Pistils.\n\n- Casting Intro Skill Everblooming recovers 100 Crimson Pistils.\n\n- Activating Forte Circuit's Ephemeral recovers 100 Crimson Pistils."
+      }
+    },
+    {
+      "id": "camellya-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Valse of Bloom and Blight"
+      },
+      "description": {
+        "en": "Crimson Blossom\n\nAttack the target, dealing Havoc DMG (considered Basic Attack DMG), then enter Blossom Mode.\n\nThis attack can be performed in mid-air.\n\n\n\nBlossom Mode\n\n- Unable to move while suspended on vines.\n\n- Basic Attack and Heavy Attack Pruning are replaced by Basic Attack Vining Waltz: chain together 4 consecutive attacks, dealing Havoc DMG, considered Basic Attack DMG.\n\n- When performing Vining Waltz Stage 3, hold Normal Attack Button to cast Blazing Waltz that deals Havoc DMG before automatically performing Vining Waltz Stage 4.\n\n- Dodge Counter is replaced by Dodge Counter Atonement. Tap Normal Attack Button right after a successful Dodge to attack the target, dealing Havoc DMG, considered Basic Attack DMG.\n\n- Resonance Skill is replaced by Resonance Skill Floral Ravage. Casting Floral Ravage deals Havoc DMG, considered Basic Attack DMG.\n\n- Resonance Skill Floral Ravage can be cast in mid-air.\n\n- Blossom Mode ends after casting Resonance Skill Floral Ravage.\n\n- Blossom Mode ends after using the Levitator.\n\n- Jump is replaced with Basic Attack Vining Ronde. Use Jump to attack the target at the cost of STA, dealing Havoc DMG (considered Basic Attack DMG). This ends the Blossom Mode.\n\n- Using Basic Attack Vining Waltz and Basic Attack Blazing Waltz in mid-air consumes STA.\n\n- Casting Resonance Skill Floral Ravage doesn't restore STA.\n\n- Consume STA continuously to stay suspended on the vines."
+      }
+    },
+    {
+      "id": "camellya-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Fervor Efflorescent"
+      },
+      "description": {
+        "en": "Attack the target, dealing Havoc DMG.\n\nThis attack can be performed in mid-air."
+      }
+    },
+    {
+      "id": "camellya-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Burgeoning"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 5 consecutive attacks, dealing Havoc DMG.\n\nAfter performing Basic Attack Stage 3 or Heavy Attack Pruning, hold Normal Attack Button to continuously strike the target, dealing Havoc DMG.\n\nBasic Attack Stage 4 is automatically followed by Basic Attack Stage 5.\n\n\n\nHeavy Attack - Pruning\n\nConsume STA to attack the target, dealing Havoc DMG.\n\n\n\nMid-air Attack\n\nConsume STA to perform Plunging Attack, dealing Havoc DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack right after a successful Dodge to attack the target, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "camellya-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Everblooming"
+      },
+      "description": {
+        "en": "Attack the target, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "camellya-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Seedbed"
+      }
+    },
+    {
+      "id": "camellya-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Epiphyte"
+      }
+    },
+    {
+      "id": "camellya-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Twining"
+      }
+    },
+    {
+      "id": "camellya-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Casting Intro Skill Everblooming increases Camellya's Crit. DMG by 28% for 18s. This effect can be triggered once every 25s.\n\nImmune to interruptions while casting Ephemeral."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill Ephemeral is increased by 120%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation Fervor Efflorescent is increased by 50%. When in Budding Mode, Camellya's ATK is increased by 58%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Everblooming gives all team members 25% Basic Attack DMG Bonus for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multipliers of Intro Skill Everblooming is increased by 303% and Outro Skill Twining is increased by 68%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The DMG Multiplier of Forte Circuit's Sweet Dream is additionally increased by 150%. \n\nForte Circuit Perennial: Within 15s after casting Ephemeral, if Concerto Energy is full and Perennial is not on cooldown, Resonance Skill is replaced with Perennial.\n\nCasting Perennial consumes 50 Concerto Energy and recovers 50 Crimson Pistils, dealing Havoc DMG equal to 100% of Ephemeral DMG, considered Basic Attack DMG. This skill can be cast once every 25s.\n\nCamellya enters Budding Mode after casting Perennial and removes all Crimson Buds. The bonus DMG Multiplier granted by Forte Circuit's Sweet Dream is increased to 250%.\n\nImmune to interruptions when casting Perennial."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Hold - Basic Attack → Enhanced Resonance Skill → Hold - Basic Attack → Outro Skill"
+  }
+}
