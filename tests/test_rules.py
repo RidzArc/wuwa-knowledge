@@ -9,7 +9,7 @@ import build_manifest
 import build_rag_chunks
 import promote
 import validate
-from common import DEFAULT_ROOT, canonical_json
+from common import DEFAULT_ROOT, ENTITY_TYPES, canonical_json
 
 SRC_OFFICIAL = {"id": "test-official", "title": "Synthetic official source", "source_type": "official_site",
                 "default_fact_class": "official", "added_at": "2026-01-01"}
@@ -22,6 +22,13 @@ def repo(tmp_path):
     dst = tmp_path / "repo"
     ign = shutil.ignore_patterns(".git", "dist", "__pycache__", ".pytest_cache", "tests", "inbox", "archive")
     shutil.copytree(DEFAULT_ROOT, dst, ignore=ign)
+    # Rule tests use SYNTHETIC records only; strip any real records now shipped in the repo
+    # before injecting the synthetic source registry, so they cannot leak into assertions.
+    for dirname in ENTITY_TYPES.values():
+        for p in (dst / "data" / dirname).glob("*.json"):
+            p.unlink()
+    for p in (dst / "knowledge").rglob("*.md"):
+        p.unlink()
     for d in ("inbox/data", "inbox/knowledge", "archive"):
         (dst / d).mkdir(parents=True)
     put(dst, "sources/sources.json", {"schema_version": "1.0", "sources": [SRC_OFFICIAL, SRC_COMMUNITY]})

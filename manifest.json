@@ -3,15 +3,34 @@
   "project": "wuwa-knowledge",
   "game": "Wuthering Waves",
   "tracked_game_version": null,
-  "knowledge_updated": null,
-  "schema_bundle_sha256": "e4e009138631a032be831ffe5fd11f9919ba10ca8efe0455077c2d68dc97f45d",
+  "knowledge_updated": "2026-11-23",
+  "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
-    "total": 0,
-    "by_type": {},
-    "by_record_status": {},
-    "by_fact_class": {}
+    "total": 1,
+    "by_type": {
+      "character": 1
+    },
+    "by_record_status": {
+      "verified": 1
+    },
+    "by_fact_class": {
+      "official": 1
+    }
   },
   "files": [
+    {
+      "path": "data/characters/jinhsi.json",
+      "kind": "entity",
+      "type": "character",
+      "id": "jinhsi",
+      "record_status": "verified",
+      "fact_class": "official",
+      "introduced_in": "1.1",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "fb8f56738a01c30e23030c6a23f3f43fe9eb404ebd0e620eeda735fa3044479b",
+      "bytes": 7332
+    },
     {
       "path": "data/taxonomy/element.json",
       "kind": "taxonomy",
@@ -29,8 +48,8 @@
     {
       "path": "sources/sources.json",
       "kind": "source_registry",
-      "sha256": "0a12ec538c8357746dadc64589fb0f9f9fbe9bc012eefac67bd0d29952a5c7f9",
-      "bytes": 47
+      "sha256": "b1086fdfd93c3e1c92ce59de21a59840619fbe1fb29a4c08e4de2a827729e2b2",
+      "bytes": 3857
     }
   ]
 }
