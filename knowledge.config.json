@@ -6,7 +6,7 @@
   "languages": [
     "en"
   ],
-  "tracked_game_version": null,
+  "tracked_game_version": "3.8",
   "rag": {
     "chunk_max_chars": 1800,
     "exclude_record_statuses": [

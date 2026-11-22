@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-1-1",
+  "entity_type": "patch",
+  "names": {
+    "en": "Thaw of Eons"
+  },
+  "summary": {
+    "en": "Version 1.1 of Wuthering Waves, released 2024-06-28. Introduced the Mt. Firmament region and the Resonators Jinhsi and Changli."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "1.1",
+  "release_date": "2024-06-28",
+  "title": {
+    "en": "Thaw of Eons"
+  },
+  "highlights": [
+    {
+      "en": "New area: Mt. Firmament, southeast of Jinzhou, unlocked via Main Quest Chapter 1 Interlude 'A New Companion'."
+    },
+    {
+      "en": "New Resonators: 5-star Jinhsi (Spectro/Broadblade) and Changli (Fusion/Sword)."
+    },
+    {
+      "en": "New weapons: Ages of Harvest (Broadblade) and Blazing Brilliance (Sword)."
+    },
+    {
+      "en": "New story: Main Quest Chapter 1 Act 7 'Thaw of Eons' and Changli's Companion Story 'Immortal Blaze'."
+    },
+    {
+      "en": "New Sentinel Jué Echo and several Mt. Firmament Elite/Common class Echoes."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "jinhsi",
+      "change_type": "added",
+      "summary": {
+        "en": "5-star Spectro/Broadblade Resonator Jinhsi debuted via the [Thawborn Renewal] Featured Resonator Convene. Official combat style: main damage dealer, Resonance Skill damage."
+      },
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/996",
+      "locator": "Version 1.1: Thaw of Eons Patch Notes — Version Update Details > New Area / New Resonators / New Weapons / New Story",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro Games patch notes; verifies version title, release date and the Jinhsi debut."
+    }
+  ]
+}

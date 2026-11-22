@@ -25,7 +25,7 @@ A document's class is its **weakest** contained class. If an `official` document
 - `introduced_in` / `removed_in`: game versions bounding the record's validity.
 - `last_verified_version` + `last_verified_at`: the freshness stamp. `knowledge.config.json → tracked_game_version` is the target; anything older is *stale* (`validate.py --report-stale`). No record may claim a version newer than the tracked one.
 - `history[]`: short per-version change notes inside a record (summary + source ids).
-- **Patch records** (`data/patches/patch-x-y.json`): append-only log of what changed per version, with `changes[]` referencing entities. This is the historical backbone for "what changed in vX?" questions.
+- **Patch records** (`data/patches/patch-x-y.json`): append-only log of what changed per version, with `changes[]` referencing entities. This is the historical backbone for "what changed in vX?" questions. The id is derived from the version (`patch-<game_version.replace('.', '-')>`, e.g. `1.1` → `patch-1-1`) and is validated. Coverage grows incrementally: add a patch record for every version referenced by a record's `introduced_in` / `last_verified_version`, plus the `tracked_game_version` itself. A `changes[]` entry must reference an existing entity; if only the version timeline is verified, keep `changes[]` empty and record the sourced facts in `highlights[]` rather than inventing entity references.
 - **Updates** to a record go through `tools/promote.py --allow-update`: the previous file is archived to `archive/<path>/<last_verified_version>__<hash>.<ext>` and git history keeps the rest. Never delete history.
 - `knowledge_updated` in `manifest.json` = the newest `last_verified_at` in the repo.
 
