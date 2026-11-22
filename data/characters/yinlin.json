@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "yinlin",
+  "entity_type": "character",
+  "names": {
+    "en": "Yinlin"
+  },
+  "summary": {
+    "en": "Yinlin is a 5-star Electro Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1302 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Not yet individually reviewed; debut version omitted until sourced."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1302",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/628f4043213e83a3ba475bad8907f5b8.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/628f4043213e83a3ba475bad8907f5b8.png"
+  },
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "skills": [
+    {
+      "id": "yinlin-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Chameleon Cipher"
+      },
+      "description": {
+        "en": "Chameleon Cipher\n\nWhen Yinlin's Judgment Points are full, her Heavy Attack is replaced with Chameleon Cipher, which consumes all Judgment Points to attack the target, dealing Electro DMG. When it hits a target marked with Sinner's Mark, the Sinner's Mark is replaced with Punishment Mark, lasting for 18s. Chameleon Cipher deals Heavy Attack DMG.\n\n\n\nSinner's Mark\n\nBasic Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Roaring Storm apply Sinner's Mark to the target on hit.\n\nSinner's Mark is removed when Yinlin is switched out.\n\n\n\nPunishment Mark\n\nWhen a target marked with Punishment Mark takes damage, Judgement Strike will fall, triggering Coordinated Attacks to all targets marked with Punishment Mark, dealing Electro DMG. This can be triggered up to 1 time per second. Judgement Strike deals Resonance Skill DMG.\n\n\n\nJudgment Points\n\nYinlin can hold up to 100 Judgement Points. Yinlin gains Judgement Points through the following ways:\n\nUpon casting Intro Skill Raging Storm\n\nWhen Basic Attack Zapstring's Dance hits a target\n\nUpon casting Resonance Skill Magnetic Roar;\n\nWhen Resonance Skill Electromagnetic Blast hits a target;\n\nUpon casting Resonance Skill Lightning Execution."
+      }
+    },
+    {
+      "id": "yinlin-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Thundering Wrath"
+      },
+      "description": {
+        "en": "Command \"Zapstring\" to call for thunder to fall upon a large range, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "yinlin-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Magnetic Roar"
+      },
+      "description": {
+        "en": "Magnetic Roar\n\nThe puppet \"Zapstring\" deals Electro DMG to the target, and puts Yinlin in Resonance Skill Execution Mode.\n\n\n\nExecution Mode\n\nBasic Attack and Dodge Counter will trigger 1 Electromagnetic Blast when hitting a target.\n\nEach stage of Basic Attack or Dodge Counter can only trigger 1 Electromagnetic Blast, up to 4 times.\n\n\n\nElectromagnetic Blast\n\nAttack all targets marked with Forte Circuit Sinner's Mark, dealing Electro DMG.\n\n\n\nLightning Execution\n\nUse Resonance Skill after casting Resonance Skill Magnetic Roar to cast Lightning Execution to attack the target, dealing Electro DMG.\n\nIf Resonance Skill Lightning Execution is not activated in a while or this Character is switched, this Skill will be put on Cooldown."
+      }
+    },
+    {
+      "id": "yinlin-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Raging Storm"
+      },
+      "description": {
+        "en": "Command puppet \"Zapstring\" to attack, dealing Electro DMG in a large range."
+      }
+    },
+    {
+      "id": "yinlin-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Zapstring's Dance"
+      },
+      "description": {
+        "en": "Basic Attack\n\nYinlin controls the puppet \"Zapstring\" to perform up to 4 attacks, dealing Electro DMG.\n\n\n\nHeavy Attack\n\nYinlin consumes STA to control \"Zapstring\", dealing Electro DMG.\n\n\n\nMid-air Attack\n\nYinlin consumes STA to control \"Zapstring\" to perform a Mid-air Plunging Attack, dealing Electro DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "yinlin-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Pain Immersion"
+      }
+    },
+    {
+      "id": "yinlin-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Deadly Focus"
+      }
+    },
+    {
+      "id": "yinlin-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Strategist"
+      }
+    },
+    {
+      "id": "yinlin-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonance Skill Magnetic Roar and Lightning Execution deal 70% more DMG."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Resonance Skill Electromagnetic Blast recovers an additional 5 \"Judgement Point(s)\" and 5 Resonance Energy on hit."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Forte Circuit Judgment Strike's DMG multiplier is increased by 55%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When Forte Circuit Judgment Strike hits a target, the ATK of all team members is increased by 20% for 12s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Resonance Liberation Thundering Wrath deals 100% extra DMG to targets with Forte Circuit's Sinner's Mark or Punishment Mark."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "In the first 30s after casting Resonance Liberation Thundering Wrath, when Yinlin's Basic Attack hits a target, Furious Thunder will be triggered, dealing Electro DMG equal to 419.59% of Yinlin's ATK. Every Basic Attack hit can trigger Furious Thunder 1 time, up to 4 times. This is considered Resonance Skill DMG."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill → Basic Attack*4 → Resonance Skill → Heavy Attack → Resonance Liberation → Outro Skill"
+  }
+}
