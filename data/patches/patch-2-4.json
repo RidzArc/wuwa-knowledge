@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-2-4",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 2.4"
+  },
+  "summary": {
+    "en": "Version 2.4 of Wuthering Waves. Debut Resonators listed by SenseOS: Cartethyia, Lupa."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.4",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "2.4",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Cartethyia, Lupa."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "cartethyia",
+      "change_type": "added",
+      "summary": {
+        "en": "Cartethyia debuted in Version 2.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "lupa",
+      "change_type": "added",
+      "summary": {
+        "en": "Lupa debuted in Version 2.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 2.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

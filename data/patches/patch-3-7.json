@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-3-7",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 3.7"
+  },
+  "summary": {
+    "en": "Version 3.7 of Wuthering Waves. Debut Resonators listed by SenseOS: Hsin, Suoming."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.7",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "3.7",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Hsin, Suoming."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "hsin",
+      "change_type": "added",
+      "summary": {
+        "en": "Hsin debuted in Version 3.7."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "suoming",
+      "change_type": "added",
+      "summary": {
+        "en": "Suoming debuted in Version 3.7."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 3.7",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

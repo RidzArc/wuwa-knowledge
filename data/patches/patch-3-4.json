@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-3-4",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 3.4"
+  },
+  "summary": {
+    "en": "Version 3.4 of Wuthering Waves. Debut Resonators listed by SenseOS: Lucilla, Lucy, Rebecca."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.4",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "3.4",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Lucilla, Lucy, Rebecca."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "lucilla",
+      "change_type": "added",
+      "summary": {
+        "en": "Lucilla debuted in Version 3.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "lucy",
+      "change_type": "added",
+      "summary": {
+        "en": "Lucy debuted in Version 3.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "rebecca",
+      "change_type": "added",
+      "summary": {
+        "en": "Rebecca debuted in Version 3.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 3.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

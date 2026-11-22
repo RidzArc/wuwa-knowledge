@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-1-4",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 1.4"
+  },
+  "summary": {
+    "en": "Version 1.4 of Wuthering Waves. Debut Resonators listed by SenseOS: Camellya, Lumi."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.4",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "1.4",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Camellya, Lumi."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "camellya",
+      "change_type": "added",
+      "summary": {
+        "en": "Camellya debuted in Version 1.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "lumi",
+      "change_type": "added",
+      "summary": {
+        "en": "Lumi debuted in Version 1.4."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 1.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

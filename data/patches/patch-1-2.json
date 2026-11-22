@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-1-2",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 1.2"
+  },
+  "summary": {
+    "en": "Version 1.2 of Wuthering Waves. Debut Resonators listed by SenseOS: Xiangli Yao, Zhezhi."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.2",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "1.2",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Xiangli Yao, Zhezhi."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "xiangli-yao",
+      "change_type": "added",
+      "summary": {
+        "en": "Xiangli Yao debuted in Version 1.2."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "zhezhi",
+      "change_type": "added",
+      "summary": {
+        "en": "Zhezhi debuted in Version 1.2."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 1.2",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-1-0",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 1.0"
+  },
+  "summary": {
+    "en": "Version 1.0 of Wuthering Waves. Debut Resonators listed by SenseOS: Aalto, Baizhi, Calcharo, Chixia, Danjin, Encore, Jianxin, Jiyan, Lingyang, Mortefi, Rover: Havoc, Rover: Spectro, Sanhua, Taoqi, Verina, Yangyang, Yinlin, Yuanwu."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "1.0",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Aalto, Baizhi, Calcharo, Chixia, Danjin, Encore, Jianxin, Jiyan, Lingyang, Mortefi, Rover: Havoc, Rover: Spectro, Sanhua, Taoqi, Verina, Yangyang, Yinlin, Yuanwu."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "aalto",
+      "change_type": "added",
+      "summary": {
+        "en": "Aalto debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "baizhi",
+      "change_type": "added",
+      "summary": {
+        "en": "Baizhi debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "calcharo",
+      "change_type": "added",
+      "summary": {
+        "en": "Calcharo debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "chixia",
+      "change_type": "added",
+      "summary": {
+        "en": "Chixia debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "danjin",
+      "change_type": "added",
+      "summary": {
+        "en": "Danjin debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "encore",
+      "change_type": "added",
+      "summary": {
+        "en": "Encore debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "jianxin",
+      "change_type": "added",
+      "summary": {
+        "en": "Jianxin debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "jiyan",
+      "change_type": "added",
+      "summary": {
+        "en": "Jiyan debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "lingyang",
+      "change_type": "added",
+      "summary": {
+        "en": "Lingyang debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "mortefi",
+      "change_type": "added",
+      "summary": {
+        "en": "Mortefi debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "rover-havoc",
+      "change_type": "added",
+      "summary": {
+        "en": "Rover: Havoc debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "rover-spectro",
+      "change_type": "added",
+      "summary": {
+        "en": "Rover: Spectro debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "sanhua",
+      "change_type": "added",
+      "summary": {
+        "en": "Sanhua debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "taoqi",
+      "change_type": "added",
+      "summary": {
+        "en": "Taoqi debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "verina",
+      "change_type": "added",
+      "summary": {
+        "en": "Verina debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "yangyang",
+      "change_type": "added",
+      "summary": {
+        "en": "Yangyang debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "yinlin",
+      "change_type": "added",
+      "summary": {
+        "en": "Yinlin debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "yuanwu",
+      "change_type": "added",
+      "summary": {
+        "en": "Yuanwu debuted in Version 1.0."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — elements by version (1.0)",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for Rover variants that debuted in this version."
+    }
+  ]
+}
