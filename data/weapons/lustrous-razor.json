@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "id": "lustrous-razor",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Lustrous Razor"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1304 — weapons record: Lustrous Razor (Stormy Resolution)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL for Lustrous Razor referenced by the guide server",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URL reference only; the image is not rehosted."
+    }
+  ],
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Stormy Resolution"
+    },
+    "description": {
+      "en": "Increases Energy Regen by (12.8%/16%/19.2%/22.4%/25.6%). When Resonance Skill is cast, Resonance Liberation DMG Bonus is increased by (7%/8.75%/10.5%/12.25%/14%), stacking up to (3/3/3/3/3) times. This effect lasts for (12/12/12/12/12)s."
+    }
+  }
+}

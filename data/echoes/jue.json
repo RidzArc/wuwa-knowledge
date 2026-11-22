@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "jue",
+  "entity_type": "echo",
+  "names": {
+    "en": "Jué"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in Jinhsi's official guide data."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1304 — echo.mainEchoName / mainEchoCost / mainEchoSkill (Jué)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL for Jué referenced by the guide server",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URL reference only; the image is not rehosted."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/996",
+      "locator": "Version 1.1: Thaw of Eons — 'New Sentinel Jué Echo'",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro patch notes; verifies the Version 1.1 debut."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Official Kuro patch notes for Version 1.1 announce the new Sentinel Jué Echo."
+    }
+  },
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Jué"
+    },
+    "description": {
+      "en": "Summon Jué to the aid. Jué soars through the air, dealing 48.64% Spectro DMG, and summons thunderbolts that strike nearby enemies up to 5 times, each hit dealing 19.46% Spectro DMG. Jué then spirals downward, attacking surrounding enemies twice, each hit dealing 48.64% Spectro DMG.\n\nCasting this Echo Skill grants the Resonator a Blessing of Time effect that lasts 15s, during when:\n\n- The Resonator gains 16.00% Resonance Skill DMG Bonus.\n\n- When the Resonator's Resonance Skill hits the target, inflict 16.00% Spectro DMG 1 time per second for 15s, considered as the Resonator's Resonance Skill DMG.\n\nCD: 20s"
+    },
+    "cooldown_seconds": 20
+  }
+}

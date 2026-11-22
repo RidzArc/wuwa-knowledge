@@ -6,20 +6,38 @@
   "knowledge_updated": "2026-11-23",
   "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
-    "total": 84,
+    "total": 90,
     "by_type": {
+      "build": 1,
       "character": 61,
-      "patch": 23
+      "echo": 1,
+      "patch": 23,
+      "sonata_effect": 1,
+      "weapon": 3
     },
     "by_record_status": {
-      "verified": 84
+      "draft": 4,
+      "verified": 86
     },
     "by_fact_class": {
+      "community_theorycraft": 1,
       "community_verified": 22,
-      "official": 62
+      "official": 67
     }
   },
   "files": [
+    {
+      "path": "data/builds/jinhsi-guided-build.json",
+      "kind": "entity",
+      "type": "build",
+      "id": "jinhsi-guided-build",
+      "record_status": "draft",
+      "fact_class": "community_theorycraft",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "9739687f52ec732f6f512ea40a660f0d03e188d43ff0c52d57f3472ab409984f",
+      "bytes": 1797
+    },
     {
       "path": "data/characters/aalto.json",
       "kind": "entity",
@@ -814,6 +832,19 @@
       "bytes": 8917
     },
     {
+      "path": "data/echoes/jue.json",
+      "kind": "entity",
+      "type": "echo",
+      "id": "jue",
+      "record_status": "verified",
+      "fact_class": "official",
+      "introduced_in": "1.1",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "6b0494a2abca6038bf1763e961e85de3331633e5df8e3c1b224114e6cf3d2d31",
+      "bytes": 2227
+    },
+    {
       "path": "data/patches/patch-1-0.json",
       "kind": "entity",
       "type": "patch",
@@ -1113,6 +1144,18 @@
       "bytes": 2712
     },
     {
+      "path": "data/sonata-effects/celestial-light.json",
+      "kind": "entity",
+      "type": "sonata_effect",
+      "id": "celestial-light",
+      "record_status": "draft",
+      "fact_class": "official",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "dd333f17fe5811da385a55a079d688fa533e8157e866ccd11440935310257dd3",
+      "bytes": 1161
+    },
+    {
       "path": "data/taxonomy/element.json",
       "kind": "taxonomy",
       "id": "element",
@@ -1125,6 +1168,43 @@
       "id": "weapon-type",
       "sha256": "0ded0ae0d68e0954e31377ac073aaa3a663b8cd610f2e13bcc754a187d31968e",
       "bytes": 694
+    },
+    {
+      "path": "data/weapons/ages-of-harvest.json",
+      "kind": "entity",
+      "type": "weapon",
+      "id": "ages-of-harvest",
+      "record_status": "verified",
+      "fact_class": "official",
+      "introduced_in": "1.1",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "ce1551219b1f6c235f057ba83a0f36b166363154fae02672c7b4450b6c2475ee",
+      "bytes": 2021
+    },
+    {
+      "path": "data/weapons/lustrous-razor.json",
+      "kind": "entity",
+      "type": "weapon",
+      "id": "lustrous-razor",
+      "record_status": "draft",
+      "fact_class": "official",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "5c385e51df77d37214c2dd995547348c18e034fb929188a46fbc4e92ade56fa2",
+      "bytes": 1299
+    },
+    {
+      "path": "data/weapons/verdant-summit.json",
+      "kind": "entity",
+      "type": "weapon",
+      "id": "verdant-summit",
+      "record_status": "draft",
+      "fact_class": "official",
+      "last_verified_version": "3.8",
+      "last_verified_at": "2026-11-23",
+      "sha256": "296b9487caca3c9974a766439d98f1035b2a8dcd0806fb9b8910dfabddd4900c",
+      "bytes": 1295
     },
     {
       "path": "sources/sources.json",
