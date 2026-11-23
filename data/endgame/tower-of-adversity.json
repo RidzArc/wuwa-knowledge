@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "tower-of-adversity",
+  "entity_type": "endgame_content",
+  "names": {
+    "en": "Tower of Adversity"
+  },
+  "summary": {
+    "en": "Tower of Adversity is an endgame mode; Prydwen's Game Modes guide describes it as timed stage combat."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/guides/game-modes",
+      "locator": "Game Modes > Tower of Adversity",
+      "retrieved_at": "2026-11-23",
+      "note": "Rules summary from Prydwen's community Game Modes guide; paraphrased, not verbatim."
+    }
+  ],
+  "content_type": "timed stage combat",
+  "reset_cycle": "Stable Zone and Experimental Zone: one-time; Hazard Zone: periodic reset",
+  "rules": {
+    "en": "Defeat stage enemies within a time limit to earn 0-3 crests, which determine rewards. Stable Zone has 4 stages, Experimental Zone 8, and Hazard Zone 12. Each zone has its own Vigor budget: Resonators start with 10 Vigor and spend the stage's Vigor cost on clear. Hazard Zone is the periodically resetting, more difficult tier."
+  }
+}

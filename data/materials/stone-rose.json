@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "stone-rose",
+  "entity_type": "material",
+  "names": {
+    "en": "Stone Rose"
+  },
+  "summary": {
+    "en": "Stone Rose is a rarity 1 character ascension material listed on Prydwen's Resonator upgrade pages."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/galbrena",
+      "locator": "Upgrade Materials > Character Ascension (total) — Stone Rose; listed for galbrena",
+      "retrieved_at": "2026-11-23",
+      "note": "Rarity and usage category derived from Prydwen's upgrade-material lists; no obtain method is claimed."
+    }
+  ],
+  "category": "Character Ascension",
+  "rarity": 1
+}

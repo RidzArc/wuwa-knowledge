@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "lento-helix",
+  "entity_type": "material",
+  "names": {
+    "en": "Lento Helix"
+  },
+  "summary": {
+    "en": "Lento Helix is a rarity 2 skill upgrade material listed on Prydwen's Resonator upgrade pages."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/baizhi",
+      "locator": "Upgrade Materials > Skill Upgrades (total) — Lento Helix; listed for baizhi, buling, cantarella and others",
+      "retrieved_at": "2026-11-23",
+      "note": "Rarity and usage category derived from Prydwen's upgrade-material lists; no obtain method is claimed."
+    }
+  ],
+  "category": "Skill Upgrade",
+  "rarity": 2
+}

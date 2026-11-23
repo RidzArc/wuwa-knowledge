@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "fantasies-of-the-thousand-gateways",
+  "entity_type": "endgame_content",
+  "names": {
+    "en": "Fantasies of the Thousand Gateways"
+  },
+  "summary": {
+    "en": "Fantasies of the Thousand Gateways is an endgame mode; Prydwen's Game Modes guide describes it as roguelike exploration."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/guides/game-modes",
+      "locator": "Game Modes > Fantasies of the Thousand Gateways",
+      "retrieved_at": "2026-11-23",
+      "note": "Rules summary from Prydwen's community Game Modes guide; paraphrased, not verbatim."
+    }
+  ],
+  "content_type": "roguelike exploration",
+  "reset_cycle": "Weekly rewards",
+  "rules": {
+    "en": "Pick a team of 3 Resonators and a starting Sigil, then explore a dreamscape. Attacking enemies builds Dreamscape energy for a Sigil-powered enhanced state. Clears grant Metaphors (stat or Sigil buffs) and Dream Fragments (store currency for specific Metaphors). Weekly rewards scale with score and include the equivalent of two free Tacet Suppression runs."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "id": "mt-firmament",
+  "entity_type": "region",
+  "names": {
+    "en": "Mt. Firmament"
+  },
+  "summary": {
+    "en": "Mt. Firmament is listed by SenseOS as a region introduced in Version 1.1."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/versions/",
+      "locator": "Version 1.1 > New > Regions — Mt. Firmament",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS versions page lists the region among a version's new additions; compiled from Kuro patch notes."
+    }
+  ],
+  "description": {
+    "en": "Mt. Firmament is listed by SenseOS as a region introduced in Version 1.1."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "startorch-racing-rerun-3-4",
+  "entity_type": "event",
+  "names": {
+    "en": "Startorch Racing, Rerun!"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.4 notes, as catalogued by SenseOS, and classed as Leisure Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.4",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.4 — Startorch Racing, Rerun!",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Leisure Event",
+  "active_versions": {
+    "from": "3.4"
+  },
+  "history": [
+    {
+      "game_version": "3.4",
+      "summary": "Listed in the Version 3.4 events catalogue as Leisure Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

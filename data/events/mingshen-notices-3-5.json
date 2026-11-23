@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "mingshen-notices-3-5",
+  "entity_type": "event",
+  "names": {
+    "en": "Mingshen Notices"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.5 notes, as catalogued by SenseOS, and classed as New Permanent Gameplay."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.5",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.5 — Mingshen Notices",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "New Permanent Gameplay",
+  "active_versions": {
+    "from": "3.5"
+  },
+  "history": [
+    {
+      "game_version": "3.5",
+      "summary": "Listed in the Version 3.5 events catalogue as New Permanent Gameplay.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

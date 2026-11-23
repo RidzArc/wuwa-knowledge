@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "sanguis-plateaus-2-6",
+  "entity_type": "event",
+  "names": {
+    "en": "Sanguis Plateaus"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.6 notes, as catalogued by SenseOS, and classed as Area Events."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.6 — Sanguis Plateaus",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Area Events",
+  "active_versions": {
+    "from": "2.6"
+  },
+  "history": [
+    {
+      "game_version": "2.6",
+      "summary": "Listed in the Version 2.6 events catalogue as Area Events.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

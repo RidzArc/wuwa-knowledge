@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "back-to-solaris-3-7",
+  "entity_type": "event",
+  "names": {
+    "en": "Back to Solaris"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.6 to 3.7 notes, as catalogued by SenseOS, and classed as Web Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.6, 3.3, 3.7 — Back to Solaris",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Web Event",
+  "active_versions": {
+    "from": "2.6",
+    "to": "3.7"
+  },
+  "history": [
+    {
+      "game_version": "2.6",
+      "summary": "Listed in the Version 2.6 events catalogue as Other.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "3.3",
+      "summary": "Listed in the Version 3.3 events catalogue as Web Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "3.7",
+      "summary": "Listed in the Version 3.7 events catalogue as Web Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

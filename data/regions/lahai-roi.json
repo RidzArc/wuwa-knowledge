@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "id": "lahai-roi",
+  "entity_type": "region",
+  "names": {
+    "en": "Lahai-Roi"
+  },
+  "summary": {
+    "en": "Lahai-Roi is listed by SenseOS as a region introduced in Version 3.0."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/versions/",
+      "locator": "Version 3.0 > New > Regions — Lahai-Roi",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS versions page lists the region among a version's new additions; compiled from Kuro patch notes."
+    }
+  ],
+  "description": {
+    "en": "Lahai-Roi is listed by SenseOS as a region introduced in Version 3.0."
+  }
+}
