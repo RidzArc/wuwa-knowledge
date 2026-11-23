@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-106900002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Hymn of the Sea of Clouds: Storm"
+  },
+  "summary": {
+    "en": "The time has come to unravel the secrets of the Forbidden Archive..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=106900002 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_106900002_QuestName_106_2 / Quest_106900002_QuestDesc_106_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

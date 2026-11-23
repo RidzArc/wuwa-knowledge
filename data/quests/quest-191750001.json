@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-191750001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Faithful Heart Tested at Skyfall: Epilogue"
+  },
+  "summary": {
+    "en": "The Crisis at the Skyworks has come to an end, and Danjin has found her path. It is a treacherous one, but with the light pulsating in her jade pendant and your words in her heart, she no longer fears what lies ahead."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=191750001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_191750001_QuestName_191_1 / Quest_191750001_QuestDesc_191_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

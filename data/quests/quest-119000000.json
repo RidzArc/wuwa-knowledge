@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-119000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Beneath a Melting Night Sky"
+  },
+  "summary": {
+    "en": "Not long after the Stridergate incident, the Spacetrek Collective informs you that Denia is awake and being kept in isolation. To learn the Fractsidus's next step and open new directions for future research, you head to the infirmary to negotiate with Denia. There, she offers you a \"deal.\" In exchange, you'll need to stay with her for her birthday..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=119000000 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_119000000_QuestName_119_1 / Quest_119000000_QuestDesc_119_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

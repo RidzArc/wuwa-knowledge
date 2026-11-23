@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-106000005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Ragunna Holiday"
+  },
+  "summary": {
+    "en": "Outside Ragunna City, you run into Phoebe, who's on vacation. After the Carnevale, she decides to go on a pilgrimage to restore her peace of mind. Eager to show you Ragunna's wonders, she invites you to travel with her. Will this journey lead you to the answers you seek?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=106000005 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_106000005_QuestName_106_1 / Quest_106000005_QuestDesc_106_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

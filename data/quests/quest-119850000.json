@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-119850000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Sunny Season"
+  },
+  "summary": {
+    "en": "Now that Denia's gone missing, Arman invites you to discuss something about her at the Research Institute."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=119850000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_119850000_QuestName_119_1 / Quest_119850000_QuestDesc_119_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

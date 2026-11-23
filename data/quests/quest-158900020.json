@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-158900020",
+  "entity_type": "quest",
+  "names": {
+    "en": "Margherita's Daily Special V"
+  },
+  "summary": {
+    "en": "Despite her many failures, you've decided to give Lelia one more chance. Will she succeed this time?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=158900020 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_158900020_QuestName_158_2 / Quest_158900020_QuestDesc_158_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

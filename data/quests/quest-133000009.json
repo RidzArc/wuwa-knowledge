@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-133000009",
+  "entity_type": "quest",
+  "names": {
+    "en": "Truthseeker's Pass (Quest 133000009)"
+  },
+  "summary": {
+    "en": "According to Xinyi, Hongzhen's Mayor, Jinhsi has gone off to Truthseeker's Pass, or the Court of Savantae Ruins. The Cipher Key stored in the heart of Truthseeker's Pass is a precondition to opening Mianloong Chamber and the audience with Jué, the Sentinel."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=133000009 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_133000009_QuestName_0_1 / Quest_133000009_QuestDesc_0_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 133000009 (from questdata.json)."
+    }
+  }
+}

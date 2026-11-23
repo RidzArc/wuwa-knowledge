@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-318750000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Second Coming of Solaris (Ultra)"
+  },
+  "summary": {
+    "en": "In Jinzhou, you come across a man who appears to be distressed. He claims to have survived a mysterious attack…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=318750000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_318750000_QuestName_318_2 / Quest_318750000_QuestDesc_318_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

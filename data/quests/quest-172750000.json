@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-172750000",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Super, Ultra, Extreme... Super Challenge!"
+  },
+  "summary": {
+    "en": "The Super Cloud Ride Challenge is now open, designed specifically to push the driving skills of the Xuanfang Wardens to the next level.\nSprint, drift, and overtake—feel the absolute limit roar past your ears on the racetrack!"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=172750000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_172750000_QuestName_172_1 / Quest_172750000_QuestDesc_172_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

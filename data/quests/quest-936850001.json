@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-936850001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Uncovering Past Heroes"
+  },
+  "summary": {
+    "en": "The clouds above bear witness to echoing battle cries, the wild lands remember the footsteps of warriors, and rushing currents carry the fiery passion of the brave. Here, every corner holds shining tributes to a glorious history. The towering cities, spires, and mighty walls forged by the people of the Septimont stand as enduring proof of their strength and resolve.\n\nAt the harbor, you meet a quarreling father and daughter. This unexpected encounter sets you on a journey to uncover the rich history of Septimont..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=936850001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_936850001_QuestName_936_1 / Quest_936850001_QuestDesc_936_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

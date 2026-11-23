@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-261000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Days Without Number"
+  },
+  "summary": {
+    "en": "At Chenghuai's request, you travel to the Heart of Flames to investigate an anomalous disturbance. However, a strange dancer stands in your way at the very destination..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=261000000 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_261000000_QuestName_261_1 / Quest_261000000_QuestDesc_261_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

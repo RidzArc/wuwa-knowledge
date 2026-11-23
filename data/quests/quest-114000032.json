@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-114000032",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Star That Voyages Far (Quest 114000032)"
+  },
+  "summary": {
+    "en": "The road trip movie is nearing its end, and your journey together has truly made her happy and content."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=114000032 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_114000032_QuestName_114_1 / Quest_114000032_QuestDesc_114_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 114000032 (from questdata.json)."
+    }
+  }
+}

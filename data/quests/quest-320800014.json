@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-320800014",
+  "entity_type": "quest",
+  "names": {
+    "en": "Lahai-Roi Blocks"
+  },
+  "summary": {
+    "en": "Outside the Mind Dive Arcade, a student named Tetoris beckons you to try the latest \"Game of the Year,\" Lahai-Roi Blocks. The game has many wondrous properties, or so she claims..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=320800014 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_320800014_QuestName_320_1 / Quest_320800014_QuestDesc_320_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

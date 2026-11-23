@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-880000029",
+  "entity_type": "quest",
+  "names": {
+    "en": "Professional Inheritance (Quest 880000029)"
+  },
+  "summary": {
+    "en": "Uncle Dong has found a treasure left by an ancient person. This could prove to be a must-see of his stall, \"Thus Says the Moon\".\n\nUnlock a new Companion after completing this quest."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=880000029 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_880000029_QuestName_880_3 / Quest_880000029_QuestDesc_880_3",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 880000029 (from questdata.json)."
+    }
+  }
+}

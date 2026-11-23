@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-181850001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Daily Lahai-Roi Castaway I"
+  },
+  "summary": {
+    "en": "Ever since the rift appeared, more and more castaway objects from Lahai-Roi have been showing up in Honami City. Recently, KU-Shosho seems eager to speak with you."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=181850001 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_181850001_QuestName_181_2 / Quest_181850001_QuestDesc_181_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

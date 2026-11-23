@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-197750003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Full Throttle! Bolt & Blitz! (Quest 197750003)"
+  },
+  "summary": {
+    "en": "The test concluded successfully. It's time to report back to Kinova."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=197750003 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_197750003_QuestName_197_1 / Quest_197750003_QuestDesc_197_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 197750003 (from questdata.json)."
+    }
+  }
+}

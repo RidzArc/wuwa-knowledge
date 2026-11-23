@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125900000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Thaw of Eons (Quest 125900000)"
+  },
+  "summary": {
+    "en": "Thaw of Eons (Quest 125900000) is a Main Quests entry in the datamined v3.8 quest data."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125900000 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_125900000_QuestName_125_1 / Quest_125900000_QuestDesc_125_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 125900000 (from questdata.json)."
+    }
+  }
+}

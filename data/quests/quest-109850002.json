@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-109850002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Walk the Path of the Dragon"
+  },
+  "summary": {
+    "en": "Jocaresa asked for your help collecting Remnant Energy crystals from the dragon bones. She claims this could grant you the power of an ancient dragon."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=109850002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_109850002_QuestName_109_2 / Quest_109850002_QuestDesc_109_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125000093",
+  "entity_type": "quest",
+  "names": {
+    "en": "Save the World? Save the Cat! (Quest 125000093)"
+  },
+  "summary": {
+    "en": "The Kitty Rescue Team encountered difficulties during the process of rescuing cats. Please help the team and bring the stray cat to Xiaoju."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125000093 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_125000093_QuestName_0_2 / Quest_125000093_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 125000093 (from questdata.json)."
+    }
+  }
+}

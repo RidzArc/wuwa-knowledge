@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-181700001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Overflowing Picture Book"
+  },
+  "summary": {
+    "en": "You meet Alix, who carries a picture book filled with landscapes from across Rinascita. But its colors have all faded, leaving him heartbroken. Moved by his sorrow, you decide to restore the book's lost hues and help bring its beauty back to life."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=181700001 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_181700001_QuestName_181_1 / Quest_181700001_QuestDesc_181_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-158800014",
+  "entity_type": "quest",
+  "names": {
+    "en": "A Blaze in the Dark"
+  },
+  "summary": {
+    "en": "You witness a crime at the stroke of midnight. To your surprise, a familiar figure appears at the scene..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=158800014 (Type=3); Textmaps/en/multi_text/MultiText.json Quest_158800014_QuestName_158_1 / Quest_158800014_QuestDesc_158_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Companion Stories"
+}

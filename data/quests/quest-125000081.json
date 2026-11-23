@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125000081",
+  "entity_type": "quest",
+  "names": {
+    "en": "Replica of Past Days"
+  },
+  "summary": {
+    "en": "The Jinzhou Riverside Games will be suspended because of an anomalous emergency. You and Jiyan decide to go to the source of anomaly to find out..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125000081 (Type=3); Textmaps/en/multi_text/MultiText.json Quest_125000081_QuestName_0_2 / Quest_125000081_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Companion Stories"
+}

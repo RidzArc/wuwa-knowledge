@@ -84,6 +84,18 @@
       "license_note": "Unofficial fan content. Summarise version facts with attribution; do not reproduce artwork.",
       "status": "active",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "arikatsu-wuthering-data",
+      "title": "Arikatsu/WutheringWaves_Data — game version 3.8 snapshot",
+      "publisher": "Arikatsu (datamined client files)",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "source_type": "datamine",
+      "default_fact_class": "datamined",
+      "reliability_note": "Datamined Wuthering Waves client configuration (BinData) with English localisation textmaps (Textmaps/en/multi_text/MultiText.json) for game version 3.8. Used for quest and achievement identifiers, types, English names, descriptions and hidden flags. These are values from the game client, not developer-published documentation; a single snapshot does not establish debut versions.",
+      "license_note": "Community datamine of game files. Attribute the source, summarise text, and do not redistribute artwork.",
+      "status": "active",
+      "added_at": "2026-11-23"
     }
   ]
 }

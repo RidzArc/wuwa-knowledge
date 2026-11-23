@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-400309",
+  "entity_type": "achievement",
+  "names": {
+    "en": "Cosmic Trajectory Wanderer"
+  },
+  "summary": {
+    "en": "Cosmic Trajectory Wanderer is a Voices achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=400309; achievementgroup.json GroupId=4003; MultiText.json Achievement_400309_Name / Achievement_400309_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=4003 -> Category=4, then the config's Name key 'AchievementCategory_4_Name' in Textmaps/en/multi_text/MultiText.json."
+    }
+  },
+  "category": "Voices",
+  "description": {
+    "en": "Clear Endless Galaxy Track 7 in \"Star Bouncing.\""
+  },
+  "hidden": false
+}

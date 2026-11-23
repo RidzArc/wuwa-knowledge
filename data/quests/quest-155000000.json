@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-155000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Sail Day, Captain!"
+  },
+  "summary": {
+    "en": "You find yourself caught in a gamble between Brant and the crew, and before you can protest, the title of one-day captain of the Fool's Troupe is thrust upon you.\nAre you ready, Captain? Adventure awaits!"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=155000000 (Type=3); Textmaps/en/multi_text/MultiText.json Quest_155000000_QuestName_155_2 / Quest_155000000_QuestDesc_155_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Companion Stories"
+}

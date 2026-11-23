@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-161850000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Where Sky is Clear and Glory Shines: Guardian Tower"
+  },
+  "summary": {
+    "en": "Centuries ago, a lone Gladiator and his servant stood watch in a coastal tower, far from the arenas and deep within the wilderness. Now, the tower bears the scars of the encroaching Dark Tide—weathered, cracked, but still standing, like a gravestone to a forgotten tale.\nRecently, a young ecologist has been seen wandering near the tower, drawn by a familiar roar echoing from within..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=161850000 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_161850000_QuestName_161_1 / Quest_161850000_QuestDesc_161_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

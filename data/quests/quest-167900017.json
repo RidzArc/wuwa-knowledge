@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-167900017",
+  "entity_type": "quest",
+  "names": {
+    "en": "Shadows of the Past (Quest 167900017)"
+  },
+  "summary": {
+    "en": "The Fisalia family's heir seems to have a request.\nIn Thessaleo Fells, a mysterious Terminal is flickering with ominous light. What secrets of the past might it hold?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=167900017 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_167900017_QuestName_167_1 / Quest_167900017_QuestDesc_167_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 167900017 (from questdata.json)."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-880000034",
+  "entity_type": "quest",
+  "names": {
+    "en": "Set Sail! Pro Angler!"
+  },
+  "summary": {
+    "en": "Sunshine, beach, ocean… and fish! Rinascita, surrounded entirely by the sea, thrives on its love for fishing. A young man named Ishmael will guide you to the Riccioli Islands, a fishing paradise like no other..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=880000034 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_880000034_QuestName_880_1 / Quest_880000034_QuestDesc_880_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-152750005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Lollo Campaign: Navigation II"
+  },
+  "summary": {
+    "en": "The Day 2 Campaign content has been updated to include new maintenance and navigation features. Test out the new functions and see how they enhance your experience!"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=152750005 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_152750005_QuestName_152_1 / Quest_152750005_QuestDesc_152_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

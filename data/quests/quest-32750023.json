@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-32750023",
+  "entity_type": "quest",
+  "names": {
+    "en": "Puzzle of Puzzles (Quest 32750023)"
+  },
+  "summary": {
+    "en": "The Pioneer Association is offering generous prizes for \"Hsin's Fortuity\", among them is the surprise jackpot, and Changli manages to draw it. To make things more dramatic, the prize is a treasure map about a Court of Savantae legacy...\n\nUnlock a new Companion after completing this quest."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=32750023 (Type=15); Textmaps/en/multi_text/MultiText.json Quest_139700002_QuestName_139_1 / Quest_139700002_QuestDesc_139_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 32750023 (from questdata.json)."
+    }
+  }
+}

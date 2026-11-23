@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-145000004",
+  "entity_type": "quest",
+  "names": {
+    "en": "From the Echoes of Destruction (Quest 145000004)"
+  },
+  "summary": {
+    "en": "The future is still unknown, and the past remains buried beneath the waves. After your journey across Mt. Firmament, all clues now point to a hidden island in the sea—the Black Shores. Yangyang's message hints that in the Port City of Guixu, you might find the Bloom Bearer now stationed in Jinzhou..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=145000004 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_145000004_QuestName_0_1 / Quest_145000004_QuestDesc_0_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 145000004 (from questdata.json)."
+    }
+  }
+}

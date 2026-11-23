@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-264800006",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Strings Remember: Fourth String"
+  },
+  "summary": {
+    "en": "Before you know it, it's time for Qingxiao to test how far your guqin playing has come. Head to the courtyard at Boughrest Ridge to keep the appointment."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=264800006 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_264800006_QuestName_264_2 / Quest_264800006_QuestDesc_264_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-139700004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Do Echoids Dream of Electric Sheep?"
+  },
+  "summary": {
+    "en": "You found Cosmos, Encore's wooly companion, by a mysterious gate. Some kind of test seems to be running behind the gate and it needs your assistance.\nDuring the test, Cosmos will provide Echoids to significantly boost Resonators' combat power.\nYou can complete the task with your friends."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=139700004 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_139700004_QuestName_139_1 / Quest_139700004_QuestDesc_139_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

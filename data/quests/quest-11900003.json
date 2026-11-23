@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-11900003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Mountain Hunter II"
+  },
+  "summary": {
+    "en": "A group of Tacet Discords are contaminating the water source leading to the waterfall. Defeat them before they can cause irreparable damage."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=11900003 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_11900003_QuestName_11_1 / Quest_11900003_QuestDesc_11_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}
