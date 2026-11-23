@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "illuminator-theater",
+  "entity_type": "enemy",
+  "names": {
+    "en": "Illuminator Theater"
+  },
+  "summary": {
+    "en": "Illuminator Theater is listed by SenseOS's Wuthering Waves interactive map as an elite enemy (SenseOS map category 'Elite enemy'). Map(s): overworld."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/interactive-map/",
+      "locator": "Interactive map category 'elite' — Illuminator Theater",
+      "retrieved_at": "2026-11-23",
+      "note": "Name, classification and Echo/drop notes from SenseOS's interactive map data (https://senseos.gg/data/wuthering-waves/map.json?v=2899d7b3), checked 2026-11-06; map data is Kuro's official map with the game's own English names."
+    }
+  ],
+  "enemy_class": "Elite",
+  "is_boss": false
+}

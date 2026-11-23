@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "lady-of-the-sea",
+  "entity_type": "enemy",
+  "names": {
+    "en": "Lady of the Sea"
+  },
+  "summary": {
+    "en": "Lady of the Sea is listed by SenseOS's Wuthering Waves interactive map as a boss (SenseOS map category 'Boss'). Map note: Materials for Chisa and Iuno. Map(s): overworld."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/interactive-map/",
+      "locator": "Interactive map category 'boss' — Lady of the Sea",
+      "retrieved_at": "2026-11-23",
+      "note": "Name, classification and Echo/drop notes from SenseOS's interactive map data (https://senseos.gg/data/wuthering-waves/map.json?v=2899d7b3), checked 2026-11-06; map data is Kuro's official map with the game's own English names."
+    }
+  ],
+  "enemy_class": "Boss",
+  "is_boss": true
+}
