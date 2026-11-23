@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-142000004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Trials of Old"
+  },
+  "summary": {
+    "en": "A secret letter finds its way to your hands.\nIt tells of a mysterious trial at Porto-Veno Castle, one with unmistakable links to the Fisalia family...\n\n<color=highlight>Hidden rewards can be found in this area.</color>"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=142000004 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_142000004_QuestName_142_1 / Quest_142000004_QuestDesc_142_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

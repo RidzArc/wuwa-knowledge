@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-880000039",
+  "entity_type": "quest",
+  "names": {
+    "en": "I Alone Survived"
+  },
+  "summary": {
+    "en": "The sea has calmed, but Captain Ahab and his crew are gone. Ishmael, who first brought you to the Riccioli Islands, seems to be studying the relics left behind by the legendary captain…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=880000039 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_880000039_QuestName_880_1 / Quest_880000039_QuestDesc_880_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

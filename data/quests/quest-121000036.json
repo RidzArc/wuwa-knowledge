@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-121000036",
+  "entity_type": "quest",
+  "names": {
+    "en": "Small Wooly, Big Adventures"
+  },
+  "summary": {
+    "en": "While in Jinzhou, you run into Encore on vacation. She extends a special invitation to you—\nThe adventure is about to begin! As Encore's closest friend, will you join the Wooly Warrior on this exciting journey?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=121000036 (Type=3); Textmaps/en/multi_text/MultiText.json Quest_121000036_QuestName_121_1 / Quest_121000036_QuestDesc_121_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Companion Stories"
+}

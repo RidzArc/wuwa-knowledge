@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-109850001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Plushie Expedition Squad"
+  },
+  "summary": {
+    "en": "In Septimont, you received a message from Fulmine: A tiny plushie expedition squad from Ragunna has somehow arrived here too…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=109850001 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_109850001_QuestName_109_1 / Quest_109850001_QuestDesc_109_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

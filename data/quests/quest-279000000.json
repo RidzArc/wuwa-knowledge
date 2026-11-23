@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-279000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Past Dreams, Traced Seals"
+  },
+  "summary": {
+    "en": "Entrusted by Hsin, Suoming invites you to revisit the Simulacrum Nexus of Mengzhou. Although you still have many questions about Hsin's intentions, you embark on the journey once more..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=279000000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_279000000_QuestName_279_1 / Quest_279000000_QuestDesc_279_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

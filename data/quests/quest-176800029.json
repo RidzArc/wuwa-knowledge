@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-176800029",
+  "entity_type": "quest",
+  "names": {
+    "en": "A Snowbound Order from Cobalt Blue"
+  },
+  "summary": {
+    "en": "A vague order of unknown origin keeps appearing in the ordering system again and again. It feels as though someone on the other end is waiting for a response or perhaps it's only a belated echo. As the season of the melting snowline returns, will you trace the origin of this order and discover where it truly belongs?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=176800029 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_176800029_QuestName_176_1 / Quest_176800029_QuestDesc_176_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

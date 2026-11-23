@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-134750001",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Hidden Treasure of the Black Shores"
+  },
+  "summary": {
+    "en": "After following the clues, you discover the room said to conceal hidden treasures. Yet, it appears to be just an ordinary room…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=134750001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_134750001_QuestName_134_1 / Quest_134750001_QuestDesc_134_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

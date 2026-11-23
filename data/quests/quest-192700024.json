@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-192700024",
+  "entity_type": "quest",
+  "names": {
+    "en": "Science Gone Mad I"
+  },
+  "summary": {
+    "en": "You receive a mis-sent message: Ronan claims to have witnessed the \"miraculous evolution of a Kronapuff\" and excitedly invites you to see it…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=192700024 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_192700024_QuestName_192_1 / Quest_192700024_QuestDesc_192_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

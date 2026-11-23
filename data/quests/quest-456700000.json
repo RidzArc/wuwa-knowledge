@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-456700000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Tides, the Shores, and the Aqua-Blue Night"
+  },
+  "summary": {
+    "en": "Your time at the Second Solaris School has come to a temporary end.\nBack in Solaris, the Shorekeeper's words still linger in your mind. There are still questions left unanswered, and perhaps it's time to ask her in person..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=456700000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_456700000_QuestName_456_1 / Quest_456700000_QuestDesc_456_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

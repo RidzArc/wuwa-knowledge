@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-880000036",
+  "entity_type": "quest",
+  "names": {
+    "en": "Love in the Time of Fishing"
+  },
+  "summary": {
+    "en": "A sailor named Starbuck has fallen into mental turmoil—rumor has it, a fish drove him to this state..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=880000036 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_880000036_QuestName_880_1 / Quest_880000036_QuestDesc_880_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

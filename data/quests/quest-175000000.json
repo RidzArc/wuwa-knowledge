@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-175000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "A Stranger in a Strange Land"
+  },
+  "summary": {
+    "en": "In this battle that sealed the fate of Rinascita, its people rose in defiance. And among them stood another, a swordsman of Huanglong, guided across the seas by Huanglong Mingting to lend you his strength. He fought as one among the countless souls drawn to this hour, but the story of his own journey, and the shadows of his past, remain known to few…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=175000000 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_175000000_QuestName_175_1 / Quest_175000000_QuestDesc_175_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

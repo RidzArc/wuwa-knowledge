@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162750012",
+  "entity_type": "quest",
+  "names": {
+    "en": "From the Snow White (Quest 162750012)"
+  },
+  "summary": {
+    "en": "In front of Ero's tent, a pile of mysterious objects has appeared out of nowhere. Is this a troublesome mess or the beginning of a story? Go talk to Ero and find out what's going on."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162750012 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_162750012_QuestName_162_1 / Quest_162750012_QuestDesc_162_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 162750012 (from questdata.json)."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125000106",
+  "entity_type": "quest",
+  "names": {
+    "en": "Defeat the TDs (Quest 125000106)"
+  },
+  "summary": {
+    "en": "Tacet Discords are found in the wild mimicking creatures. Go and eliminate them."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125000106 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_125000106_QuestName_0_2 / Quest_125000106_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 125000106 (from questdata.json)."
+    }
+  }
+}

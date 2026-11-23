@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162750008",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Answer Is Where a River of Stars Falls"
+  },
+  "summary": {
+    "en": "Return to Forever Fest to see which companions have shown up today, and see if Lumi has uncovered something new."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162750008 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_162750008_QuestName_162_1 / Quest_162750008_QuestDesc_162_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

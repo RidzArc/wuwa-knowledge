@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125000080",
+  "entity_type": "quest",
+  "names": {
+    "en": "Riverside Games"
+  },
+  "summary": {
+    "en": "You have received an invitation letter from Wenshu. It mentions that the\"Jinzhou Riverside Games\" will be held soon. Go to the coordinates enclosed in the letter and have a look."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125000080 (Type=3); Textmaps/en/multi_text/MultiText.json Quest_125000080_QuestName_0_2 / Quest_125000080_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Companion Stories"
+}

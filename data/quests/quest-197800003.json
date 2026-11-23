@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-197800003",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Film-Loving Ghost Miko"
+  },
+  "summary": {
+    "en": "You catch wind of a “Film-Loving Ghost Miko” urban legend in the Academy's group chat. You decide to head to the screening room to check it out."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=197800003 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_197800003_QuestName_197_2 / Quest_197800003_QuestDesc_197_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

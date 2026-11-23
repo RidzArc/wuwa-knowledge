@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162800000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Where to Watch the Fireworks Show?"
+  },
+  "summary": {
+    "en": "In the Academy, you come across a student who seems to be having trouble with a TARD-E Unit…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162800000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_162800000_QuestName_162_1 / Quest_162800000_QuestDesc_162_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

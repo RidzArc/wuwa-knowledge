@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-200800000",
+  "entity_type": "quest",
+  "names": {
+    "en": "If Dreams Still Reverberate"
+  },
+  "summary": {
+    "en": "The Ivory Gatekeeper has sent you an SOS over WavesLine! The gate in the depths of the Somnoire—the one that should never be opened, the one you once shut—has somehow come open again. Now, terrifying Nightmares are once again running rampant in the Somnoire..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=200800000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_200800000_QuestName_200_2 / Quest_200800000_QuestDesc_200_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

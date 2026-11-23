@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-165800018",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Happiness Spell"
+  },
+  "summary": {
+    "en": "As the Celebration comes to an end, Sigrika is waiting for you. She wants to \"freeze\" this moment of excitement in a photo, and you're an indispensable part of it."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=165800018 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_165800018_QuestName_165_1 / Quest_165800018_QuestDesc_165_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

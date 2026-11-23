@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-310000040",
+  "entity_type": "quest",
+  "names": {
+    "en": "Remnants of the Past Days"
+  },
+  "summary": {
+    "en": "You've collected some \"Sonance Caskets\". It seems to fall in the interest of the local Relic Merchant Chenpi."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=310000040 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_310000040_QuestName_0_2 / Quest_310000040_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

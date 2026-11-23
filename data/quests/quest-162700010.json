@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162700010",
+  "entity_type": "quest",
+  "names": {
+    "en": "Purify the Tapes of Last Words"
+  },
+  "summary": {
+    "en": "When the Void Storm consumes personnel carrying a Cassette, the magnetic moment within the device becomes corrupted, reducing it to a Tape of Last Words. The encoded information is rendered unreadable.\nA Mechasout in a Solsworn apparel is now collecting these Tapes of Last Words in the hope of \"cleansing\" the Voidmatter corruption and restoring the data once preserved within them."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162700010 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_162700010_QuestName_162_1 / Quest_162700010_QuestDesc_162_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

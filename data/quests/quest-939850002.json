@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-939850002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Duel of Destiny"
+  },
+  "summary": {
+    "en": "Two legendary Gladiators are about to face their destined duel atop the tower. Sulpicia asks you to learn the story behind it…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=939850002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_939850002_QuestName_939_1 / Quest_939850002_QuestDesc_939_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

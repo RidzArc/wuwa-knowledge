@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-171700002",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Present and the Future"
+  },
+  "summary": {
+    "en": "You return to Ragunna to see whether the aftermath of the Fabricatorium of the Deep reached the people there, but unexpectedly run into Zani in the city. Might as well talk to her to catch up with the situation."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=171700002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_171700002_QuestName_171_1 / Quest_171700002_QuestDesc_171_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

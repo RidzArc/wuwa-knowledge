@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-915000005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Song of the Heart Sword (Quest 915000005)"
+  },
+  "summary": {
+    "en": "To trace the anomaly to its source, you and Qingxiao ventured into the Manifold Sanctum, only to find that Xuanfang Hold's control mainframe had been eroded by Reverberations. As the Sanctum, and then all of Xuanfang Hold, took to the air, the two of you fell into a deep valley..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=915000005 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_915000005_QuestName_915_1 / Quest_915000005_QuestDesc_915_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 915000005 (from questdata.json)."
+    }
+  }
+}

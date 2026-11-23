@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-161000002",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Adventures of Plushie Squad (Quest 161000002)"
+  },
+  "summary": {
+    "en": "As your adventure comes to an end, you learn that the Plushie Village still has another surprise waiting for you."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=161000002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_161000002_QuestName_161_1 / Quest_161000002_QuestDesc_161_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 161000002 (from questdata.json)."
+    }
+  }
+}

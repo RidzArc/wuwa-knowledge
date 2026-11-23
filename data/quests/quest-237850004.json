@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-237850004",
+  "entity_type": "quest",
+  "names": {
+    "en": "No Date for Return: Epilogue III"
+  },
+  "summary": {
+    "en": "Among the residents you once visited, only Qiuniang's family remains, thus you decide to go check on them."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=237850004 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_237850004_QuestName_237_1 / Quest_237850004_QuestDesc_237_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

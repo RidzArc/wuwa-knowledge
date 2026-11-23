@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-133850000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Banners Never Fall (Quest 133850000)"
+  },
+  "summary": {
+    "en": "The \"Banners Never Fall\" Challenges is about to end. Brave Gladiator, it's time to claim your glory!"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=133850000 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_133850000_QuestName_133_2 / Quest_133850000_QuestDesc_133_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 133850000 (from questdata.json)."
+    }
+  }
+}

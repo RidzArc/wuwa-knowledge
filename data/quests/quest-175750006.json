@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-175750006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Lollo Campaign III (Quest 175750006)"
+  },
+  "summary": {
+    "en": "This third errand is from a mysterious lady. Who knew Heliobane Fungia had beautifying properties?\nPlease complete Main Quest Chapter II Act 3 \"What Yesterday Wept, Today Doth Sing\" if you are unable to deliver the quest item."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=175750006 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_175750006_QuestName_175_1 / Quest_175750006_QuestDesc_175_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 175750006 (from questdata.json)."
+    }
+  }
+}

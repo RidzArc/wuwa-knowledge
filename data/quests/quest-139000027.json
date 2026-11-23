@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-139000027",
+  "entity_type": "quest",
+  "names": {
+    "en": "First Resonance"
+  },
+  "summary": {
+    "en": "As the city lights twinkle, friendly faces beckon you to join them in the bustling border town. Immerse yourself in its prosperous yet tranquil ambiance."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=139000027 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_139000027_QuestName_0_2 / Quest_139000027_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

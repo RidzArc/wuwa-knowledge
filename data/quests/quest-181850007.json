@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-181850007",
+  "entity_type": "quest",
+  "names": {
+    "en": "Daily Lahai-Roi Castaway VII"
+  },
+  "summary": {
+    "en": "The search for castaway objects is coming to an end. As usual, you head to Shashou Cafe…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=181850007 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_181850007_QuestName_181_2 / Quest_181850007_QuestDesc_181_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

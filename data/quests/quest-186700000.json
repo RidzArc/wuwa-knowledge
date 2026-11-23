@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-186700000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Deep Sea Survey"
+  },
+  "summary": {
+    "en": "The Fabricatorium of the Deep has stirred beneath the waves, its unrest quietly noted by the nobles and the Order. To prevent further disruption to the lives of the people of Ragunna and to avoid unnecessary panic, both sides held a rare private meeting. In an unprecedented move, they reached a consensus: a full re-survey of the facility must be conducted to inform joint discussions on the fate of the Fabricatorium and the Common Echoes it holds. As the only one to return from that place unscathed, you are undoubtedly the best person to lead this expedition."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=186700000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_186700000_QuestName_186_1 / Quest_186700000_QuestDesc_186_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

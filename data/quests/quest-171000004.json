@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-171000004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Dreamcatchers in the Secret Gardens (Quest 171000004)"
+  },
+  "summary": {
+    "en": "The Dreamer seals her heart and surrenders to a world of dreams beyond mortal sight. In this hidden realm built upon melancholy melodies, she walks a path of fragile hope and delusions without looking back. But the dreams she longs to realize have long been tangled up in shadow and deceit. Beneath the lofty facade of the Orchestrator, who seems to have everything, is but a wretched, pitiful soul, drowning in her own illusions.\n\nIn the end, will this dream of blooming and withering be a sweet reverie or a haunting nightmare?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=171000004 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_171000004_QuestName_171_1 / Quest_171000004_QuestDesc_171_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 171000004 (from questdata.json)."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-886000001",
+  "entity_type": "quest",
+  "names": {
+    "en": "By Moon's Fated Light"
+  },
+  "summary": {
+    "en": "With the Sovereign slain, you attend the victory ceremony by invitation of Ceremonial Officer Bruno. The celebration honors the new Hero of Heroes and those who stood by their side amidst the crackling bonfire and joyous cheers of the crowd... Now that the countless petals are to be thrown into the sky to become the rain of glory and triumph, you might finally reunite with the girl you have never forgotten in a way even beyond fate's grasp."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=886000001 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_886000001_QuestName_886_1 / Quest_886000001_QuestDesc_886_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

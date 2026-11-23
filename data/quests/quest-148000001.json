@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-148000001",
+  "entity_type": "quest",
+  "names": {
+    "en": "When Colors Fade"
+  },
+  "summary": {
+    "en": "A vibrant painting in the wild, a landscape drained of its colors, and a mysterious, suspicious communication...\nWhat is the true intent behind the caller? Head to Egla Town and speak with her to uncover the truth."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=148000001 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_148000000_QuestName_148_1 / Quest_148000000_QuestDesc_148_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

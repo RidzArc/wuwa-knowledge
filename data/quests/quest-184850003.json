@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-184850003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Survey: Dimmr Deep!"
+  },
+  "summary": {
+    "en": "Collect and deliver Type-T Restoratives to progress the Voidbane Eldertree Restoration in the Dimmr Deep."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=184850003 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_184850003_QuestName_184_2 / Quest_184850003_QuestDesc_184_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

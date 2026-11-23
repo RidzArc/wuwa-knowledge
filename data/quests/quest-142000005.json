@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-142000005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Shadow of the Towers: Command Rise"
+  },
+  "summary": {
+    "en": "Itzel suggests that Liel might be in the nearby rise. So the three of you decide to venture inside to search for Liel.\n\n<color=highlight>Hidden rewards can be found in this area.</color>"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=142000005 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_142000005_QuestName_142_1 / Quest_142000005_QuestDesc_142_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

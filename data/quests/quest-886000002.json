@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-886000002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Simulacrum of the Heart (Quest 886000002)"
+  },
+  "summary": {
+    "en": "The Waking Moon Festival is drawing near in the Land of Xuanfang, yet rumors that \"the Hold is doomed to fall\" have begun to spread throughout the city. To find the Sentinel who has long been absent, you decide to head to where Hsin's presence was last felt—the Manifold Sanctum."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=886000002 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_886000002_QuestName_886_1 / Quest_886000002_QuestDesc_886_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 886000002 (from questdata.json)."
+    }
+  }
+}

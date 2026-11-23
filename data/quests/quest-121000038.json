@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-121000038",
+  "entity_type": "quest",
+  "names": {
+    "en": "Flames of Heart"
+  },
+  "summary": {
+    "en": "The curtain has fallen on the grand competitions. Don your medal and travel onward to the Vale of Glory, where you shall make a decision that may change how the story goes."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=121000038 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_121000038_QuestName_121_1 / Quest_121000038_QuestDesc_121_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

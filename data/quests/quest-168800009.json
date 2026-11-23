@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-168800009",
+  "entity_type": "quest",
+  "names": {
+    "en": "Gold Suspended in Shadows"
+  },
+  "summary": {
+    "en": "The New Solar Celebration is just around the corner. Yet, President Lucilla detects a mysterious frequency appearing in the Academy's Dark Side—one that does not belong to the Academy. You suspect it may be the \"reward\" once mentioned by the Grand Architect of the Fractsidus. Determined to uncover the truth behind this anomaly, you venture into the Dark Side alongside Sigrika, a student you encountered there..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=168800009 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_168800009_QuestName_168_2 / Quest_168800009_QuestDesc_168_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-172750001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Art of Explosion"
+  },
+  "summary": {
+    "en": "There's no shortage of people in the Land of Xuanfang who are fascinated by mechanisms, and Xubai is one of them. But no matter how hard he tries, he just can't get the hang of it.\nTo pass the assessment, he's turned to you for help."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=172750001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_172750001_QuestName_172_1 / Quest_172750001_QuestDesc_172_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

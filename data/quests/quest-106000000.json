@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-106000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "When Moonlight Shines in the Forest"
+  },
+  "summary": {
+    "en": "Following the events of the Dim Forest, Qiaomu and Hoohoo decided to stay around the Violet Banyan. They seem particularly interested in the moons of the Violet Banyan."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=106000000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_106000000_QuestName_0_2 / Quest_106000000_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

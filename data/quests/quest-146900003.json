@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-146900003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Among the Shoals and Islands"
+  },
+  "summary": {
+    "en": "Stranded in the wilderness, a determined young woman strives to perform a sacred rite for the Sentinel's well-being. Help her fulfill the Rite of Offering, and uphold this ancient tradition. \nGo to one of the rite's locations based on information from the girl: <color=#ffd12f>North of Xuanji Ridges, at the boundary of yellow and white</color>."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=146900003 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_146900003_QuestName_146_2 / Quest_146900003_QuestDesc_146_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

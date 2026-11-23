@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-200740",
+  "entity_type": "achievement",
+  "names": {
+    "en": "Second Author"
+  },
+  "summary": {
+    "en": "Second Author is a Journey achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=200740; achievementgroup.json GroupId=2007; MultiText.json Achievement_200740_Name / Achievement_200740_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=2007 -> Category=2, then the config's Name key 'AchievementCategory_2_Name' in Textmaps/en/multi_text/MultiText.json."
+    }
+  },
+  "category": "Journey",
+  "description": {
+    "en": "Discover the newly added paper in the Spacetrek Archive: \"A Geological Structure Model of Solaris Using the Dimmr Deep as the Survey Surface.\""
+  },
+  "hidden": false
+}

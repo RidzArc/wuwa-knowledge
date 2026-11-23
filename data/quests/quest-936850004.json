@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-936850004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Virtual Crisis: Frontier Trials"
+  },
+  "summary": {
+    "en": "Tethys's crisis simulation program is getting an upgrade. With newly gathered data from the Black Shores and Rinascita, even harsher scenarios now await those who dare to face the challenge…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=936850004 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_936850004_QuestName_936_1 / Quest_936850004_QuestDesc_936_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

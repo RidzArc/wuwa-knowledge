@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-11900005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Mountain Hunter IV"
+  },
+  "summary": {
+    "en": "A group of Tacet Discords are gathering on the outskirts of Hongzhen. Defeat them before they become a threat to the town."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=11900005 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_11900005_QuestName_11_1 / Quest_11900005_QuestDesc_11_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-181700011",
+  "entity_type": "quest",
+  "names": {
+    "en": "Lollo Genie Campaign: Start"
+  },
+  "summary": {
+    "en": "Maji tells you about his new campaign centered on the Echoes of Ragunna, and you decide to lend him a hand."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=181700011 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_181700011_QuestName_181_2 / Quest_181700011_QuestDesc_181_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-688750006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Autopuppets in Fog Veiled Chambers"
+  },
+  "summary": {
+    "en": "Unlike the self-operating Autopuppets, Fogveil Pagoda's myriad transformations seem guided by an unseen hand...\nWho has been controlling this structure, and for what purpose, for over a century without rest?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=688750006 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_688750006_QuestName_688_2 / Quest_688750006_QuestDesc_688_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

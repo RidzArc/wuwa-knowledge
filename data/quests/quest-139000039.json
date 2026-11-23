@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-139000039",
+  "entity_type": "quest",
+  "names": {
+    "en": "When the Night Knocks"
+  },
+  "summary": {
+    "en": "A mysterious request, a lost delivery, an opening gateway...\n \nIn a realm where dreams and nightmares intertwine, a massive shadow looms around you. It casts a darkness over reality, opening the gateways to dreams across Jinzhou. It asks you, if beauty is fleeting and salvation is futile, why not remain in a dream..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=139000039 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_139000039_QuestName_139_1 / Quest_139000039_QuestDesc_139_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

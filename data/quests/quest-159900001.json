@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-159900001",
+  "entity_type": "quest",
+  "names": {
+    "en": "In the Name of Chivalry II"
+  },
+  "summary": {
+    "en": "As you travel, you hear a familiar voice crying for help. Go and see what's happening."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=159900001 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_159900001_QuestName_159_1 / Quest_159900001_QuestDesc_159_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}
