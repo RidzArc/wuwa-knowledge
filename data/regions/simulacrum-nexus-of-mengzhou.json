@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "id": "simulacrum-nexus-of-mengzhou",
+  "entity_type": "region",
+  "names": {
+    "en": "Simulacrum Nexus of Mengzhou"
+  },
+  "summary": {
+    "en": "Simulacrum Nexus of Mengzhou is listed by SenseOS as a region introduced in Version 3.7."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.7",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/versions/",
+      "locator": "Version 3.7 > New > Regions — Simulacrum Nexus of Mengzhou",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS versions page lists the region among a version's new additions; compiled from Kuro patch notes."
+    }
+  ],
+  "description": {
+    "en": "Simulacrum Nexus of Mengzhou is listed by SenseOS as a region introduced in Version 3.7."
+  }
+}

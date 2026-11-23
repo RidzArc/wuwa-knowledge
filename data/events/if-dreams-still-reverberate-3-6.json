@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "if-dreams-still-reverberate-3-6",
+  "entity_type": "event",
+  "names": {
+    "en": "If Dreams Still Reverberate"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.6 notes, as catalogued by SenseOS, and classed as Featured Co-op Combat Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.6 — If Dreams Still Reverberate",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Featured Co-op Combat Event",
+  "active_versions": {
+    "from": "3.6"
+  },
+  "history": [
+    {
+      "game_version": "3.6",
+      "summary": "Listed in the Version 3.6 events catalogue as Featured Co-op Combat Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

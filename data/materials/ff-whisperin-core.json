@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "ff-whisperin-core",
+  "entity_type": "material",
+  "names": {
+    "en": "FF Whisperin Core"
+  },
+  "summary": {
+    "en": "FF Whisperin Core is a rarity 5 character ascension / skill upgrade material listed on Prydwen's Resonator upgrade pages."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/buling",
+      "locator": "Upgrade Materials > Character Ascension (total) — FF Whisperin Core; listed for buling, camellya, chixia and others",
+      "retrieved_at": "2026-11-23",
+      "note": "Rarity and usage category derived from Prydwen's upgrade-material lists; no obtain method is claimed."
+    }
+  ],
+  "category": "Character Ascension / Skill Upgrade",
+  "rarity": 5
+}

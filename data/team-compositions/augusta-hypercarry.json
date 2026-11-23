@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "augusta-hypercarry",
+  "entity_type": "team_composition",
+  "names": {
+    "en": "Augusta Hypercarry"
+  },
+  "summary": {
+    "en": "Prydwen's Tower of Adversity team tier list (3.6 patch) lists Augusta Hypercarry in tier T1 with Augusta, Iuno, Lynae."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/team-tier-list",
+      "locator": "Team Tier List > Tower of Adversity > T1 > Augusta Hypercarry",
+      "retrieved_at": "2026-11-23",
+      "note": "Prydwen community tier-list placement and listed three-Resonator setup; theorycraft, not official guidance."
+    }
+  ],
+  "members": [
+    {
+      "character_id": "augusta"
+    },
+    {
+      "character_id": "iuno"
+    },
+    {
+      "character_id": "lynae"
+    }
+  ],
+  "rationale": {
+    "en": "Prydwen rates this trio T1 in its Tower of Adversity team tier list; the listed Resonators are Augusta, Iuno, Lynae."
+  }
+}

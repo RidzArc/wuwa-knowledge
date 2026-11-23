@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "memory-travelogue-2-3",
+  "entity_type": "event",
+  "names": {
+    "en": "Memory Travelogue"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.3 notes, as catalogued by SenseOS, and classed as Anniversary Photo Collection Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.3",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.3 — Memory Travelogue",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Anniversary Photo Collection Event",
+  "active_versions": {
+    "from": "2.3"
+  },
+  "history": [
+    {
+      "game_version": "2.3",
+      "summary": "Listed in the Version 2.3 events catalogue as Anniversary Photo Collection Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

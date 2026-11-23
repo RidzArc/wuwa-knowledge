@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "gifts-of-celestial-light-1-1",
+  "entity_type": "event",
+  "names": {
+    "en": "Gifts of Celestial Light"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 1.1 notes, as catalogued by SenseOS, and classed as Daily Login Rewards."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 1.1 — Gifts of Celestial Light",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Daily Login Rewards",
+  "active_versions": {
+    "from": "1.1"
+  },
+  "history": [
+    {
+      "game_version": "1.1",
+      "summary": "Listed in the Version 1.1 events catalogue as Daily Login Rewards.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "rinascita-2-0",
+  "entity_type": "event",
+  "names": {
+    "en": "Rinascita"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.0 notes, as catalogued by SenseOS, and classed as Regional Events."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.0 — Rinascita",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Regional Events",
+  "active_versions": {
+    "from": "2.0"
+  },
+  "history": [
+    {
+      "game_version": "2.0",
+      "summary": "Listed in the Version 2.0 events catalogue as Regional Events.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

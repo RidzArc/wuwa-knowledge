@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "doubled-pawn-matrix-pilot",
+  "entity_type": "endgame_content",
+  "names": {
+    "en": "Doubled Pawn Matrix: Pilot"
+  },
+  "summary": {
+    "en": "Doubled Pawn Matrix: Pilot is an endgame mode; Prydwen's Game Modes guide describes it as boss damage score attack."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/guides/game-modes",
+      "locator": "Game Modes > Doubled Pawn Matrix: Pilot",
+      "retrieved_at": "2026-11-23",
+      "note": "Rules summary from Prydwen's community Game Modes guide; paraphrased, not verbatim."
+    }
+  ],
+  "content_type": "boss damage score attack",
+  "reset_cycle": "Reset with each game version",
+  "rules": {
+    "en": "Fight bosses with teams of Resonators under a 2-minute limit; damage dealt becomes the score. Stability Accords has up to 4 bosses, 3 teams, 10,000 points for full rewards, and 1 Vigor per Resonator (2 for universal supports). Singularity Expansion has endless rounds, 21,000 points for all Astrites and 58,000 for every reward, using 4-6 teams; boss HP rises each round."
+  }
+}

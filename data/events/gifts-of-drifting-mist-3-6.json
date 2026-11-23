@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "gifts-of-drifting-mist-3-6",
+  "entity_type": "event",
+  "names": {
+    "en": "Gifts of Drifting Mist"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.6 notes, as catalogued by SenseOS, and classed as 7-Day Login Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.6 — Gifts of Drifting Mist",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "7-Day Login Event",
+  "active_versions": {
+    "from": "3.6"
+  },
+  "history": [
+    {
+      "game_version": "3.6",
+      "summary": "Listed in the Version 3.6 events catalogue as 7-Day Login Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}
