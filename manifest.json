@@ -29,9 +29,9 @@
     },
     "by_fact_class": {
       "community_theorycraft": 94,
-      "community_verified": 559,
+      "community_verified": 558,
       "datamined": 2122,
-      "official": 215
+      "official": 216
     }
   },
   "files": [
@@ -15446,12 +15446,12 @@
       "type": "character",
       "id": "rover-spectro",
       "record_status": "verified",
-      "fact_class": "community_verified",
+      "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "08f68a30eacb3ee67965bf11e536928871e8fa95c0a06b97cd7a0f71d7d96e03",
-      "bytes": 1390
+      "last_verified_at": "2026-11-29",
+      "sha256": "60d452222a8387b90e98ef1d0343984c554714aa3bc86c38c4c3782a8b4f6466",
+      "bytes": 5299
     },
     {
       "path": "data/characters/sanhua.json",
