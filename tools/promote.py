@@ -46,6 +46,8 @@ def promote(root: Path, allow_update: bool = False, dry_run: bool = False) -> in
         if old is not None:
             if old == new:
                 print(f"unchanged   {rel}")
+                if not dry_run:
+                    src.unlink()
                 continue
             print(f"--- existing vs candidate: {rel}")
             diff = difflib.unified_diff(old.decode("utf-8", "replace").splitlines(True), new.decode("utf-8", "replace").splitlines(True), "existing", "candidate")
