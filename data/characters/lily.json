@@ -6,7 +6,7 @@
     "en": "Lily"
   },
   "summary": {
-    "en": "Lily is a 5-star Spectro Pistols Resonator in Wuthering Waves."
+    "en": "Lily is a 5-star Spectro Pistols Resonator in Wuthering Waves, focused on support, healing, and team DMG amplification."
   },
   "record_status": "verified",
   "fact_class": "official",
@@ -41,13 +41,21 @@
         "senseos-wuwa"
       ],
       "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    },
+    "/role_tags": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Corrected from stale main-dps tag; Patch 3.8 official highlights describe Lily as support/healer focused on traction and DMG amplification."
     }
   },
   "rarity": 5,
   "element": "spectro",
   "weapon_type": "pistols",
   "role_tags": [
-    "main-dps"
+    "support",
+    "healer"
   ],
   "artwork": {
     "splash_art": "https://guide-res.aki-game.net/introduction/material/f1ef1026ebbfcfb125c8cfe4b63de8ad/6cc2275c788f35471d114c4b72dfdf4f.png",

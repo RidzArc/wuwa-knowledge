@@ -6,7 +6,7 @@
     "en": "Lily — Guided Build"
   },
   "summary": {
-    "en": "Build recommendation for Lily from the bundled Kuro guide export."
+    "en": "Build recommendation for Lily as a support/healer from the bundled Kuro guide export."
   },
   "record_status": "draft",
   "fact_class": "community_theorycraft",
@@ -51,6 +51,6 @@
     "Energy Regen"
   ],
   "rationale": {
-    "en": "Per the bundled guide prose for Lily, Lullaby is rated best-in-slot; alternatives: Static Mist, Novaburst. Recommended Echo: Jué with Celestial Light (4-3-3-1-1)."
+    "en": "Per bundled guide data for Lily (support/healer), Lullaby is rated best-in-slot; alternatives: Static Mist, Novaburst. Recommended Echo: Jué with Celestial Light (4-3-3-1-1). Prioritize support uptime, Energy Regen, and team utility stats as needed."
   }
 }
