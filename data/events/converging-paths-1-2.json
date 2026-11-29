@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "converging-paths-1-2",
+  "entity_type": "event",
+  "names": {
+    "en": "Converging Paths"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 1.2 notes, as catalogued by SenseOS, and classed as Moon-Chasing Festival Preparation Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.2",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 1.2 — Converging Paths",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Moon-Chasing Festival Preparation Event",
+  "active_versions": {
+    "from": "1.2"
+  },
+  "history": [
+    {
+      "game_version": "1.2",
+      "summary": "Listed in the Version 1.2 events catalogue as Moon-Chasing Festival Preparation Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

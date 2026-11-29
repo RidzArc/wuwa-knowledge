@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-686700000",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Lost Melody"
+  },
+  "summary": {
+    "en": "A melody, once scattered to the winds, is now sought by Soliskin who yearn to hear it whole again. \nFollow them to a place heavy with memory. Work with the Soliskin to restore the lost \"music sheet.\" If the music returns, the story it holds may finally awaken."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=686700000 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_686700000_QuestName_686_1 / Quest_686700000_QuestDesc_686_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

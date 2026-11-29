@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "suoming-hypercarry",
+  "entity_type": "team_composition",
+  "names": {
+    "en": "Suoming Hypercarry"
+  },
+  "summary": {
+    "en": "Prydwen's Tower of Adversity team tier list (3.6 patch) lists Suoming Hypercarry in tier T0.5 with Suoming, Lynae, Sanhua."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/team-tier-list",
+      "locator": "Team Tier List > Tower of Adversity > T0.5 > Suoming Hypercarry",
+      "retrieved_at": "2026-11-23",
+      "note": "Prydwen community tier-list placement and listed three-Resonator setup; theorycraft, not official guidance."
+    }
+  ],
+  "members": [
+    {
+      "character_id": "suoming"
+    },
+    {
+      "character_id": "lynae"
+    },
+    {
+      "character_id": "sanhua"
+    }
+  ],
+  "rationale": {
+    "en": "Prydwen rates this trio T0.5 in its Tower of Adversity team tier list; the listed Resonators are Suoming, Lynae, Sanhua."
+  }
+}

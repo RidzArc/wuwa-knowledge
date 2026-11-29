@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-125000129",
+  "entity_type": "quest",
+  "names": {
+    "en": "We Choose the Sky"
+  },
+  "summary": {
+    "en": "Though the Threnodian Aleph-1 was banished, Lucilla finds herself in yet another predicament. In the absence of the Exostrider, funders are questioning whether the Synchronist program—and even the Rabelle College itself—should continue to exist. As both a professor and the head of the Academy, Lucilla must now choose between harsh reality and her ideals."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=125000129 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_125000129_QuestName_125_1 / Quest_125000129_QuestDesc_125_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests"
+}

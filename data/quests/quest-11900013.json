@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-11900013",
+  "entity_type": "quest",
+  "names": {
+    "en": "Herb Expeditioner: II"
+  },
+  "summary": {
+    "en": "Shinong made a mysterious discovery about Pavo Plums recorded in the Hongzhen Chronicle. For him, there is only one way to verify its validity."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=11900013 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_11900013_QuestName_11_1 / Quest_11900013_QuestDesc_11_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

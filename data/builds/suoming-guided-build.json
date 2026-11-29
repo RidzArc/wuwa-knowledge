@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "suoming-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Suoming — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Suoming from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1312 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "suoming",
+  "weapon_options": [
+    {
+      "weapon_id": "unspoken-rue",
+      "priority": 1
+    },
+    {
+      "weapon_id": "red-spring",
+      "priority": 2
+    },
+    {
+      "weapon_id": "emerald-of-genesis",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "heart-of-sworn-vigil"
+      ],
+      "main_echo_id": "reminiscence-suhsin-the-inevitable",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen",
+    "= 118%",
+    "Crit DMG / Crit Rate",
+    "ATK",
+    "Basic Attack DMG Bonus"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Suoming, Unspoken Rue is rated best-in-slot; alternatives: Red Spring, Emerald of Genesis. Recommended Echo: Reminiscence: Suhsin the Inevitable with Heart of Sworn Vigil (4-3-3-1-1)."
+  }
+}

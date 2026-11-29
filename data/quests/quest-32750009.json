@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-32750009",
+  "entity_type": "quest",
+  "names": {
+    "en": "Moon-Chasing Festival venue (Quest 32750009)"
+  },
+  "summary": {
+    "en": "Moon-Chasing Festival venue (Quest 32750009) is a Main Quests entry in the datamined v3.8 quest data."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=32750009 (Type=15); Textmaps/en/multi_text/MultiText.json Quest_880700000_QuestName_880_1 / Quest_880700000_QuestDesc_880_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 32750009 (from questdata.json)."
+    }
+  }
+}

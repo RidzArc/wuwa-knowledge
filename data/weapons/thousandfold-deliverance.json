@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "thousandfold-deliverance",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Thousandfold Deliverance"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Thousandfold Deliverance / Hark, Spirits and Stars (guides: Jingran)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/92d12a0617574d314014160426f7d7c5/310e79fa5e1e09692cff66773a66374f.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Hark, Spirits and Stars"
+    },
+    "description": {
+      "en": "Grants (12%/15%/18%/21%/24%) All-Attribute DMG Bonus. Casting Intro Skill or gaining a Shield as the active Resonator grants 1 stack of Nature's Order and 1 stack of Cradle of Life. This effect can be triggered via gaining a Shield once every 0.5s, stacking up to (6/6/6/6/6) {Cus:Sap,S=time P=times SapTag=1}, lasting for (7/7/7/7/7)s. Switching to another Resonator ends both Nature's Order and Cradle of Life immediately.\nNature's Order: Crit. DMG is increased by (6%/7.5%/9%/10.5%/12%), up to (36%/45%/54%/63%/72%). When Nature's Order reaches (6/6/6/6/6) {Cus:Sap,S=stack P=stacks SapTag=A}, the Crit. Rate of Heavy Attack DMG is increased by (12%/15%/18%/21%/24%).\nCradle of Life: Casting Heavy Attack consumes up to (2/2/2/2/2) stacks of Cradle of Life. For every (1/1/1/1/1) {Cus:Sap,S=stack P=stacks SapTag=6} of Cradle of Life consumed, Heavy Attack DMG ignores (15%/17.5%/20%/22.5%/25%) of the target's DEF, up to (30%/35%/40%/45%/50%). The effect lasts for (2/2/2/2/2)s."
+    }
+  }
+}

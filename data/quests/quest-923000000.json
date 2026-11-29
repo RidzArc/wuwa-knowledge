@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-923000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Moonlike Heart, Mortal Longing"
+  },
+  "summary": {
+    "en": "A mysterious girl approaches you on WavesLine, asking for your help to collect the scattered Feeling Capsule Shards.\nAs you go deeper into this matter, a story surfaces about Hsin the Moon Fox, the Sentinel of the past."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=923000000 (Type=17); Textmaps/en/multi_text/MultiText.json Quest_923000000_QuestName_923_1 / Quest_923000000_QuestDesc_923_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tales Quest"
+}

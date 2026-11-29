@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "daybreaker-s-spine",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Daybreaker's Spine"
+  },
+  "summary": {
+    "en": "5-star Gauntlets weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Daybreaker's Spine / Suturing Dayline (guides: Luuk Herssen)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/a322792e1331c20e44022e47590b4905/456db6a83922ac6ce40ae62ae68229fd.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "gauntlets",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Suturing Dayline"
+    },
+    "description": {
+      "en": "Increases ATK by (12%/15%/18%/21%/24%). After dealing Basic Attack DMG, the wielder gains (20%/25%/30%/35%/40%) Spectro DMG Bonus for (4/4/4/4/4)s. Each time after the wielder inflicts Tune Strain - Shifting on the target, they gain (20%/25%/30%/35%/40%) Basic Attack DMG Amplification and their Basic Attack DMG ignores (10%/12.5%/15%/17.5%/20%) of the target's DEF for (6/6/6/6/6)s."
+    }
+  }
+}

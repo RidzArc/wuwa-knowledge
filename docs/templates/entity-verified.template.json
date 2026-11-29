@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "REPLACE-with-kebab-case-id",
+  "entity_type": "character",
+  "names": { "en": "REPLACE" },
+  "summary": { "en": "REPLACE: one or two sentences in your own words." },
+  "record_status": "draft",
+  "fact_class": "official",
+  "introduced_in": "REPLACE-game-version",
+  "last_verified_version": "REPLACE-game-version",
+  "last_verified_at": "YYYY-MM-DD",
+  "sources": [
+    {
+      "source_id": "REPLACE-id-from-sources.json",
+      "locator": "REPLACE: page/section/in-game menu path",
+      "retrieved_at": "YYYY-MM-DD"
+    }
+  ],
+  "rarity": 0,
+  "element": "REPLACE-taxonomy-value",
+  "weapon_type": "REPLACE-taxonomy-value"
+}

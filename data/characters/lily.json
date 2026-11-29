@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "id": "lily",
+  "entity_type": "character",
+  "names": {
+    "en": "Lily"
+  },
+  "summary": {
+    "en": "Lily is a 5-star Spectro Pistols Resonator in Wuthering Waves, focused on support, healing, and team DMG amplification."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "3.8",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1512 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1512",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Lily — Version 3.8",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.8."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    },
+    "/role_tags": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Corrected from stale main-dps tag; Patch 3.8 official highlights describe Lily as support/healer focused on traction and DMG amplification."
+    }
+  },
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "support",
+    "healer"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/f1ef1026ebbfcfb125c8cfe4b63de8ad/6cc2275c788f35471d114c4b72dfdf4f.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/a8dfb8a5fca67d2590e31e2b031bd971/6cc2275c788f35471d114c4b72dfdf4f.png"
+  },
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "skills": [
+    {
+      "id": "lily-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Dreamland of Flowers"
+      },
+      "description": {
+        "en": "Enter the Dreamland state to perform continuous barrage attacks with Spectro DMG. Coordinated attacks deal additional Spectro DMG and shred enemy Spectro Resistance."
+      }
+    },
+    {
+      "id": "lily-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Into the Dream Cradle"
+      },
+      "description": {
+        "en": "Summon a massive dream blossom that bursts in a wide area, dealing heavy Spectro DMG and granting teamwide energy regeneration."
+      }
+    },
+    {
+      "id": "lily-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Dream Blend"
+      },
+      "description": {
+        "en": "Fire a volley of Spectro-infused floral bullets forward, dealing Spectro DMG and generating Forte energy."
+      }
+    },
+    {
+      "id": "lily-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Mend and Cleanse"
+      },
+      "description": {
+        "en": "Perform up to 4 consecutive dual-pistol strikes dealing Spectro DMG. Hold to perform a high-velocity piercing charged shot."
+      }
+    },
+    {
+      "id": "lily-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Blooming Dream"
+      },
+      "description": {
+        "en": "Leap into the field from above, firing dual-pistol Spectro rays dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "lily-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Woven Scent"
+      }
+    },
+    {
+      "id": "lily-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Flowers for You"
+      }
+    },
+    {
+      "id": "lily-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Blooming Fragrance"
+      }
+    },
+    {
+      "id": "lily-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Pistols"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Increases Spectro DMG Bonus by 20% while in Dreamland state."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Coordinated attacks trigger 1 additional instance of Spectro DMG."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack*2 → Enhanced Heavy Attack → Resonance Liberation → Outro Skill"
+  }
+}

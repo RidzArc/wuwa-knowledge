@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-146900005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Glorious Loong's Pearl: The Last Rite"
+  },
+  "summary": {
+    "en": "Stranded in the wilderness, a determined young woman strives to perform a sacred rite for the Sentinel's well-being. Help her fulfill the Rite of Offering, and uphold this ancient tradition."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=146900005 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_146900005_QuestName_146_2 / Quest_146900005_QuestDesc_146_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-182750000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Potential Risk: A Road to Riches II"
+  },
+  "summary": {
+    "en": "Jianji and the funds he collected under the foundation's name have suddenly gone missing. Did he run off with the money, or is there another reason?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=182750000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_182750000_QuestName_182_1 / Quest_182750000_QuestDesc_182_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

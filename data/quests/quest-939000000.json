@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-939000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Where Light Takes Shape"
+  },
+  "summary": {
+    "en": "Minna has just bought her very first Terminal, but she doesn't seem to have the faintest idea how to use it...\nFind her in Bjartr Woods and lend a hand before she accidentally breaks it."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=939000000 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_939000000_QuestName_939_1 / Quest_939000000_QuestDesc_939_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

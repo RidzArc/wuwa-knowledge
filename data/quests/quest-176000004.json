@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-176000004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Fire It Up! Route Constructor!"
+  },
+  "summary": {
+    "en": "Reconstructing the route network will help advance the Spacetrek Observatory's project. To do this, you need to find Chonglin, who will give you access to the Route Constructor and show you how to use it."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=176000004 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_176000000_QuestName_176_1 / Quest_176000000_QuestDesc_176_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

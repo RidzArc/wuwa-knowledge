@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-165800000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Rabbit Reflected in Shades (Quest 165800000)"
+  },
+  "summary": {
+    "en": "After the New Solar Celebration comes to an end, Lucilla sends you a WavesLine message, saying that the root of the Dark Side anomaly remains unresolved. She hopes you can help her uncover the truth…"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=165800000 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_165800000_QuestName_165_1 / Quest_165800000_QuestDesc_165_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 165800000 (from questdata.json)."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-320750017",
+  "entity_type": "quest",
+  "names": {
+    "en": "Shape of Yesterday"
+  },
+  "summary": {
+    "en": "With Xuanfang's crisis at rest, an unfamiliar figure steps into Xianling Village... Bound to this land by a century-old past, he finally returns to homeland he has never known..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=320750017 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_320750017_QuestName_320_1 / Quest_320750017_QuestDesc_320_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

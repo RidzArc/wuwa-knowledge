@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-165800011",
+  "entity_type": "quest",
+  "names": {
+    "en": "\"4½\""
+  },
+  "summary": {
+    "en": "Lucilla can't decide which film to choose. Head to the library and help her pick one."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=165800011 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_165800011_QuestName_165_2 / Quest_165800011_QuestDesc_165_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

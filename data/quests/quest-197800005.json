@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-197800005",
+  "entity_type": "quest",
+  "names": {
+    "en": "A Miko's Preferences"
+  },
+  "summary": {
+    "en": "It seems the \"Lady Miko\" is intentionally keeping her distance, and Platya starts to notice. But even if they never meet, she still wants to give her a gift. You can think of one person who might have an idea where this \"Lady Miko's\" preferences lie..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=197800005 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_197800005_QuestName_197_2 / Quest_197800005_QuestDesc_197_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "mf-polygon-core",
+  "entity_type": "material",
+  "names": {
+    "en": "MF Polygon Core"
+  },
+  "summary": {
+    "en": "MF Polygon Core is a rarity 3 character ascension / skill upgrade material listed on Prydwen's Resonator upgrade pages."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/cantarella",
+      "locator": "Upgrade Materials > Character Ascension (total) — MF Polygon Core; listed for cantarella, carlotta, chisa and others",
+      "retrieved_at": "2026-11-23",
+      "note": "Rarity and usage category derived from Prydwen's upgrade-material lists; no obtain method is claimed."
+    }
+  ],
+  "category": "Character Ascension / Skill Upgrade",
+  "rarity": 3
+}

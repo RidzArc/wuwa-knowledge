@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-915000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "All Out! Towards the Peaks of Prestige"
+  },
+  "summary": {
+    "en": "A strange message draws your attention to a mysterious Echo dueling game called Peaks of Prestige.\n\"Countless Echoes. Limitless tactics. You could be the next Apex Duelist!\""
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=915000000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_915000000_QuestName_915_1 / Quest_915000000_QuestDesc_915_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

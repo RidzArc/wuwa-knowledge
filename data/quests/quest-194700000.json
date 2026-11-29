@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-194700000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Beyond the Waves (Quest 194700000)"
+  },
+  "summary": {
+    "en": "Strange livery, hooky tune… The familiar Lollo Logistics truck has returned! This time, it's rolled right up to the gates of Startorch Academy in Lahai-Roi. Go see what's going on!"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=194700000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_194700000_QuestName_194_1 / Quest_194700000_QuestDesc_194_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 194700000 (from questdata.json)."
+    }
+  }
+}

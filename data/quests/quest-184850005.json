@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-184850005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Restoration: Sealed Fissure!"
+  },
+  "summary": {
+    "en": "The Sealed Fissure shows few signs of Voidmatter contamination, but a disoriented Soliskin, Bada, is trapped in the ice and in desperate need of rescue."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=184850005 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_184850005_QuestName_184_2 / Quest_184850005_QuestDesc_184_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

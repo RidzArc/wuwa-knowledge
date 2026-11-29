@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-263750005",
+  "entity_type": "quest",
+  "names": {
+    "en": "No Date for Return IV"
+  },
+  "summary": {
+    "en": "The time you arranged with Zhenliu has come. Head to the Ministry of War and ask her what help is needed today."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=263750005 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_263750005_QuestName_263_1 / Quest_263750005_QuestDesc_263_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

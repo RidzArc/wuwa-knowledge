@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "id": "xuanyuan-domain",
+  "entity_type": "region",
+  "names": {
+    "en": "Xuanyuan Domain"
+  },
+  "summary": {
+    "en": "Xuanyuan Domain is listed by SenseOS as a region introduced in Version 3.6."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.6",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/versions/",
+      "locator": "Version 3.6 > New > Regions — Xuanyuan Domain",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS versions page lists the region among a version's new additions; compiled from Kuro patch notes."
+    }
+  ],
+  "description": {
+    "en": "Xuanyuan Domain is listed by SenseOS as a region introduced in Version 3.6."
+  }
+}

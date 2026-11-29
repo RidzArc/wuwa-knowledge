@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-159900005",
+  "entity_type": "quest",
+  "names": {
+    "en": "In the Name of Chivalry VI"
+  },
+  "summary": {
+    "en": "Lately, rumors have been spreading around Egla Town of a selfless knight helping those in need. You think you know who that is."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=159900005 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_159900005_QuestName_159_2 / Quest_159900005_QuestDesc_159_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-269800002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Short Days, Shorter Nights II"
+  },
+  "summary": {
+    "en": "A WavesLine message has come in from Jingran. Go with him and get to the bottom of this old Nethermancer story."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=269800002 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_269800002_QuestName_269_2 / Quest_269800002_QuestDesc_269_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest"
+}

@@ -1,0 +1,10 @@
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.env
+
+# Local-only docs
+README.md
+CONTRIBUTING.md

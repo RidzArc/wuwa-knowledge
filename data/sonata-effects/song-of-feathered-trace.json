@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "song-of-feathered-trace",
+  "entity_type": "sonata_effect",
+  "names": {
+    "en": "Song of Feathered Trace"
+  },
+  "summary": {
+    "en": "Sonata Effect with piece-based bonuses from the Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.sonataSets (Song of Feathered Trace) in guides: Suisui, Yangyang: Xuanling",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: set name, piece counts and in-game effect text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Sonata set icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/ea26972f5bea2890410f5391e65f072b/9c86482e30a12260a6d0bbbcb91e82ad.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "effects": [
+    {
+      "pieces": 2,
+      "description": {
+        "en": "Energy Regen + 10%"
+      }
+    },
+    {
+      "pieces": 5,
+      "description": {
+        "en": "Upon inflicting Havoc Bane, gain Xuanling's Feather, which grants a 20% increase in Crit. Rate and 35% increase in Heavy Attack DMG Bonus to the Resonator, lasting 15s.\nUpon inflicting Glacio Chafe, gain Chongming's Feather, which grants a 0.1% increase in ATK to Resonators in the team for every 1% of the Resonator's Energy Regen, up to 25%, lasting 10s."
+      }
+    }
+  ]
+}

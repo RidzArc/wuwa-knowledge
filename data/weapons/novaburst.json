@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "novaburst",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Novaburst"
+  },
+  "summary": {
+    "en": "4-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Novaburst / Ever-changing (guides: Aalto)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Novaburst / Cosmic Flare (guides: Lily)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/e28cd38a51c9495ed588486cc305115e.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {
+    "/passive": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-guide-server"
+      ],
+      "note": "Guide entries disagree on the passive name. Selected the value appearing most often. Observed variants: 1 guide(s) for Aalto: \"Ever-changing\" | 1 guide(s) for Lily: \"Cosmic Flare\". Flagged for manual review; no value was invented. Guide entries disagree on the passive description. Selected the value appearing most often. Observed variants: 1 guide(s) for Aalto: \"When the Resonator dashes or dodges, increases ATK by (4%/5%/6%/7%/8%), stacking up to (3/3/3/3/3) time(s). This effect lasts for (8/8/8/8/8)s.\" | 1 guide(s) for Lily: \"Increases ATK by (6%/7.5%/9%/10.5%/12%) for 10s upon casting Resonance Skill, stacking up to 2 times.\". Flagged for manual review; no value was invented."
+    }
+  },
+  "weapon_type": "pistols",
+  "rarity": 4,
+  "passive": {
+    "names": {
+      "en": "Ever-changing"
+    },
+    "description": {
+      "en": "When the Resonator dashes or dodges, increases ATK by (4%/5%/6%/7%/8%), stacking up to (3/3/3/3/3) time(s). This effect lasts for (8/8/8/8/8)s."
+    }
+  }
+}

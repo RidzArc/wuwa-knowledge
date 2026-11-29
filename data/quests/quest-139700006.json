@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-139700006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Carnival in Slumberland"
+  },
+  "summary": {
+    "en": "Descend into the depth of Somnoire, the depth of dreams. Here, chaos and noises reign. You watch the fabric of the whole place crumble before you. To the deeper dream, you go, and a faint whisper caresses your ear... In the realms of dreams, only the dream itself holds the answers we seek."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=139700006 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_139700006_QuestName_139_2 / Quest_139700006_QuestDesc_139_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "taxonomy": "weapon-type",
+  "record_status": "draft",
+  "description": "Weapon categories. SEEDED FROM GENERAL KNOWLEDGE, NOT YET SOURCE-BACKED: attach an official source and set record_status to verified.",
+  "values": [
+    {
+      "id": "broadblade",
+      "names": {
+        "en": "Broadblade"
+      }
+    },
+    {
+      "id": "sword",
+      "names": {
+        "en": "Sword"
+      }
+    },
+    {
+      "id": "pistols",
+      "names": {
+        "en": "Pistols"
+      }
+    },
+    {
+      "id": "gauntlets",
+      "names": {
+        "en": "Gauntlets"
+      }
+    },
+    {
+      "id": "rectifier",
+      "names": {
+        "en": "Rectifier"
+      }
+    }
+  ]
+}

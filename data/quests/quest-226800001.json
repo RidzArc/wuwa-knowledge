@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-226800001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Speed up! F.U.E.L. Instrumentality Project!"
+  },
+  "summary": {
+    "en": "At this year's Club Show & Tell, Van Tassie of the Psychological Threshold Alternative Therapy Society proudly unveils his latest project: the \"F.U.E.L. Optimization Simulator,\" and he also sends you a test invitation—"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=226800001 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_226800001_QuestName_226_2 / Quest_226800001_QuestDesc_226_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-159900011",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Plushie Village"
+  },
+  "summary": {
+    "en": "Guided by the Pioneer Association, you arrive at an intriguing place known as the Plushie Village."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=159900011 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_159900011_QuestName_159_1 / Quest_159900011_QuestDesc_159_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "reminiscence-nightmare-adam-smasher",
+  "entity_type": "echo",
+  "names": {
+    "en": "Reminiscence - Nightmare: Adam Smasher"
+  },
+  "summary": {
+    "en": "4-cost Echo referenced in the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — echo.skill (Reminiscence - Nightmare: Adam Smasher) in guides: Lucy, Rebecca",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data: Echo name, cost and in-game skill text."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Echo icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/54f91f2af554b82b370dad3b91ceffc9/a76b654595406510d1e9848cd7410e7c.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "cost": 4,
+  "skill": {
+    "names": {
+      "en": "Reminiscence - Nightmare: Adam Smasher"
+    },
+    "description": {
+      "en": "Cast Echo Skill to deal 16 instances of Physical DMG equal to 10.26% of ATK to the enemies within the range.\nWhen Lucy or Rebecca has this Echo equipped in the main slot, their Crit. Rate is increased by 15% and they unlock special Echo Skills.\n\nIf equipped by Lucy:\n- {Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} the Echo Skill button to deal Spectro DMG equal to 273.60% of ATK to nearby enemies.\n- Hold the Echo Skill button to deal Spectro DMG equal to 273.60% of ATK to nearby enemies and enter a special moving state, increasing Lucy's movement speed while slowing nearby enemies.\n\nIf equipped by Rebecca:\n- Cast Echo Skill to fire missiles, dealing 16 instances of Electro DMG equal to 17.10% of ATK to the enemies.\nCD: 20s"
+    },
+    "cooldown_seconds": 20
+  }
+}

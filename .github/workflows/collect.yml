@@ -1,0 +1,46 @@
+name: Collect knowledge candidates (scaffold)
+
+# Collectors write ONLY to inbox/ and the result is opened as a pull request for human review.
+# Nothing is committed to data/ or knowledge/ automatically. No collectors are registered yet.
+on:
+  workflow_dispatch:
+    inputs:
+      collector:
+        description: "Collector id from collectors/registry.json (empty = all enabled)"
+        required: false
+        default: ""
+  # schedule:
+  #   - cron: "0 3 * * 1"   # enable once a collector is registered and reviewed
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run collectors into inbox/
+        run: python tools/collect/run.py ${{ inputs.collector && format('--collector {0}', inputs.collector) || '' }}
+      - name: Open review PR if the inbox changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain inbox)" ]; then echo "No new candidates."; exit 0; fi
+          branch="collect/${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add inbox
+          git commit -m "chore(collect): candidate records from run ${GITHUB_RUN_ID}"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Collected candidates (run ${GITHUB_RUN_ID})" \
+            --body "Automated candidates in \`inbox/\`. Review sources and facts, then promote with \`python tools/promote.py\`. Do not merge unreviewed."

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-120000000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Capturing Starlight (Quest 120000000)"
+  },
+  "summary": {
+    "en": "At Startorch Academy, you come across two students in the middle of an argument. They claim to be the moderators of the “Everything Startorch” account and are stuck on what to post for their next feature. Strangely enough, their dilemma seems to have something to do with you, the “Voidworm Rider.”"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=120000000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_120000000_QuestName_120_4 / Quest_120000000_QuestDesc_120_4",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 120000000 (from questdata.json)."
+    }
+  }
+}

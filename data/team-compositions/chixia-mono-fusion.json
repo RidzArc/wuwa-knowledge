@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "chixia-mono-fusion",
+  "entity_type": "team_composition",
+  "names": {
+    "en": "Chixia Mono Fusion"
+  },
+  "summary": {
+    "en": "Prydwen's Tower of Adversity team tier list (3.6 patch) lists Chixia Mono Fusion in tier T4 with Chixia, Brant, Mornye."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/team-tier-list",
+      "locator": "Team Tier List > Tower of Adversity > T4 > Chixia Mono Fusion",
+      "retrieved_at": "2026-11-23",
+      "note": "Prydwen community tier-list placement and listed three-Resonator setup; theorycraft, not official guidance."
+    }
+  ],
+  "members": [
+    {
+      "character_id": "chixia"
+    },
+    {
+      "character_id": "brant"
+    },
+    {
+      "character_id": "mornye"
+    }
+  ],
+  "rationale": {
+    "en": "Prydwen rates this trio T4 in its Tower of Adversity team tier list; the listed Resonators are Chixia, Brant, Mornye."
+  }
+}

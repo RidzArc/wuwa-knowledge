@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-686750005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Anti-TD Kinetic Stake"
+  },
+  "summary": {
+    "en": "An Artisan named Suoxi, using the Mountainpin as a prototype, has developed a new kind of anti-Tacet Discord device called the \"Anti-TD Kinetic Stake,\" and is now recruiting testers."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=686750005 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_686750005_QuestName_686_1 / Quest_686750005_QuestDesc_686_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

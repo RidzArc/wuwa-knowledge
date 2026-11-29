@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-32750003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Moonlit Reunion (Quest 32750003)"
+  },
+  "summary": {
+    "en": "As the Moon-Chasing Festival approaches, you become aware of the \"Moontree Lodge\" tales under the Wishing Tree. An encounter with a strange robot links you to the mysterious wish granter at the Lodge..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=32750003 (Type=15); Textmaps/en/multi_text/MultiText.json Quest_880000015_QuestName_0_1 / Quest_880000015_QuestDesc_0_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 32750003 (from questdata.json)."
+    }
+  }
+}

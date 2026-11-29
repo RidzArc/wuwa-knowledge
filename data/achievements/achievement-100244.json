@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-100244",
+  "entity_type": "achievement",
+  "names": {
+    "en": "Observe, For I Shall Demonstrate Only Once!"
+  },
+  "summary": {
+    "en": "Observe, For I Shall Demonstrate Only Once! is a Exploration achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=100244; achievementgroup.json GroupId=1005; MultiText.json Achievement_100244_Name / Achievement_100244_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=1005 -> Category=1, then the config's Name key 'AchievementCategory_1_Name' in Textmaps/en/multi_text/MultiText.json."
+    }
+  },
+  "category": "Exploration",
+  "description": {
+    "en": "Complete all Yhoran's Tactical Trials."
+  },
+  "hidden": true
+}

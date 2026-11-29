@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-165800006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Standardized Happiness"
+  },
+  "summary": {
+    "en": "To help Mornye reach her research goals, you've prepared a special schedule for her. Go meet her."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=165800006 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_165800006_QuestName_165_2 / Quest_165800006_QuestDesc_165_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

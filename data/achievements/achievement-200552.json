@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-200552",
+  "entity_type": "achievement",
+  "names": {
+    "en": "You, the Starlight"
+  },
+  "summary": {
+    "en": "You, the Starlight is a Journey achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=200552; achievementgroup.json GroupId=2005; MultiText.json Achievement_200552_Name / Achievement_200552_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=2005 -> Category=2, then the config's Name key 'AchievementCategory_2_Name' in Textmaps/en/multi_text/MultiText.json."
+    }
+  },
+  "category": "Journey",
+  "description": {
+    "en": "Complete Flowing Starlight in the Iris."
+  },
+  "hidden": false
+}

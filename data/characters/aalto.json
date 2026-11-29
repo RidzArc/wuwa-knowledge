@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "id": "aalto",
+  "entity_type": "character",
+  "names": {
+    "en": "Aalto"
+  },
+  "summary": {
+    "en": "Aalto is a 4-star Aero Pistols Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "1.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1403 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1403",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Aalto — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  },
+  "rarity": 4,
+  "element": "aero",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/3fbfcf454c32a1b6d81aa5fd20ac90a4.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/3fbfcf454c32a1b6d81aa5fd20ac90a4.png"
+  },
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "skills": [
+    {
+      "id": "aalto-skill-1",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Half Truths"
+      },
+      "description": {
+        "en": "Basic Attack\n\nAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the \"Mist\" forward, which lasts for 1.5s.\n\n\n\nHeavy Attack\n\nAalto enters the aiming state for a more powerful shot.\n\nThe aimed shot fired after charging finishes deals Aero DMG.\n\n\n\nMid-air Attack\n\nAalto consumes STA to perform consecutive shots at the target in mid-air, dealing Aero DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "aalto-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Shift Trick"
+      },
+      "description": {
+        "en": "Mist Avatar\n\nCasts \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.\n\n\n\nMist Bullets\n\nDeals Aero DMG, considered as Resonance Skill DMG."
+      }
+    },
+    {
+      "id": "aalto-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Misty Cover"
+      },
+      "description": {
+        "en": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters the Mistcloak Dash.\n\n\n\nMistcloak Dash\n\n-Movement speed increased;\n\n-During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Mist Bullet(s) is generated.\n\n\n\nMist Drops\n\nAalto can hold up to 6 \"Mist Drops\".\n\nWhen Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered."
+      }
+    },
+    {
+      "id": "aalto-skill-4",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Flower in the Mist"
+      },
+      "description": {
+        "en": "Generate a \"Gate of Quandary\" in front, dealing Aero DMG. When bullets pass through the \"Gate of Quandary\", they deal increased DMG. \"Gate of Quandary\" lasts for 10s."
+      }
+    },
+    {
+      "id": "aalto-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Feint Shot"
+      },
+      "description": {
+        "en": "Aalto shows up out of thin air to perform rapid continuous shooting, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "aalto-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Perfect Performance"
+      }
+    },
+    {
+      "id": "aalto-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Mid-game Break"
+      }
+    },
+    {
+      "id": "aalto-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Dissolving Mist"
+      }
+    },
+    {
+      "id": "aalto-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Pistols"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The cooldown of Resonance Skill Shift Trick is reduced by 4s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "\"Mist Avatar\" inherits 100% more HP from Aalto. When Aalto attacks targets taunted by the \"Mist Avatar(s)\", his ATK is increased by 15%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "When Aalto's Basic Attack or Mid-air Attack passes through the Mist, 2 more bullets will be generated, dealing 50% of the DMG of Basic Attack or Mid-air Attack."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The damage of Resonance Skill Mist Bullets is increased by 30%; Aalto receives 30% less DMG in his Forte Circuit Mistcloak Dash state."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "In the Forte Circuit Mistcloak Dash state, Aalto's Aero DMG Bonus is increased by 25% for 6s."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Resonance Liberation Flower in the Mist now additionally increases Crit. Rate by 8%. When Aalto's Heavy Attack passes through the \"Gate of Quandary\", the damage dealt is additionally increased by 50%."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Resonance Skill → Basic Attack*5 → Dodge → Basic Attack → Outro Skill"
+  }
+}

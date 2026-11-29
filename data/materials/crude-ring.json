@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "crude-ring",
+  "entity_type": "material",
+  "names": {
+    "en": "Crude Ring"
+  },
+  "summary": {
+    "en": "Crude Ring is a rarity 2 character ascension / skill upgrade material listed on Prydwen's Resonator upgrade pages."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/calcharo",
+      "locator": "Upgrade Materials > Character Ascension (total) — Crude Ring; listed for calcharo, changli, danjin and others",
+      "retrieved_at": "2026-11-23",
+      "note": "Rarity and usage category derived from Prydwen's upgrade-material lists; no obtain method is claimed."
+    }
+  ],
+  "category": "Character Ascension / Skill Upgrade",
+  "rarity": 2
+}

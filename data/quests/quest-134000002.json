@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-134000002",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Fabled Magnetic Cube Mechanics - III"
+  },
+  "summary": {
+    "en": "Mizhi has come to his senses. What exactly did he encounter in the abandoned mine, and did he manage to find the ultimate Mechanics he had been pursuing?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=134000002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_134000002_QuestName_0_2 / Quest_134000002_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

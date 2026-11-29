@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "kuro-guide-server",
+      "title": "Wuthering Waves Official Guide Server (introduction API)",
+      "publisher": "Kuro Games",
+      "url": "https://guide-server.aki-game.net",
+      "source_type": "official_in_game",
+      "default_fact_class": "official",
+      "reliability_note": "Kuro's official in-game guide backend. /introduction/info?roleGbId=<id> returns Resonator identity, base stats, skills (names + in-game descriptions), and artwork references. This is the developer-published game data; guide prose on the same endpoint is authored separately and must be classed per-field.",
+      "license_note": "Developer-published game data. Cite, do not redistribute full copyrighted prose.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "kuro-guide-res-cdn",
+      "title": "Wuthering Waves Official Guide Resource CDN",
+      "publisher": "Kuro Games",
+      "url": "https://guide-res.aki-game.net",
+      "source_type": "official_in_game",
+      "default_fact_class": "official",
+      "reliability_note": "Official asset host referenced by the guide server for splash art, card portraits, skill icons, echo icons and stat icons. Used for artwork URL provenance only.",
+      "license_note": "Developer-hosted artwork. Reference URLs only; do not rehost copyrighted images.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "kuro-official-patch-notes",
+      "title": "Wuthering Waves Official Patch Notes",
+      "publisher": "Kuro Games",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news",
+      "source_type": "official_patch_notes",
+      "default_fact_class": "official",
+      "reliability_note": "Official version notes published by Kuro Games. Used to verify introduced_in / removed_in versions (e.g. Version 1.1 'Thaw of Eons' confirms Jinhsi's debut).",
+      "license_note": "Developer-published announcements. Cite, do not reproduce full text.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "prydwen-wuwa",
+      "title": "Prydwen — Wuthering Waves",
+      "publisher": "Prydwen.gg",
+      "url": "https://www.prydwen.gg/wuthering-waves/",
+      "source_type": "community_guide",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community guide and database site with per-character build, kit and meta pages. Useful for cross-checking skill names, level-90 stats and review versions; build/rotation advice is theorycraft and must be cited as such.",
+      "license_note": "Community-published guide content. Summarise with attribution; no verbatim copying.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "tethys-gg",
+      "title": "Tethys.gg — Wuthering Waves Resonators",
+      "publisher": "Tethys.gg",
+      "url": "https://tethys.gg/resonators",
+      "source_type": "community_guide",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community-maintained Resonator database. Used for roster coverage and character art cross-references.",
+      "license_note": "Community-published data. Summarise with attribution.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "encore-moe-api",
+      "title": "Encore.moe API — Echo Dataset",
+      "publisher": "Encore.moe",
+      "url": "https://api-v2.encore.moe/api/en",
+      "source_type": "community_tool",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community-maintained English API for Echo data. Registered for the upcoming Echo category; not used by the Jinhsi pilot record.",
+      "license_note": "Community-maintained dataset. Summarise with attribution.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "senseos-wuwa",
+      "title": "SenseOS — Wuthering Waves Wiki",
+      "publisher": "SenseOS",
+      "url": "https://senseos.gg/wiki/wuthering-waves/",
+      "source_type": "community_wiki",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community-maintained wiki pages for Resonators, versions, events and the interactive map, compiled from Kuro's patch notes and Convene notices. The roster, versions, events and interactive-map pages were opened for this pass; the site states they were checked on 21 November 2026.",
+      "license_note": "Unofficial fan content. Summarise version facts with attribution; do not reproduce artwork.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    },
+    {
+      "id": "arikatsu-wuthering-data",
+      "title": "Arikatsu/WutheringWaves_Data — game version 3.8 snapshot",
+      "publisher": "Arikatsu (datamined client files)",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "source_type": "datamine",
+      "default_fact_class": "datamined",
+      "reliability_note": "Datamined Wuthering Waves client configuration (BinData) with English localisation textmaps (Textmaps/en/multi_text/MultiText.json) for game version 3.8. Used for quest and achievement identifiers, types, English names, descriptions and hidden flags. These are values from the game client, not developer-published documentation; a single snapshot does not establish debut versions.",
+      "license_note": "Community datamine of game files. Attribute the source, summarise text, and do not redistribute artwork.",
+      "status": "active",
+      "added_at": "2026-11-23"
+    }
+  ]
+}

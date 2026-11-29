@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-2-2",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 2.2"
+  },
+  "summary": {
+    "en": "Version 2.2 of Wuthering Waves. Debut Resonators listed by SenseOS: Cantarella, Rover: Aero."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.2",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "2.2",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Cantarella, Rover: Aero."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "cantarella",
+      "change_type": "added",
+      "summary": {
+        "en": "Cantarella debuted in Version 2.2."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "rover-aero",
+      "change_type": "added",
+      "summary": {
+        "en": "Rover: Aero debuted in Version 2.2."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 2.2",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — elements by version (2.2)",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for Rover variants that debuted in this version."
+    }
+  ]
+}

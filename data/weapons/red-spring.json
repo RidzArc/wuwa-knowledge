@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "red-spring",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Red Spring"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Red Spring / Beyond the Cycle (guides: Camellya, Cartethyia, Rover: Havoc, Sanhua, Suoming)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/49510458d2254a5c31ac68faa3c89e5b/8d3976f029e2765ae3634ec04a2406d7.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Beyond the Cycle"
+    },
+    "description": {
+      "en": "Increase ATK by (12%/15%/18%/21%/24%). When dealing Basic Attack DMG, the wielder gains (10%/12.5%/15%/17.5%/20%) Basic Attack DMG Bonus for (14/14/14/14/14)s. This effect can be triggered once per second, stacking up to (3/3/3/3/3) times.\n\nWhen the wielder's Concerto Energy is consumed, gain (40%/50%/60%/70%/80%) Basic DMG Bonus for (10/10/10/10/10). This effect can be triggered once per second and ends when the wielder is switched off the field."
+    }
+  }
+}

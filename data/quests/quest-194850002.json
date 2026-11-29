@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-194850002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Message Stranded in Shimmer: Epilogue"
+  },
+  "summary": {
+    "en": "Reynard has sent a message to let you know what happened after that \"scavenger\" incident..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=194850002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_194850002_QuestName_194_1 / Quest_194850002_QuestDesc_194_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

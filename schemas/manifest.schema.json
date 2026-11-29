@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:manifest",
+  "title": "Knowledge manifest (generated)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_version",
+    "project",
+    "game",
+    "tracked_game_version",
+    "knowledge_updated",
+    "schema_bundle_sha256",
+    "counts",
+    "files"
+  ],
+  "properties": {
+    "manifest_version": {
+      "const": "1.0"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "game": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tracked_game_version": {
+      "anyOf": [
+        {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "knowledge_updated": {
+      "anyOf": [
+        {
+          "$ref": "urn:wuwa-kb:common#/$defs/date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema_bundle_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "total": {
+          "type": "integer"
+        },
+        "by_type": {
+          "type": "object"
+        },
+        "by_record_status": {
+          "type": "object"
+        },
+        "by_fact_class": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "total",
+        "by_type",
+        "by_record_status",
+        "by_fact_class"
+      ]
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "entity",
+              "document",
+              "taxonomy",
+              "source_registry"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fact_class": {
+            "type": "string",
+            "minLength": 1
+          },
+          "introduced_in": {
+            "type": "string",
+            "minLength": 1
+          },
+          "last_verified_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "last_verified_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "path",
+          "kind",
+          "sha256",
+          "bytes"
+        ]
+      }
+    }
+  }
+}

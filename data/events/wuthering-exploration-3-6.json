@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "wuthering-exploration-3-6",
+  "entity_type": "event",
+  "names": {
+    "en": "Wuthering Exploration"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 1.3 to 3.6 notes, as catalogued by SenseOS, and classed as Featured Exploration Event: Fogveil Pagoda."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.3",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 1.3, 2.0, 2.2, 2.5, 3.6 — Wuthering Exploration",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Featured Exploration Event: Fogveil Pagoda",
+  "active_versions": {
+    "from": "1.3",
+    "to": "3.6"
+  },
+  "history": [
+    {
+      "game_version": "1.3",
+      "summary": "Listed in the Version 1.3 events catalogue as Featured Exploration Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "2.0",
+      "summary": "Listed in the Version 2.0 events catalogue as Featured Exploration Event: Nimbus Sanctum.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "2.2",
+      "summary": "Listed in the Version 2.2 events catalogue as Featured Exploration Event: Whisperwind Haven.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "2.5",
+      "summary": "Listed in the Version 2.5 events catalogue as Featured Exploration Event: The Border Mountains.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "3.6",
+      "summary": "Listed in the Version 3.6 events catalogue as Featured Exploration Event: Fogveil Pagoda.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

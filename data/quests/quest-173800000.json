@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-173800000",
+  "entity_type": "quest",
+  "names": {
+    "en": "The One that Impresses"
+  },
+  "summary": {
+    "en": "You receive a message from Encore, saying that she has obtained something super amazing and fun, and that she's excited to share it with you. What could it be?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=173800000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_173800000_QuestName_173_1 / Quest_173800000_QuestDesc_173_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

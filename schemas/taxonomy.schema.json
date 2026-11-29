@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:taxonomy",
+  "title": "Controlled vocabulary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "taxonomy",
+    "record_status",
+    "values"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "taxonomy": {
+      "$ref": "urn:wuwa-kb:common#/$defs/id"
+    },
+    "record_status": {
+      "$ref": "urn:wuwa-kb:common#/$defs/recordStatus"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "urn:wuwa-kb:common#/$defs/sourceRef"
+      }
+    },
+    "last_verified_version": {
+      "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+    },
+    "last_verified_at": {
+      "$ref": "urn:wuwa-kb:common#/$defs/date"
+    },
+    "values": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          },
+          "names": {
+            "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+          }
+        },
+        "required": [
+          "id",
+          "names"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "verified"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "then": {
+        "required": [
+          "sources",
+          "last_verified_version",
+          "last_verified_at"
+        ],
+        "properties": {
+          "sources": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

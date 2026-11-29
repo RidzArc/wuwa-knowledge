@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "second-coming-of-solaris-unwritten-dreams-3-8",
+  "entity_type": "event",
+  "names": {
+    "en": "Second Coming of Solaris: Unwritten Dreams"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.8 notes, as catalogued by SenseOS, and classed as Leisure Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.8",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.8 — Second Coming of Solaris: Unwritten Dreams",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Leisure Event",
+  "start_date": "2026-11-12",
+  "end_date": "2026-12-21",
+  "active_versions": {
+    "from": "3.8"
+  },
+  "history": [
+    {
+      "game_version": "3.8",
+      "summary": "Listed in the Version 3.8 events catalogue as Leisure Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-211850007",
+  "entity_type": "quest",
+  "names": {
+    "en": "Message Stranded in Shimmer"
+  },
+  "summary": {
+    "en": "Reynard, a student of the Department of Voidmatters, is stranded in a tree atop a cliff and is desperately awaiting rescue..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=211850007 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_211850007_QuestName_211_1 / Quest_211850007_QuestDesc_211_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

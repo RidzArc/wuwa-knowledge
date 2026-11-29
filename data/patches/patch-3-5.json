@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-3-5",
+  "entity_type": "patch",
+  "names": {
+    "en": "Version 3.5"
+  },
+  "summary": {
+    "en": "Version 3.5 of Wuthering Waves. Debut Resonators listed by SenseOS: Rover: Electro, Suisui, Yangyang: Xuanling."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.5",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "3.5",
+  "release_date": null,
+  "highlights": [
+    {
+      "en": "Debut Resonators: Rover: Electro, Suisui, Yangyang: Xuanling."
+    }
+  ],
+  "changes": [
+    {
+      "entity_type": "character",
+      "entity_id": "rover-electro",
+      "change_type": "added",
+      "summary": {
+        "en": "Rover: Electro debuted in Version 3.5."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "suisui",
+      "change_type": "added",
+      "summary": {
+        "en": "Suisui debuted in Version 3.5."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "entity_type": "character",
+      "entity_id": "yangyang-xuanling",
+      "change_type": "added",
+      "summary": {
+        "en": "Yangyang: Xuanling debuted in Version 3.5."
+      },
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators list — entries marked Version 3.5",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for this version's debut Resonators."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — elements by version (3.5)",
+      "retrieved_at": "2026-11-23",
+      "note": "Source for Rover variants that debuted in this version."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "emerald-sentence",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Emerald Sentence"
+  },
+  "summary": {
+    "en": "5-star Sword weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Emerald Sentence / When A Heart Settles (guides: Qingxiao, Qiuyuan, Yangyang: Xuanling)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/969d788346824691716d6a6f88f14e9e/e393918666d312da64c0039a65db6c32.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "sword",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "When A Heart Settles"
+    },
+    "description": {
+      "en": "ATK is increased by (12%/15%/18%/21%/24%). Casting Echo Skill within (10/10/10/10/10)s after casting Intro Skill or Basic Attack grants 1 stack of Bamboo Cleaver, which grants (30/37.5/45/52.5/60)% Heavy Attack DMG Bonus to the wielder. This effect can be triggered by Echoes of the same name once only, stacking up to 2 times, lasting for (12/12/12/12/12)s. Casting Echo Skill at max stacks does not reset the duration. This effect can be triggered once every (10/10/10/10/10)s and ends early if the wielder is switched off the field.\nCasting Intro Skill grants (20%/25%/30%/35%/40%) Echo Skill DMG Bonus to all Resonators in the team for (30/30/30/30/30)s. Effects of the same name cannot be stacked."
+    }
+  }
+}

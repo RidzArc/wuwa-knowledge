@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162700005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Fantasies of the Thousand Gateways"
+  },
+  "summary": {
+    "en": "A familiar voice echoes through the dreamscape's frequencies, introducing himself as \"Ebony Gatekeeper.\" You decide to seek him out and uncover what he's up to."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162700005 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_162700005_QuestName_162_1 / Quest_162700005_QuestDesc_162_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

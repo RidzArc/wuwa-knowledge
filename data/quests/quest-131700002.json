@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-131700002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Voidspawn Emergence"
+  },
+  "summary": {
+    "en": "The abnormal Voidworm activity has been contained, and the Academy's crisis has passed. While the Voidworm has returned to its normal route, lingering Voidmatter disturbances have yet to fully dissipate. Continued monitoring is required."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=131700002 (Type=11); Textmaps/en/multi_text/MultiText.json Quest_131700002_QuestName_131_1 / Quest_131700002_QuestDesc_131_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Quests",
+  "field_provenance": {
+    "/quest_type": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Source type 11 has no English name in the v3.8 textmap; label derived from the source MainId fallback or the numeric source type ID."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-165800023",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Heartbeat of Life"
+  },
+  "summary": {
+    "en": "Luuk Herssen sends you a WavesLine message. He wants to meet and tell you how the cat has been doing lately."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=165800023 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_165800023_QuestName_165_1 / Quest_165800023_QuestDesc_165_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

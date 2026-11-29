@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "taxonomy": "element",
+  "record_status": "draft",
+  "description": "Resonator/enemy elements. SEEDED FROM GENERAL KNOWLEDGE, NOT YET SOURCE-BACKED: attach an official source and set record_status to verified.",
+  "values": [
+    {
+      "id": "glacio",
+      "names": {
+        "en": "Glacio"
+      }
+    },
+    {
+      "id": "fusion",
+      "names": {
+        "en": "Fusion"
+      }
+    },
+    {
+      "id": "electro",
+      "names": {
+        "en": "Electro"
+      }
+    },
+    {
+      "id": "aero",
+      "names": {
+        "en": "Aero"
+      }
+    },
+    {
+      "id": "spectro",
+      "names": {
+        "en": "Spectro"
+      }
+    },
+    {
+      "id": "havoc",
+      "names": {
+        "en": "Havoc"
+      }
+    }
+  ]
+}

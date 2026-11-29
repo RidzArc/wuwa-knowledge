@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "galbrena-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Galbrena — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Galbrena from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1208 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "galbrena",
+  "weapon_options": [
+    {
+      "weapon_id": "lux-umbra",
+      "priority": 1
+    },
+    {
+      "weapon_id": "static-mist",
+      "priority": 2
+    },
+    {
+      "weapon_id": "solar-flame",
+      "priority": 3
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "flamewing-s-shadow",
+        "flaming-clawprint"
+      ],
+      "main_echo_id": "corrosaurus",
+      "cost_layout": "3-4-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Energy Regen（120%） ＞ Crit Rate/ DMG ＞ATK ＞Heavy Attack DMG"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Galbrena, Lux & Umbra is rated best-in-slot; alternatives: Static Mist, Solar Flame. Recommended Echo: Corrosaurus with Flamewing's Shadow, Flaming Clawprint (3-4-3-1-1)."
+  }
+}

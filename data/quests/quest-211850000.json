@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-211850000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Into the Land of Paradox!"
+  },
+  "summary": {
+    "en": "Startorch Academy and the Roya Tribe have joined forces to establish a foothold on the Dimmr Plains, launching a joint scientific expedition into this long-isolated realm. A message from I.R.I.S. invites you to join the inaugural expedition..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=211850000 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_211850000_QuestName_211_1 / Quest_211850000_QuestDesc_211_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

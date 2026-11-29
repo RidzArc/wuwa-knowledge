@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "xiangli-yao-hypercarry",
+  "entity_type": "team_composition",
+  "names": {
+    "en": "Xiangli Yao Hypercarry"
+  },
+  "summary": {
+    "en": "Prydwen's Tower of Adversity team tier list (3.6 patch) lists Xiangli Yao Hypercarry in tier T3 with Xiangli Yao, Lynae, Yinlin."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/team-tier-list",
+      "locator": "Team Tier List > Tower of Adversity > T3 > Xiangli Yao Hypercarry",
+      "retrieved_at": "2026-11-23",
+      "note": "Prydwen community tier-list placement and listed three-Resonator setup; theorycraft, not official guidance."
+    }
+  ],
+  "members": [
+    {
+      "character_id": "xiangli-yao"
+    },
+    {
+      "character_id": "lynae"
+    },
+    {
+      "character_id": "yinlin"
+    }
+  ],
+  "rationale": {
+    "en": "Prydwen rates this trio T3 in its Tower of Adversity team tier list; the listed Resonators are Xiangli Yao, Lynae, Yinlin."
+  }
+}

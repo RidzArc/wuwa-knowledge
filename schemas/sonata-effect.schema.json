@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:sonata-effect",
+  "title": "Sonata Effect",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "sonata_effect"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "pieces": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 5
+              },
+              "description": {
+                "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+              }
+            },
+            "required": [
+              "pieces",
+              "description"
+            ]
+          },
+          "minItems": 1
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "effects"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

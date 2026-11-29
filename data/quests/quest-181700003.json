@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-181700003",
+  "entity_type": "quest",
+  "names": {
+    "en": "Lollo Genie Campaign: Day 1"
+  },
+  "summary": {
+    "en": "Maji tells you about his new campaign. An Echo named \"Bliss\" sends a request, hoping you can help take promotional photos for the ads to attract more customers."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=181700003 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_181700003_QuestName_181_2 / Quest_181700003_QuestDesc_181_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

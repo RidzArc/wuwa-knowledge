@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "septimont-2-4",
+  "entity_type": "event",
+  "names": {
+    "en": "Septimont"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.4 notes, as catalogued by SenseOS, and classed as Area Events."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.4",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.4 — Septimont",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Area Events",
+  "active_versions": {
+    "from": "2.4"
+  },
+  "history": [
+    {
+      "game_version": "2.4",
+      "summary": "Listed in the Version 2.4 events catalogue as Area Events.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

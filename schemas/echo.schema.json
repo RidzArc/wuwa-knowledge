@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:echo",
+  "title": "Echo",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "echo"
+        },
+        "cost": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "echo_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sonata_effect_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "skill": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "names": {
+              "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+            },
+            "description": {
+              "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+            },
+            "cooldown_seconds": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "names"
+          ]
+        },
+        "locations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "region_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "region_id"
+            ]
+          }
+        },
+        "stats": {
+          "$ref": "urn:wuwa-kb:common#/$defs/stats"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "cost"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

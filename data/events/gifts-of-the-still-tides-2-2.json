@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "gifts-of-the-still-tides-2-2",
+  "entity_type": "event",
+  "names": {
+    "en": "Gifts of the Still Tides"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.2 notes, as catalogued by SenseOS, and classed as 7-Day Login Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.2",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.2 — Gifts of the Still Tides",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "7-Day Login Event",
+  "active_versions": {
+    "from": "2.2"
+  },
+  "history": [
+    {
+      "game_version": "2.2",
+      "summary": "Listed in the Version 2.2 events catalogue as 7-Day Login Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

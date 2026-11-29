@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-898900004",
+  "entity_type": "quest",
+  "names": {
+    "en": "Kaleidoscope of Hongzhen"
+  },
+  "summary": {
+    "en": "Xunjing, an editor for \"Wutherium Geographic\", is seeking a photographer. According to him, this is related to an existential crisis in his career..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=898900004 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_898900004_QuestName_898_2 / Quest_898900004_QuestDesc_898_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

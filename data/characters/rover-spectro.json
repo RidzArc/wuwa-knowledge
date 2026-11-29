@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-spectro",
+  "entity_type": "character",
+  "names": {
+    "en": "Rover: Spectro"
+  },
+  "summary": {
+    "en": "Rover: Spectro is a Resonator in Wuthering Waves, available from Version 1.0."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — 'Rover at a glance' (rarity, elements, weapon) and 'Rover's elements by version' table: Spectro (launch roster, Version 1.0)",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies identity (5-star Spectro/Sword) and introduced_in = 1.0 for Rover: Spectro. Spectro and Havoc are launch elements (first named in Kuro's 1.1 notes); Aero was added in 2.2 and Electro in 3.5."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's Rover detail page (compiled from Kuro patch notes and Convene notices). Spectro/Havoc are launch elements; Aero (2.2) and Electro (3.5) were explicitly added later."
+    }
+  },
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "sword"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-300221",
+  "entity_type": "achievement",
+  "names": {
+    "en": "Godlike Power IV"
+  },
+  "summary": {
+    "en": "Godlike Power IV is a Battles achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=300221; achievementgroup.json GroupId=3006; MultiText.json Achievement_300221_Name / Achievement_300221_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=3006 -> Category=3, then the config's Name key 'AchievementCategory_3_Name' in Textmaps/en/multi_text/MultiText.json."
+    }
+  },
+  "category": "Battles",
+  "description": {
+    "en": "Deal 400,000 DMG with one attack to an enemy."
+  },
+  "hidden": false
+}

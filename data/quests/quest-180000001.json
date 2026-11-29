@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-180000001",
+  "entity_type": "quest",
+  "names": {
+    "en": "The Smoke Still Rises"
+  },
+  "summary": {
+    "en": "Weiyang and Changwen seem to be filming new footage, and the subject appears to be a battle in Xuanfang Hold many years ago..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=180000001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_180000001_QuestName_180_1 / Quest_180000001_QuestDesc_180_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

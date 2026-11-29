@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-318850001",
+  "entity_type": "quest",
+  "names": {
+    "en": "Keep exploring Honami City"
+  },
+  "summary": {
+    "en": "After the end of Honami's looping crisis, Chisa heads to the Black Shores to recover. Namipon from Shashou Cafe contacts you to request your help in investigating a series of strange occurrences throughout Honami City. Assist Namipon with the investigation while also gathering supplies to help rebuild the Shashou Cafe."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=318850001 (Type=7); Textmaps/en/multi_text/MultiText.json Quest_318850001_QuestName_318_1 / Quest_318850001_QuestDesc_318_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Tutorial Quests"
+}

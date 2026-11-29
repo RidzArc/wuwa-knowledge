@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-195700001",
+  "entity_type": "quest",
+  "names": {
+    "en": "The One Who Chooses to Linger"
+  },
+  "summary": {
+    "en": "Now that the dust has settled, a certain someone has surprisingly chosen to stay at the Academy a little longer."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=195700001 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_195700001_QuestName_195_1 / Quest_195700001_QuestDesc_195_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

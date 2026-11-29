@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "depths-of-illusive-realm-1-1",
+  "entity_type": "event",
+  "names": {
+    "en": "Depths of Illusive Realm"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 1.1 notes, as catalogued by SenseOS, and classed as Dreams Ablaze in Darkness."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 1.1 — Depths of Illusive Realm",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Dreams Ablaze in Darkness",
+  "active_versions": {
+    "from": "1.1"
+  },
+  "history": [
+    {
+      "game_version": "1.1",
+      "summary": "Listed in the Version 1.1 events catalogue as Dreams Ablaze in Darkness.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

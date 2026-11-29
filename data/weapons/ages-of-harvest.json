@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "ages-of-harvest",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Ages of Harvest"
+  },
+  "summary": {
+    "en": "5-star Broadblade weapon in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "1.1",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1304 — weapons record: Ages of Harvest (Divine Blessing)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL for Ages of Harvest referenced by the guide server",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URL reference only; the image is not rehosted."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/996",
+      "locator": "Version 1.1: Thaw of Eons — New weapons: Ages of Harvest (Broadblade)",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro patch notes; verifies the Version 1.1 debut."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Official Kuro patch notes list Ages of Harvest as a new weapon in Version 1.1."
+    }
+  },
+  "weapon_type": "broadblade",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "Divine Blessing"
+    },
+    "description": {
+      "en": "Grants (12%/15%/18%/21%/24%) Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants (24%/30%/36%/42%/48%) Resonance Skill DMG Bonus for (12/12/12/12/12)s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants (24%/30%/36%/42%/48%) Resonance Skill DMG Bonus for (12/12/12/12/12)s."
+    }
+  }
+}

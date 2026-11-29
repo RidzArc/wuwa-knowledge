@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:event",
+  "title": "Event",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "event"
+        },
+        "event_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_date": {
+          "$ref": "urn:wuwa-kb:common#/$defs/date"
+        },
+        "end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "active_versions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "from": {
+              "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+            },
+            "to": {
+              "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+            }
+          },
+          "required": [
+            "from"
+          ]
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/qty"
+          }
+        },
+        "walkthrough_doc": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "event_type"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

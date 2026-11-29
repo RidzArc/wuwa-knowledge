@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "nimbus-wraith",
+  "entity_type": "enemy",
+  "names": {
+    "en": "Nimbus Wraith"
+  },
+  "summary": {
+    "en": "Nimbus Wraith is listed by SenseOS's Wuthering Waves interactive map as a regular enemy/Echo kind (SenseOS map group 'Enemies and Echoes'). Common class, Echo cost 1. Sonata Effects of its Echo: Empyrean Anthem, Midnight Veil and Flamewing's Shadow."
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/interactive-map/",
+      "locator": "Interactive map kind 'e-nimbus-wraith' — Nimbus Wraith",
+      "retrieved_at": "2026-11-23",
+      "note": "Name, classification and Echo/drop notes from SenseOS's interactive map data (https://senseos.gg/data/wuthering-waves/map.json?v=2899d7b3), checked 2026-11-06; map data is Kuro's official map with the game's own English names."
+    }
+  ],
+  "enemy_class": "Normal",
+  "is_boss": false
+}

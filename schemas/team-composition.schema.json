@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:team-composition",
+  "title": "Team Composition",
+  "allOf": [
+    {
+      "$ref": "urn:wuwa-kb:common#/$defs/entityBase"
+    },
+    {
+      "properties": {
+        "entity_type": {
+          "const": "team_composition"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "character_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "build_id": {
+                "$ref": "urn:wuwa-kb:common#/$defs/id"
+              }
+            },
+            "required": [
+              "character_id"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 3
+        },
+        "playstyle": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "rotation_summary": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "rationale": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "stub"
+          }
+        },
+        "required": [
+          "record_status"
+        ]
+      },
+      "else": {
+        "required": [
+          "members",
+          "rationale"
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

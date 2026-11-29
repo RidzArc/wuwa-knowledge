@@ -1,0 +1,371 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:wuwa-kb:common",
+  "title": "Common definitions",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 96,
+      "description": "Stable kebab-case ASCII identifier. Never reused, never renamed (deprecate instead)."
+    },
+    "gameVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+(\\.\\d+)?$",
+      "description": "Game version such as 2.3 or 2.3.1."
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "langCode": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+    },
+    "localizedText": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "propertyNames": {
+        "$ref": "urn:wuwa-kb:common#/$defs/langCode"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Text keyed by language code. English is mandatory."
+    },
+    "factClass": {
+      "enum": [
+        "official",
+        "datamined",
+        "community_verified",
+        "community_theorycraft"
+      ],
+      "description": "official: stated by the developer (site, in-game text, patch notes). datamined: extracted from game files. community_verified: community-documented, reproducible/in-game testable. community_theorycraft: opinion, optimisation, tier-lists, rotations."
+    },
+    "recordStatus": {
+      "enum": [
+        "stub",
+        "draft",
+        "verified",
+        "deprecated"
+      ],
+      "description": "stub: identity only, no facts. draft: facts present but not fully reviewed. verified: reviewed against sources. deprecated: no longer valid (kept for history)."
+    },
+    "sourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrieved_at": {
+          "$ref": "urn:wuwa-kb:common#/$defs/date"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "retrieved_at"
+      ]
+    },
+    "entityType": {
+      "enum": [
+        "character",
+        "weapon",
+        "echo",
+        "sonata_effect",
+        "enemy",
+        "material",
+        "region",
+        "quest",
+        "event",
+        "achievement",
+        "team_composition",
+        "build",
+        "endgame_content",
+        "patch"
+      ]
+    },
+    "refType": {
+      "enum": [
+        "character",
+        "weapon",
+        "echo",
+        "sonata_effect",
+        "enemy",
+        "material",
+        "region",
+        "quest",
+        "event",
+        "achievement",
+        "team_composition",
+        "build",
+        "endgame_content",
+        "patch",
+        "document"
+      ]
+    },
+    "entityRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "$ref": "urn:wuwa-kb:common#/$defs/refType"
+        },
+        "id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "relation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "type",
+        "id"
+      ]
+    },
+    "qty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "material_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "material_id",
+        "quantity"
+      ]
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "number",
+          "string"
+        ]
+      },
+      "description": "Flat map of stat name to value. Per-value provenance goes in field_provenance."
+    },
+    "fieldProvenance": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^/"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "fact_class": {
+            "$ref": "urn:wuwa-kb:common#/$defs/factClass"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "$ref": "urn:wuwa-kb:common#/$defs/id"
+            },
+            "minItems": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "fact_class",
+          "source_ids"
+        ]
+      },
+      "description": "Optional per-field provenance keyed by JSON Pointer (e.g. /stats/atk). Use when a field's class or source differs from the record's."
+    },
+    "historyEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "game_version": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "patch_id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          }
+        }
+      },
+      "required": [
+        "game_version",
+        "summary"
+      ]
+    },
+    "entityBase": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0"
+        },
+        "id": {
+          "$ref": "urn:wuwa-kb:common#/$defs/id"
+        },
+        "entity_type": {
+          "$ref": "urn:wuwa-kb:common#/$defs/entityType"
+        },
+        "names": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "summary": {
+          "$ref": "urn:wuwa-kb:common#/$defs/localizedText"
+        },
+        "record_status": {
+          "$ref": "urn:wuwa-kb:common#/$defs/recordStatus"
+        },
+        "fact_class": {
+          "$ref": "urn:wuwa-kb:common#/$defs/factClass"
+        },
+        "introduced_in": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "removed_in": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "last_verified_version": {
+          "$ref": "urn:wuwa-kb:common#/$defs/gameVersion"
+        },
+        "last_verified_at": {
+          "$ref": "urn:wuwa-kb:common#/$defs/date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/sourceRef"
+          }
+        },
+        "field_provenance": {
+          "$ref": "urn:wuwa-kb:common#/$defs/fieldProvenance"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/historyEntry"
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/entityRef"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "urn:wuwa-kb:common#/$defs/id"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "entity_type",
+        "names",
+        "record_status"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "record_status": {
+                "const": "stub"
+              }
+            },
+            "required": [
+              "record_status"
+            ]
+          },
+          "else": {
+            "required": [
+              "fact_class",
+              "sources",
+              "last_verified_version",
+              "last_verified_at"
+            ],
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "record_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "record_status"
+            ]
+          },
+          "then": {
+            "required": [
+              "introduced_in"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "record_status": {
+                "const": "deprecated"
+              }
+            },
+            "required": [
+              "record_status"
+            ]
+          },
+          "then": {
+            "required": [
+              "removed_in"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-havoc-guided-build",
+  "entity_type": "build",
+  "names": {
+    "en": "Rover: Havoc — Guided Build"
+  },
+  "summary": {
+    "en": "Build recommendation for Rover: Havoc from the bundled Kuro guide export."
+  },
+  "record_status": "draft",
+  "fact_class": "community_theorycraft",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1604 — weapons.bestInSlot/alternatives, echo.mainEchoName/sonataSets/slots/substatPriorityText and guide prose",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured weapon, Echo and Sonata facts are Kuro game data; BIS ranking, slot layout and stat priority are authored guide prose and are classed community_theorycraft here."
+    }
+  ],
+  "character_id": "rover-havoc",
+  "weapon_options": [
+    {
+      "weapon_id": "emerald-of-genesis",
+      "priority": 1
+    },
+    {
+      "weapon_id": "blazing-brilliance",
+      "priority": 2
+    },
+    {
+      "weapon_id": "red-spring",
+      "priority": 3
+    },
+    {
+      "weapon_id": "lumingloss",
+      "priority": 4
+    }
+  ],
+  "echo_sets": [
+    {
+      "sonata_effect_ids": [
+        "havoc-eclipse"
+      ],
+      "main_echo_id": "dreamless",
+      "cost_layout": "4-3-3-1-1"
+    }
+  ],
+  "stat_priority": [
+    "Crit. Rate/Crit. DMG",
+    "ATK%",
+    "Resonance Liberation DMG Bonus",
+    "Basic Attack/Heavy Attack DMG Bonus"
+  ],
+  "rationale": {
+    "en": "Per the bundled guide prose for Rover: Havoc, Emerald of Genesis is rated best-in-slot; alternatives: Blazing Brilliance, Red Spring, Lumingloss. Recommended Echo: Dreamless with Havoc Eclipse (4-3-3-1-1)."
+  }
+}

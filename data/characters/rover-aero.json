@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-aero",
+  "entity_type": "character",
+  "names": {
+    "en": "Rover: Aero"
+  },
+  "summary": {
+    "en": "Rover: Aero is a 5-star Aero Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "2.2",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1408 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1408",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — 'Rover's elements by version' table: Aero (added in Version 2.2)",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.2 for Rover: Aero. Spectro and Havoc are launch elements (first named in Kuro's 1.1 notes); Aero was added in 2.2 and Electro in 3.5."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's Rover detail page (compiled from Kuro patch notes and Convene notices). Spectro/Havoc are launch elements; Aero (2.2) and Electro (3.5) were explicitly added later."
+    }
+  },
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/e2d9a74d8323aed853d6a1e999a9a56b.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/e2d9a74d8323aed853d6a1e999a9a56b.png"
+  },
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "skills": [
+    {
+      "id": "rover-aero-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Cycle of Wind"
+      },
+      "description": {
+        "en": "Mid-air Attack - Cloudburst Dance\n\nPerform up to 2 consecutive attacks, dealing Aero DMG (considered Resonance Skill DMG) and healing all nearby Resonators in the team. Cast through the following 3 ways:\n\n- Normal Attack right after casting Resonance Skill Awakening Gale.\n\n- Normal Attack right after casting Intro Skill.\n\n- Normal Attack right after casting Heavy Attack Razor Wind.\n\nWhen casting Mid-air Attack Cloudburst Dance, hold Normal Attack to perform Mid-air Attack.\n\n\n\nResonance Skill - Unbound Flow\n\nAt max Windstrings, Resonance Skill Awakening Gale becomes Resonance Skill Unbound Flow: Perform up to 2 consecutive attacks. Each attack consumes 60 Windstrings, dealing Aero DMG, considered Resonance Skill DMG.\n\nSwitching to another Resonator after Stage 1 automatically triggers Stage 2 of this skill. \n\n\n\nWindstring\n\nRover can hold up to 120 Windstrings.\n\nEach stage of Mid-air Attack Cloudburst Dance restores 25 Windstrings on hit.\n\nCasting Intro Skill restores 20 Windstrings.\n\nHitting a target with Basic Attack Stage 3 or 4 or Dodge Counter restores 10 Windstrings."
+      }
+    },
+    {
+      "id": "rover-aero-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Omega Storm"
+      },
+      "description": {
+        "en": "Unleash the power of the Eye of Tempest, dealing Aero DMG and healing all nearby Resonators in the team.\n\nCan be cast in mid-air close to the ground."
+      }
+    },
+    {
+      "id": "rover-aero-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Illusion Breaker"
+      },
+      "description": {
+        "en": "Awakening Gale\n\nJump up into the mid-air and slash the target, dealing Aero DMG.\n\n\n\nSkyfall Severance\n\nWhile in mid-air, Resonance Skill to deal Aero DMG, which removes all stacks of Spectro Frazzle, Havoc Bane, Fusion Burst, Glacio Chafe, and Electro Flare from the target hit and inflicts 1 stack of Aero Erosion for each stack removed."
+      }
+    },
+    {
+      "id": "rover-aero-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Wind Cutter"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Aero DMG.\n\n\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Aero DMG.\n\n- Normal Attack right after casting the skill to perform Basic Attack Stage 3 directly.\n\n\n\nHeavy Attack - Razor Wind\n\nHold Normal Attack after casting Basic Attack Stage 3, Dodge Counter, or Heavy Attack to cast Heavy Attack Razor Wind. Consume STA to attack the target, dealing Aero DMG.\n\n\n\nMid-air Attack\n\nConsume STA to perform Plunging Attack, dealing Aero DMG.\n\n- Normal Attack shortly after landing to cast Basic Attack Stage 4.\n\n- At max Windstrings, Normal Attack shortly after landing to cast Resonance Skill Unbound Flow.\n\n\n\nDodge Counter\n\nNormal Attack right after a successful Dodge to attack the target, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "rover-aero-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Relentless Squall"
+      },
+      "description": {
+        "en": "Deal Aero DMG."
+      }
+    },
+    {
+      "id": "rover-aero-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Sand in the Storm"
+      }
+    },
+    {
+      "id": "rover-aero-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Boundless Winds"
+      }
+    },
+    {
+      "id": "rover-aero-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Storm's Echo"
+      }
+    },
+    {
+      "id": "rover-aero-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Casting Mid-air Attack Cloudburst Dance enhances Rover's resistance to interruption for 3s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Casting Resonance Skill Unbound Flow continuously restores HP for the Resonator on the field by 20% of Rover's ATK every 3s for 30s. When the Resonator on the field has an HP lower than 35%, immediately restore 10% of their lost HP. This restoration effect can be triggered once every 10s and will not be affected by any Healing Bonus."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Aero DMG Bonus is increased by 15%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Mid-air Attack Cloudburst Dance increases Resonance Skill DMG Bonus by 15% for 5s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation Omega Storm is increased by 20%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill Unbound Flow is increased by 30%."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill→Basic Attack*2 → Resonance Liberation → Resonance Skill → Basic Attack*3 → Enhanced Resonance Skill → Outro Skill"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "achievement-300147",
+  "entity_type": "achievement",
+  "names": {
+    "en": "Silent Mode (Achievement 300147)"
+  },
+  "summary": {
+    "en": "Silent Mode (Achievement 300147) is a Battles achievement in Wuthering Waves (datamined in v3.8)."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "achievement.json Id=300147; achievementgroup.json GroupId=3001; MultiText.json Achievement_300147_Name / Achievement_300147_Desc",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "field_provenance": {
+    "/category": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Category from BinData/achievement/achievementgroup.json GroupId=3001 -> Category=3, then the config's Name key 'AchievementCategory_3_Name' in Textmaps/en/multi_text/MultiText.json."
+    },
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined achievements; disambiguated with the source achievement ID 300147 (from achievement.json)."
+    }
+  },
+  "category": "Battles",
+  "description": {
+    "en": "Use Rover: Spectro's Outro Skill 100 times."
+  },
+  "hidden": false
+}

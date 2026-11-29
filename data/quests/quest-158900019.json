@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-158900019",
+  "entity_type": "quest",
+  "names": {
+    "en": "Margherita's Daily Special IV (Quest 158900019)"
+  },
+  "summary": {
+    "en": "Not one to dwell on past failures, Lelia has thrown herself into her next attempt."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=158900019 (Type=4); Textmaps/en/multi_text/MultiText.json Quest_158900019_QuestName_158_2 / Quest_158900019_QuestDesc_158_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Daily Quest",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 158900019 (from questdata.json)."
+    }
+  }
+}

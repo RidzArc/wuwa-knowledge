@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-146700000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Urban Legend: The Anonymous Inviter"
+  },
+  "summary": {
+    "en": "A WavesLine message from an anonymous sender draws you into a world of urban legends, unknowns, and anomalies. Investigate, record them, or verify, debunk them... Present evidence strong enough to speak for itself."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=146700000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_146700000_QuestName_146_1 / Quest_146700000_QuestDesc_146_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-310000006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Linren combat test"
+  },
+  "summary": {
+    "en": "Linren combat test is a Test Task entry in the datamined v3.8 quest data."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=310000006 (Type=100); Textmaps/en/multi_text/MultiText.json Quest_310000006_QuestName_0_2 / Quest_310000006_QuestDesc_0_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Test Task"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "peaks-of-prestige-rekindled-duel-3-1",
+  "entity_type": "event",
+  "names": {
+    "en": "Peaks of Prestige: Rekindled Duel"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.0 to 3.1 notes, as catalogued by SenseOS, and classed as Echo Combat Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.0, 3.1 — Peaks of Prestige: Rekindled Duel",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Echo Combat Event",
+  "active_versions": {
+    "from": "3.0",
+    "to": "3.1"
+  },
+  "history": [
+    {
+      "game_version": "3.0",
+      "summary": "Listed in the Version 3.0 events catalogue as Echo Combat Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    },
+    {
+      "game_version": "3.1",
+      "summary": "Listed in the Version 3.1 events catalogue as Echo Combat Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

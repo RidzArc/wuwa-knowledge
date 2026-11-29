@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-146900000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Dance Dance Chelonian!"
+  },
+  "summary": {
+    "en": "On an island in a lake around Hongzhen, a Hoartoise seems to have a conflict with other Tacet Discords... Do Tacet Discords lock horns?"
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=146900000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_146900000_QuestName_146_1 / Quest_146900000_QuestDesc_146_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

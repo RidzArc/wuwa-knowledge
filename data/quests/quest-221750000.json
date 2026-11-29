@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-221750000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Fairy Tale's Finale"
+  },
+  "summary": {
+    "en": "Beside a mysterious gate stands a girl who has accidentally wandered through it—Dorothy. She seeks your help to defeat the monsters lurking behind the gate.\nIn this challenge, you can summon \"Dorothy's Companions\" as Echoes to assist you in the battle, amplifying your dominance in the battle.\nYou may complete this task with a friend."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=221750000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_221750000_QuestName_221_2 / Quest_221750000_QuestDesc_221_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

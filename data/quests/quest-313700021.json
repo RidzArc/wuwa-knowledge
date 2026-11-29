@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-313700021",
+  "entity_type": "quest",
+  "names": {
+    "en": "Rebuild the Howling Tunnel"
+  },
+  "summary": {
+    "en": "Based on the current network status, we recommend prioritizing the rebuild of the Howling Tunnel. This will accelerate the renewal of Lahai-Roi's route network and support the reconstruction of the Spacetrek Observatory."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=313700021 (Type=9); Textmaps/en/multi_text/MultiText.json Quest_313700000_QuestName_313_19 / Quest_313700000_QuestDesc_313_19",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Exploration Quests"
+}

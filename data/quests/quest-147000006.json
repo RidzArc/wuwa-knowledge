@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-147000006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Potential Risk: A Road to Riches I"
+  },
+  "summary": {
+    "en": "A resident named Jianji is gathering funds in the city under a foundation's name, promising investors a remarkably handsome return. It sounds like a fine chance to get rich..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=147000006 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_147000006_QuestName_147_1 / Quest_147000006_QuestDesc_147_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

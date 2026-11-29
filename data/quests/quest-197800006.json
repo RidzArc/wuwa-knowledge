@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-197800006",
+  "entity_type": "quest",
+  "names": {
+    "en": "Platya's Gift"
+  },
+  "summary": {
+    "en": "With Platya's gift finally finished, you think of the one person in contact with the \"Lady Miko,\" Lucilla. You decide to ask her to deliver it on Platya's behalf."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=197800006 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_197800006_QuestName_197_2 / Quest_197800006_QuestDesc_197_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

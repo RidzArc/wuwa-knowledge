@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "patch-3-8",
+  "entity_type": "patch",
+  "names": {
+    "en": "Lilies in a Dying Dream"
+  },
+  "summary": {
+    "en": "Version 3.8 of Wuthering Waves, released 2026-11-12. Introduced the Resonator Lily, her signature weapon Lullaby, the Train of Souls area and Main Quest Chapter IV Act V. This is the version the knowledge base is currently tracked against."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "3.8",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "game_version": "3.8",
+  "release_date": "2026-11-12",
+  "title": {
+    "en": "Lilies in a Dying Dream"
+  },
+  "highlights": [
+    {
+      "en": "New 5-star Resonator: Lily (Spectro/Pistols), a support/healer focused on traction and DMG amplification, obtainable via [Bloom of Yesterday's Dreamsoil]."
+    },
+    {
+      "en": "New 5-star weapon: Lullaby (Pistols), Lily's signature weapon."
+    },
+    {
+      "en": "New area: Train of Souls, reached during Main Quest Chapter IV Act V 'A Bouquet for Tomorrow'."
+    },
+    {
+      "en": "New Main Quest Chapter IV Act V 'A Bouquet for Tomorrow', permanently available after the update."
+    },
+    {
+      "en": "New challenge: Tactical Hologram: Sparring — Calamity Effigy."
+    }
+  ],
+  "changes": [],
+  "sources": [
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5736",
+      "locator": "Version 3.8 'Lilies in a Dying Dream' planned release announcement (26.11.08)",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro Games announcement; verifies version title and 2026-11-12 release date."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5705",
+      "locator": "Version 3.8 Update Maintenance Notice — maintenance window 2026-11-12 04:00-11:00 (UTC+8)",
+      "retrieved_at": "2026-11-23",
+      "note": "Official Kuro Games maintenance notice; cross-checks the release date."
+    },
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/banners",
+      "locator": "Current Character Banners > Patch 3.8 Phase 1 (Nov 12 - Dec 3, 2026)",
+      "retrieved_at": "2026-11-23",
+      "note": "Community cross-check only; confirms Patch 3.8 is the live version as of 2026-11-20."
+    }
+  ],
+  "field_provenance": {
+    "/highlights": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Highlights are condensed from the official Version 3.8 content announcement; full patch-note prose is not reproduced."
+    }
+  }
+}

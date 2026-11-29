@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "lollo-campaign-ice-savior-2-7",
+  "entity_type": "event",
+  "names": {
+    "en": "Lollo Campaign: Ice Savior"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 2.7 notes, as catalogued by SenseOS, and classed as Featured Commission Event."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "2.7",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 2.7 — Lollo Campaign: Ice Savior",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "Featured Commission Event",
+  "active_versions": {
+    "from": "2.7"
+  },
+  "history": [
+    {
+      "game_version": "2.7",
+      "summary": "Listed in the Version 2.7 events catalogue as Featured Commission Event.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

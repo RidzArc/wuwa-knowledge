@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "doubled-pawns-matrix-pilot-3-0",
+  "entity_type": "event",
+  "names": {
+    "en": "Doubled Pawns Matrix: Pilot"
+  },
+  "summary": {
+    "en": "Event listed in Kuro's Version 3.0 notes, as catalogued by SenseOS, and classed as New High Difficulty Recurring Challenge."
+  },
+  "record_status": "verified",
+  "fact_class": "community_verified",
+  "introduced_in": "3.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/events/",
+      "locator": "Version(s) 3.0 — Doubled Pawns Matrix: Pilot",
+      "retrieved_at": "2026-11-23",
+      "note": "SenseOS event names, kinds and dates compiled from Kuro patch notes; page states checked 21 November 2026."
+    }
+  ],
+  "event_type": "New High Difficulty Recurring Challenge",
+  "active_versions": {
+    "from": "3.0"
+  },
+  "history": [
+    {
+      "game_version": "3.0",
+      "summary": "Listed in the Version 3.0 events catalogue as New High Difficulty Recurring Challenge.",
+      "source_ids": [
+        "senseos-wuwa"
+      ]
+    }
+  ]
+}

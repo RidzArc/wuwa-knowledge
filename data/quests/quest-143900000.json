@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-143900000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Mountain Melodies"
+  },
+  "summary": {
+    "en": "\"Wind whistles, water purls, bird chirps, all echoed in the melodies of the past.\" Deliver the Windchimers you collect to Xian'ge and obtain various rewards. Collect the Windchimers scattered in Mt. Firmament and make the music play again."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=143900000 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_143900000_QuestName_143_1 / Quest_143900000_QuestDesc_143_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

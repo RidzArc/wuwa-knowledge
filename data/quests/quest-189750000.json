@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-189750000",
+  "entity_type": "quest",
+  "names": {
+    "en": "Windrider Project"
+  },
+  "summary": {
+    "en": "The Huaxu Academy has recently made a breakthrough in Utility tech. Researcher Lanyan now requests your help testing a new tool near the Academy."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=189750000 (Type=10); Textmaps/en/multi_text/MultiText.json Quest_189750000_QuestName_189_1 / Quest_189750000_QuestDesc_189_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Event Quests"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-162700002",
+  "entity_type": "quest",
+  "names": {
+    "en": "Beyond the Waves (Quest 162700002)"
+  },
+  "summary": {
+    "en": "The Pioneer Association and Lollo Logistics introduced another joint campaign. Go check it out over at the Lollo Logistics Truck."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=162700002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_162700002_QuestName_162_2 / Quest_162700002_QuestDesc_162_2",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 162700002 (from questdata.json)."
+    }
+  }
+}

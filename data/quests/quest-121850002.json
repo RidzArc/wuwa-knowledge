@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-121850002",
+  "entity_type": "quest",
+  "names": {
+    "en": "So as the Melting Snow Desires"
+  },
+  "summary": {
+    "en": "You receive word from Lucilla requesting your presence at the Academic Affairs office to discuss plans. In place of the busy President, Hiyuki will be meeting with you."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=121850002 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_121850002_QuestName_121_1 / Quest_121850002_QuestDesc_121_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}

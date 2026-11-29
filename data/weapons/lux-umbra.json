@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "lux-umbra",
+  "entity_type": "weapon",
+  "names": {
+    "en": "Lux & Umbra"
+  },
+  "summary": {
+    "en": "5-star Pistols weapon in Wuthering Waves."
+  },
+  "record_status": "draft",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=<id> — weapons record: Lux & Umbra / To Fire She Returns (guides: Galbrena)",
+      "retrieved_at": "2026-11-23",
+      "note": "Structured game data (name, star, weapon type, passive name and in-game effect text)."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Weapon icon URL from the guide export: https://guide-res.aki-game.net/introduction/material/fbc61d63061384fa68438eab9d5c6fff/0b3fd1787b191e3eb83236edcdbb62fb.png",
+      "retrieved_at": "2026-11-23",
+      "note": "Asset URL reference only; the image is not rehosted."
+    }
+  ],
+  "field_provenance": {},
+  "weapon_type": "pistols",
+  "rarity": 5,
+  "passive": {
+    "names": {
+      "en": "To Fire She Returns"
+    },
+    "description": {
+      "en": "ATK is increased by (12%/15%/18%/21%/24%). Upon dealing Echo Skill DMG, gain (24%/30%/36%/42%/48%) Heavy Attack DMG Amplification for (6/6/6/6/6)s. Upon dealing Heavy Attack DMG, gain (24%/30%/36%/42%/48%) Echo Skill DMG Amplification for (6/6/6/6/6)s. DMG Amplification on each attack is capped at (24%/30%/36%/42%/48%). While both effects are active, dealing damage ignores (8%/10%/12%/14%/16%) of the target's DEF."
+    }
+  }
+}

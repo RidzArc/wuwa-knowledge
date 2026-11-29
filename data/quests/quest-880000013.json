@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-880000013",
+  "entity_type": "quest",
+  "names": {
+    "en": "A New Companion (Quest 880000013)"
+  },
+  "summary": {
+    "en": "After the battle of Norfall Barren, everything came to an end. Your friends are calling you for a meet-up with snacks at Panhua's Restaurant. It seems they like to know more about that \"little one\" from within your body..."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=880000013 (Type=1); Textmaps/en/multi_text/MultiText.json Quest_880000013_QuestName_0_1 / Quest_880000013_QuestDesc_0_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Main Quests",
+  "field_provenance": {
+    "/names/en": {
+      "fact_class": "datamined",
+      "source_ids": [
+        "arikatsu-wuthering-data"
+      ],
+      "note": "Duplicate English name among datamined quests; disambiguated with the source quest ID 880000013 (from questdata.json)."
+    }
+  }
+}

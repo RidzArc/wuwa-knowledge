@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "quest-898900005",
+  "entity_type": "quest",
+  "names": {
+    "en": "Spring Adventures"
+  },
+  "summary": {
+    "en": "Bing'ge has been scorched for his work recently. He needs someone who can help."
+  },
+  "record_status": "draft",
+  "fact_class": "datamined",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "arikatsu-wuthering-data",
+      "url": "https://github.com/Arikatsu/WutheringWaves_Data",
+      "locator": "QuestData/questdata.json QuestId=898900005 (Type=2); Textmaps/en/multi_text/MultiText.json Quest_898900005_QuestName_898_1 / Quest_898900005_QuestDesc_898_1",
+      "retrieved_at": "2026-11-23",
+      "note": "Datamined Wuthering Waves v3.8 client files from Arikatsu/WutheringWaves_Data. A single snapshot cannot establish debut versions, so records are draft and have no introduced_in."
+    }
+  ],
+  "quest_type": "Side Quests"
+}
