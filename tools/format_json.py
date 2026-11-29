@@ -18,7 +18,7 @@ def main() -> int:
             bad += 1
             print(("would reformat " if a.check else "reformatted ") + p.relative_to(a.root).as_posix())
             if not a.check:
-                p.write_text(new, "utf-8")
+                p.write_text(new, encoding="utf-8", newline="\n")
     return 1 if (a.check and bad) else 0
 
 if __name__ == "__main__":
