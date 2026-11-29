@@ -14865,8 +14865,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "96844fefaec26b11b8a59786abf782e490c593b1161af5785faa0ffa9ca3f836",
-      "bytes": 7328
+      "sha256": "1f03d24f40d2e48f8f568380ef1df41e6a9e64fdb7c375623c314e4b958f5b58",
+      "bytes": 7134
     },
     {
       "path": "data/characters/aemeath.json",
@@ -14878,8 +14878,8 @@
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "f4b282ba4109a84bd9410e7058973abc07a756e3ae8f39afc06edff2245faa57",
-      "bytes": 22453
+      "sha256": "1f8d66f4873fec6815d6c818d6ace94770f4a611cbb011d2a7daee5999662d9d",
+      "bytes": 22259
     },
     {
       "path": "data/characters/augusta.json",
@@ -14891,8 +14891,8 @@
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "a2f4d0d444d58e79a4392bed11805e9f3aff489fde630f04f7980a3f8fe240dd",
-      "bytes": 14534
+      "sha256": "6d6da3429c5ca4a8e1866f823f4ffe50b5a17b194dcce43fc71d0d9eca90e051",
+      "bytes": 14340
     },
     {
       "path": "data/characters/baizhi.json",
@@ -14904,8 +14904,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "99f2f7b1b779507d04244261f2d541e1e502db1a7a85030625e257b1aae20900",
-      "bytes": 7965
+      "sha256": "d416c7dc0d3dbf1a75e6816673bd326a99818a890ccd3d62e4342bd02ca241c0",
+      "bytes": 7771
     },
     {
       "path": "data/characters/brant.json",
@@ -14917,8 +14917,8 @@
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "b9cae278b307bda8ee6f25526db6cb053773742df3d7fe5588a636b7c38ebfa8",
-      "bytes": 10347
+      "sha256": "6427a2cd702fede1612740e14a8e67547a68de23a5b25adad32c2ce384452d07",
+      "bytes": 10153
     },
     {
       "path": "data/characters/buling.json",
@@ -14930,8 +14930,8 @@
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "ded4395e19bd53ab85b485d43f2d875af8580dfb983fdfee5ff244279e9fe9a2",
-      "bytes": 9619
+      "sha256": "aea00483e489123881081bbb649159190db17e3076bbd49b346a6bf2cc7db26d",
+      "bytes": 9425
     },
     {
       "path": "data/characters/calcharo.json",
@@ -14943,8 +14943,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "a44698bd104ccdf84e9dd1ce451b534c5a096d37fd733e0e4a551ce06ef106c5",
-      "bytes": 8433
+      "sha256": "e115f21eac34e26545be2d77dbf8c5fd34d9fe3cd41aac441ad332648f8ae2aa",
+      "bytes": 8239
     },
     {
       "path": "data/characters/camellya.json",
@@ -14956,8 +14956,8 @@
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "90a4447c0936533f5cdf9c7953435339afedd3d27848db582e706eae77dd89ec",
-      "bytes": 10369
+      "sha256": "09491e7adcefe39194c46f5df6b9e6b7fa4427a54c68f3d62fb9b58719d4ae43",
+      "bytes": 10175
     },
     {
       "path": "data/characters/cantarella.json",
@@ -14969,8 +14969,8 @@
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "fc70535498df1fba050880acf6d729811c098bd679c99a4fdb8737e60da4fc8d",
-      "bytes": 11183
+      "sha256": "24e00d8735a3607c682d9bf06235d93d84c8a59db6fd8c49de71d58ee86b1fc3",
+      "bytes": 10989
     },
     {
       "path": "data/characters/carlotta.json",
@@ -14982,8 +14982,8 @@
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "6e1c900396d946ae1d9ca0facca6feec380c5c2d1eab9f1c95207609ded940b7",
-      "bytes": 10821
+      "sha256": "192900dc6707226b7d8d291218b30b3139f20251cda468bbbcc9e14d24525642",
+      "bytes": 10627
     },
     {
       "path": "data/characters/cartethyia.json",
@@ -14995,8 +14995,8 @@
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "73363e8bf4f3ff05ac9967eb7cd430ddb60fbc31e749d26d2c73e7a4c1ab7a23",
-      "bytes": 16807
+      "sha256": "fa3b1a0643ea653e5a1ba8442a866e5f7b5a9f78483c66efb532992b411ee2ce",
+      "bytes": 16613
     },
     {
       "path": "data/characters/changli.json",
@@ -15008,8 +15008,8 @@
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "040bac5d0239602eeb48696f10d6a0d4fff5ec9202cd41e1d5bac479d792d570",
-      "bytes": 8659
+      "sha256": "242aad81cf007609cdd3c1d23dbe0c01a19dfc1fad98b0e69fc41fff9fbc5d36",
+      "bytes": 8465
     },
     {
       "path": "data/characters/chisa.json",
@@ -15021,8 +15021,8 @@
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "4af995b26fed7345ac555a85ae69623136696a8105512dd6be0cc40cac2457fd",
-      "bytes": 17392
+      "sha256": "34abe13bd9e3ab2f91cd818fede0964190ff9372bdcae1683dcadce6fc2fc3f8",
+      "bytes": 17198
     },
     {
       "path": "data/characters/chixia.json",
@@ -15034,8 +15034,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2acb9e747ee5255b2582e92f59767a8ad70cd18272d943c56743905e6e526b71",
-      "bytes": 7573
+      "sha256": "a1020b1fd4d9f3aa4015e21e85fb205f0b406c73e5a1eddd811ea72280d1158e",
+      "bytes": 7379
     },
     {
       "path": "data/characters/ciaccona.json",
@@ -15047,8 +15047,8 @@
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "f4ea74be6457f2f55895325ceef53c45588a8b29f30c85c7370d0ed472185658",
-      "bytes": 10005
+      "sha256": "59f8c1d71a598d25fdcfc652d6bee1061af2b6442972703d4ac2f324173f76ff",
+      "bytes": 9811
     },
     {
       "path": "data/characters/danjin.json",
@@ -15060,8 +15060,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "589d8c386210fbd08d23225f8c640c122805a083b0427029704f9efd2098470b",
-      "bytes": 8021
+      "sha256": "84309ee7f2ebf1e77a70158c2b14c0d832b1d0f22b01821c911cfdce53f7d02e",
+      "bytes": 7827
     },
     {
       "path": "data/characters/denia.json",
@@ -15073,8 +15073,8 @@
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "b7608e6d46dec5d798a45c1211b42b17f5a397c297215610938f4d4ec3cad651",
-      "bytes": 15095
+      "sha256": "26f3e65d9e4b37e411aec013e7227a703077631e41e108ec1c50b96d0fa5cc1e",
+      "bytes": 14901
     },
     {
       "path": "data/characters/encore.json",
@@ -15086,8 +15086,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "5e42ae6dee3761483548a7cc6d63205b74ec1d1ea16e60228cccf37b6579f076",
-      "bytes": 8750
+      "sha256": "6c871bb5f9db1b6c7a23f9eb74f8519b87535b94aa51d8ed918d42887e53487d",
+      "bytes": 8556
     },
     {
       "path": "data/characters/galbrena.json",
@@ -15099,8 +15099,8 @@
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "c0c2bad9cb06c042cc6c82b50edddca9562d589777137bbcf6ec9fcfbbf3d148",
-      "bytes": 14090
+      "sha256": "1484990d694bf5dff592ddad9a91f71c3f4624746eca5e2d2950cd2d2f253112",
+      "bytes": 13896
     },
     {
       "path": "data/characters/hiyuki.json",
@@ -15112,8 +15112,8 @@
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "bb19291ded213b3d96a713e5cab3ef3aac0835ca7bef308a286382bec5018601",
-      "bytes": 18607
+      "sha256": "0678208ee2a5beae206bdf5b9e9e580f2aae036f437af47019068ac3fd6620b5",
+      "bytes": 18413
     },
     {
       "path": "data/characters/hsin.json",
@@ -15125,8 +15125,8 @@
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "434e0c603aef4914a796ee055bbebaa76aca996966c0ef42ca99787fb2e20b43",
-      "bytes": 25984
+      "sha256": "ea2e5362c324682fb5e3fc66c1f78f94ba585ba6e2143489f1fdb374ead79d9b",
+      "bytes": 25790
     },
     {
       "path": "data/characters/iuno.json",
@@ -15138,8 +15138,8 @@
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "c287f00b2c0fa9ebb55e24acb444a29010665c3c685b11d5693295dbff0cf877",
-      "bytes": 11276
+      "sha256": "60a2dfc5365cd1c6b309b6ab6174be8f1f9852d676bc8939119ea263f1daf80b",
+      "bytes": 11082
     },
     {
       "path": "data/characters/jianxin.json",
@@ -15151,8 +15151,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "c417dc7c3ce005b82ae75164b32dc50a4f462bcf1701db1c5f35b2ec6123822b",
-      "bytes": 8828
+      "sha256": "9a5f0b43f3626cfea342e63f6116d18afd9ed5a4d670f756adf66a77d595e6f5",
+      "bytes": 8634
     },
     {
       "path": "data/characters/jingran.json",
@@ -15164,8 +15164,8 @@
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2ca8987905b33de58e82e15f07dab57a240f07bc3a0397ed2fe6c83827664138",
-      "bytes": 15960
+      "sha256": "5a58e9bc2f3305ccd9883983c664f122586332c28c31dd32ef9dd73013e6544c",
+      "bytes": 15766
     },
     {
       "path": "data/characters/jinhsi.json",
@@ -15177,8 +15177,8 @@
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2c26065456d3cdafe23fa11a56b6430a22936335cad6a8eefc3521a84af779f1",
-      "bytes": 10577
+      "sha256": "c6f7d70f30431347f69ac604894734ed493391133d2f480079ebe6a80d8a96c3",
+      "bytes": 10357
     },
     {
       "path": "data/characters/jiyan.json",
@@ -15190,8 +15190,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "1047bd0ab77bd8719bd944a3e0e421c91dc20a0926a1bfd9340b9733cc7c7228",
-      "bytes": 8697
+      "sha256": "723da0ae78ea8f0551cd491294e311ef2c6665e34b5fe31eef6abe74fc1fcc73",
+      "bytes": 8503
     },
     {
       "path": "data/characters/lily.json",
@@ -15203,8 +15203,8 @@
       "introduced_in": "3.8",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "5840a6f90d8ada453eb916b14a552cb1bed4266d95c8eef91f2807009bcb67e0",
-      "bytes": 13287
+      "sha256": "a8bdffed8b9b6a0e077b9b6e3bb52fd8a90829c22558d07de78bc1e933a2d0f5",
+      "bytes": 13109
     },
     {
       "path": "data/characters/lingyang.json",
@@ -15216,8 +15216,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2fc51cdf6871d7a54b4ceacec79645af8f4e1712703b18891d267d39b7914f4f",
-      "bytes": 8789
+      "sha256": "9205ede3074f488f4525c80a46f7efe911c1631dd2d7ad262acb2c9b01706c34",
+      "bytes": 8595
     },
     {
       "path": "data/characters/lucilla.json",
@@ -15229,8 +15229,8 @@
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "479f433b23c525b0f98ba080a0789fced8e96f1a18a534e8f9de3360bd133866",
-      "bytes": 14006
+      "sha256": "de6bea10e1644c6deee1c29007430f04f6dcb042bf800fa3803d14ea61daf285",
+      "bytes": 13812
     },
     {
       "path": "data/characters/lucy.json",
@@ -15242,8 +15242,8 @@
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "70d6e047f4e66942db3cae25fc53f17bc552edd7e0374a0ae688910adcb2a688",
-      "bytes": 19063
+      "sha256": "3b6c09764965ef5542a1d27e994d9e7b1e5690736ae1130f0d03ec961f31cfd9",
+      "bytes": 18869
     },
     {
       "path": "data/characters/lumi.json",
@@ -15255,8 +15255,8 @@
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "4d3c04fb9a23051415e81f6450f85453b0013da971f763d02905f94292ab4511",
-      "bytes": 8928
+      "sha256": "553ef8d529e036cf492b2403151bc9499ff0e60a4c19f3e4890148c7d9f7a014",
+      "bytes": 8734
     },
     {
       "path": "data/characters/lupa.json",
@@ -15268,8 +15268,8 @@
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "213a9240de2ec1bbeb10a645d19571cf51c18fc5ad3f1666c2d9183d93172155",
-      "bytes": 13618
+      "sha256": "98e1e6b74fd5498ea5ec5e64ec6d21bbca85420dcd9ed60fb613b2131020a0f5",
+      "bytes": 13424
     },
     {
       "path": "data/characters/luuk-herssen.json",
@@ -15281,8 +15281,8 @@
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2b6cf5d53af4b680fa971fe35c0ecdbbbd8177b6da9860ea592db472c1f1d117",
-      "bytes": 15092
+      "sha256": "3acb41723194fc2757e9fcccab37884d938ab282d1603edf8ac887d1228bf2f4",
+      "bytes": 14898
     },
     {
       "path": "data/characters/lynae.json",
@@ -15294,8 +15294,8 @@
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "aeece2396561dd71b388b92101a798025b0c52487bcc7a9ea72e07bd59bdc487",
-      "bytes": 16009
+      "sha256": "f01e25f9790f84442925fafe62c0fca48e03d844c0219233480a7ef1aae105ba",
+      "bytes": 15815
     },
     {
       "path": "data/characters/mornye.json",
@@ -15307,8 +15307,8 @@
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "90631534847bb860a5cb8ad5277be111a26d8b00362b8c8fa75ff4798aba7411",
-      "bytes": 13496
+      "sha256": "4554c16ccee9f6898301d5a5de97afd361aec84788c7404aba302896e5fb9aa5",
+      "bytes": 13302
     },
     {
       "path": "data/characters/mortefi.json",
@@ -15320,8 +15320,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "a463d420528a529a5ffe27c354c924e73d75f743f3c314afa91bdacd2be6595c",
-      "bytes": 7692
+      "sha256": "82ed4067fe0a640b373236ea650cf490e3e22b109a44c46052a11d4db6756cad",
+      "bytes": 7498
     },
     {
       "path": "data/characters/phoebe.json",
@@ -15333,8 +15333,8 @@
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "139aedd656c5b7c1ef9537ff1439290c0b793785f7a92a6bd23d4d01357db32b",
-      "bytes": 10414
+      "sha256": "3823ae6d38037b33bff8a0ed58001627a81bfbb05b43dcbc0b7e4b91468270e0",
+      "bytes": 10220
     },
     {
       "path": "data/characters/phrolova.json",
@@ -15346,8 +15346,8 @@
       "introduced_in": "2.5",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "8ec40b7d91dbc7bc4138927ba5046022bb035aaf71139fa488a6c44aa68c312e",
-      "bytes": 13690
+      "sha256": "cce28223551f0dd7244c97de51441db0664c587ed391e2817417c701f25dbf3b",
+      "bytes": 13496
     },
     {
       "path": "data/characters/qingxiao.json",
@@ -15359,8 +15359,8 @@
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2846abe7b61b8deeaf769b3aeac1db0a5f4c121773590aec0203c9a3ea8a9705",
-      "bytes": 14491
+      "sha256": "4709a417f63a61a75933dfbad1e058303687bff316a18a95cb512a747f2ebe2f",
+      "bytes": 14297
     },
     {
       "path": "data/characters/qiuyuan.json",
@@ -15372,8 +15372,8 @@
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "751fc59d8825f9cb2f080b3d19485ecb875a633965ca445fa1807abcaf6e8900",
-      "bytes": 10803
+      "sha256": "958681d23a62dff41cd939d5ccf19b4982101a3c794decf8760b0fd890091b6a",
+      "bytes": 10609
     },
     {
       "path": "data/characters/rebecca.json",
@@ -15385,8 +15385,8 @@
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "7e348a13bc04b7301ca45b14553708f1782ef9ac35f55c902e3c31334f0dec15",
-      "bytes": 14748
+      "sha256": "583dffed78e1962a593045f1ada844e329f4244797577a386f4112778e7e6993",
+      "bytes": 14554
     },
     {
       "path": "data/characters/roccia.json",
@@ -15398,8 +15398,8 @@
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "46bbfc745644d4b0875ed1d3ea07a3f897f8d07eeee6c90eeb49f7e30f20dc6c",
-      "bytes": 8704
+      "sha256": "a3cb9de81f6f3be775c5c790d6f9954f83b9112c11bcadda7c25162248565a4c",
+      "bytes": 8510
     },
     {
       "path": "data/characters/rover-aero.json",
@@ -15411,8 +15411,8 @@
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "13011eb7d4fa41bf67fe9ff638e6348705ad294ab6c59dd509b13160990ae281",
-      "bytes": 8462
+      "sha256": "7c006fb86befee80c679edfac9913690458662829ca8b54fb8eb329c4ac8b1f6",
+      "bytes": 8268
     },
     {
       "path": "data/characters/rover-electro.json",
@@ -15424,8 +15424,8 @@
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "071a397867d172b7ff10d8d19f05b7b78afd01d09ff963577dab13b8ec189175",
-      "bytes": 11060
+      "sha256": "2ffecf47dd29434cacbff33e63518e7373cd698edfb83a3b17d366cc3728c7b5",
+      "bytes": 10866
     },
     {
       "path": "data/characters/rover-havoc.json",
@@ -15437,8 +15437,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "324a629b59deb1f88f2476913a92c77e7953b4493114a3cb8fda602b58d91c09",
-      "bytes": 7637
+      "sha256": "24760f42e5c36d4b07b78d929837fcdd21b6919580b10405c629487a3a841016",
+      "bytes": 7443
     },
     {
       "path": "data/characters/rover-spectro.json",
@@ -15450,8 +15450,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "60d452222a8387b90e98ef1d0343984c554714aa3bc86c38c4c3782a8b4f6466",
-      "bytes": 5299
+      "sha256": "7cbf30ccec3ac8eb35b73f116e5016dce53410b13ad5e85b7e693239176ed1cb",
+      "bytes": 5190
     },
     {
       "path": "data/characters/sanhua.json",
@@ -15463,8 +15463,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "5dd0fc48222b2df0f52bffda7186a83b06e9f12fc9a092f89c9aa79973e111b3",
-      "bytes": 7325
+      "sha256": "a21d77774d0d8391553da6341dc6e51ee3e5ce302cf3548d44dca08624c03bf9",
+      "bytes": 7131
     },
     {
       "path": "data/characters/shorekeeper.json",
@@ -15476,8 +15476,8 @@
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "50cc87433710105ab29c8618f05fd46d436bca765a60254e54c818021c31ca0c",
-      "bytes": 10116
+      "sha256": "af670ac4bdeb60b7e35b5c2dc94066fb0b680f05df71d3c168389f4a4d622030",
+      "bytes": 9922
     },
     {
       "path": "data/characters/sigrika.json",
@@ -15489,8 +15489,8 @@
       "introduced_in": "3.2",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "9704d1202ba0d365527a908d27f9e7cdcffd46201d0fdd3ccd01014283f87d86",
-      "bytes": 12086
+      "sha256": "170afbd32bd1811a517764069bad03b8449c2158599ea9b8a699ce2bb22ceee6",
+      "bytes": 11892
     },
     {
       "path": "data/characters/suisui.json",
@@ -15502,8 +15502,8 @@
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "7d7620c1f60f3b251c86be54915fe669436fc86700a4bafe00ee9166b5cb6ca9",
-      "bytes": 12592
+      "sha256": "5d8c28ec17a0b0797a872d25ea77a41b747a6029a7d283eea3fd794095554fff",
+      "bytes": 12398
     },
     {
       "path": "data/characters/suoming.json",
@@ -15515,8 +15515,8 @@
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "eb662335c149aa7cd72a85190ce78f6061f341951eef5b70dc9c4e5efd99c4c6",
-      "bytes": 14614
+      "sha256": "f1c2e97420e4c925e9f9855ede6d7f7b7d4de38ad84dce196adf71d0519caa14",
+      "bytes": 14420
     },
     {
       "path": "data/characters/taoqi.json",
@@ -15528,8 +15528,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "85078485d7109f66c83daf7bb0a215a0f1e5d52b69afa15e815ed2f99af73243",
-      "bytes": 7881
+      "sha256": "52d6f6a15c025f387ca8da93a5835cd062f6ee00506d47aa0bb79a8a8ba2058c",
+      "bytes": 7687
     },
     {
       "path": "data/characters/verina.json",
@@ -15541,8 +15541,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "abee376e4801342e23ff05e59b609737ae9853d9d3f35142f33bc90c3619e95e",
-      "bytes": 8199
+      "sha256": "21752e517951210d15e7a56fbd981a350536d7cf18554748c2d9c2e88dab516b",
+      "bytes": 8005
     },
     {
       "path": "data/characters/xiangli-yao.json",
@@ -15554,8 +15554,8 @@
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "d2ff7c9e5df7a097675980054b8867dfa848c911ebbd229a101d7822675697b2",
-      "bytes": 8637
+      "sha256": "4857f8df0b4ca7ddfd8cb3b3488d0338b7a6c99c101c279ce1a0a9ac271c1384",
+      "bytes": 8443
     },
     {
       "path": "data/characters/yangyang-xuanling.json",
@@ -15567,8 +15567,8 @@
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "2f1698aab4a22c38965b04110e9f9357afd7730fab2635543a9b8f375f194086",
-      "bytes": 20513
+      "sha256": "a8662b47c14099f6fd2693d1d1a1c54535ad96e935bd76a3644f413a06690c6c",
+      "bytes": 20319
     },
     {
       "path": "data/characters/yangyang.json",
@@ -15580,8 +15580,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "077d19a75529b33b93ac4d27e64e4850d33da73a6bcad7212a6b95f5a8d39dbb",
-      "bytes": 7244
+      "sha256": "cf45e85a29feb6d4b47e592a2cf774028fd24417fabbbc915e9d81360ace2a14",
+      "bytes": 7050
     },
     {
       "path": "data/characters/yinlin.json",
@@ -15593,8 +15593,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "15366e512566c57ea306709695ddee665b4209f33e869ad111d912c6e24a1438",
-      "bytes": 8488
+      "sha256": "b2b74d71b6f958442f8ca79c79d752fc87f6828ec465763645476875db2aba60",
+      "bytes": 8294
     },
     {
       "path": "data/characters/youhu.json",
@@ -15606,8 +15606,8 @@
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "f57f0dc8c9f4c18782f9d041e7f2793655f35e1eefbd243d58a55c8607b95c43",
-      "bytes": 9075
+      "sha256": "430fe2b26264c42bf060b4076a81ac53d7c2a433e246849e05ef2e5284c57ad4",
+      "bytes": 8881
     },
     {
       "path": "data/characters/yuanwu.json",
@@ -15619,8 +15619,8 @@
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "e3042268066c71d62206e64f3e1eb5eae2617042e6c6b310450b1856b0406dec",
-      "bytes": 8350
+      "sha256": "6cbf1a823b34dfb75837151642a1922fbc76fbe0565c5d86dae37218e0ccaec9",
+      "bytes": 8156
     },
     {
       "path": "data/characters/zani.json",
@@ -15632,8 +15632,8 @@
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "f93af8b1589ab756e767cbf986134f1e9e36599c3ef2d072905e3ce404def920",
-      "bytes": 12525
+      "sha256": "82a3a2a733b1de9e82efaf3baff2ecd5a45c33b8073049ac50b92d4ec7cce8ee",
+      "bytes": 12331
     },
     {
       "path": "data/characters/zhezhi.json",
@@ -15645,8 +15645,8 @@
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-29",
-      "sha256": "506557da9a79941e17ae9be7961745935034644655982ce49a4210bbb5663cb3",
-      "bytes": 9654
+      "sha256": "b6f41fda9e353b6f3b92113938f3a76977935e212b6348bf3db8c42cbbe4c7f3",
+      "bytes": 9460
     },
     {
       "path": "data/echoes/bell-borne-geochelone.json",
