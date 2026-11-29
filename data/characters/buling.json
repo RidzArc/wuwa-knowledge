@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "2.8",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1307 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1307",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1307 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 2.8."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 4,
   "element": "electro",
   "weapon_type": "sword",
@@ -53,11 +55,6 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/2fdb664642d57f6fe3a444c595821059.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/2fdb664642d57f6fe3a444c595821059.png"
   },
-  "stats": {
-    "hp": 9500,
-    "atk": 365,
-    "def": 1080
-  },
   "skills": [
     {
       "id": "buling-skill-1",
@@ -67,6 +64,16 @@
       },
       "description": {
         "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack - Mountain Over Thunder\nHold Normal Attack to consume the highlighted Trigram - Mountain and Trigram - Thunder from left to right and cast Heavy Attack - Mountain Over Thunder, dealing Electro DMG.\n\nHeavy Attack - Thunder Over Mountain\nHold Normal Attack to consume the highlighted Trigram - Thunder and Trigram - Mountain from left to right and cast Heavy Attack - Thunder Over Mountain, dealing a small amount of Electro DMG and additionally reducing the target's Vibration Strength.\n\nHeavy Attack - Twin Mountains\nHold Normal Attack to consume the highlighted 2 Trigrams - Mountain from left to right and cast Heavy Attack - Twin Mountains, healing all nearby Resonators in the team.\n\nHeavy Attack - Twin Thunders\nHold Normal Attack to consume the highlighted 2 Trigrams - Thunder from left to right and cast Heavy Attack - Twin Thunders, healing all nearby Resonators in the team once per second for 8s.\n\nHeavy Attack - Ghost Gate Omen\nWhen holding Normal Attack with fewer than 2 Trigrams, Buling fails the divination, becoming temporarily immobilized and losing all Trigrams and 20% of her current HP. This effect will not consume HP if Buling's current HP is below 1%.\n\nMid-air Attack\nConsume STA to perform Mid-air Attack, dealing Electro DMG.\n\nDodge Counter\nNormal Attack right after a successful Dodge to perform Basic Attack Stage 3, dealing Electro DMG.\n- After performing Dodge Counter, Normal Attack to perform Basic Attack Stage 4.\n\nTrigram\nBuling can hold up to 4 Trigrams. When Trigrams reach the max number, gaining new Trigrams moves all Trigrams 1 slot to the left, and the original leftmost Trigram will be removed.\n- Trigram - Mountain is obtained when Basic Attack Stage 2 deals damage.\n- Trigram - Thunder is obtained when Basic Attack Stage 4 or Mid-air Attack deals damage.\n- Trigram - Thunder is obtained when casting Resonance Skill - In Shadow Thunder Stirs."
+      }
+    },
+    {
+      "id": "buling-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "In Shadow Thunder Stirs"
+      },
+      "description": {
+        "en": "Attack the target, dealing Electro DMG and continuously pulling in nearby targets.\n- Right after casting Resonance Skill, Normal Attack to perform Basic Attack Stage 4."
       }
     },
     {
@@ -87,16 +94,6 @@
       },
       "description": {
         "en": "Attack the target, dealing Electro DMG."
-      }
-    },
-    {
-      "id": "buling-skill-4",
-      "type": "Resonance Skill",
-      "names": {
-        "en": "In Shadow Thunder Stirs"
-      },
-      "description": {
-        "en": "Attack the target, dealing Electro DMG and continuously pulling in nearby targets.\n- Right after casting Resonance Skill, Normal Attack to perform Basic Attack Stage 4."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "2.8",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Basic Attack*4 → Hold - Basic Attack → Resonance Skill → Basic Attack → Hold - Basic Attack → Resonance Liberation"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

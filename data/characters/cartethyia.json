@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "2.4",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1409 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1409",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1409 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 2.4."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "aero",
-  "weapon_type": "sword",
+  "weapon_type": "broadblade",
   "role_tags": [
     "main-dps"
   ],
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/ba71005399dfcad6ff518511069c6047.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/ba71005399dfcad6ff518511069c6047.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "cartethyia-skill-1",
-      "type": "Forte Circuit",
+      "id": "cartethyia-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Tempest"
+        "en": "Sword to Carve My Forms"
       },
       "description": {
-        "en": "Cartethyia unlocks new moves when she transforms into Fleurdelys:\n\n\n\nBasic Attack - Fleurdelys \n\nBasic Attack - Cartethyia is replaced by Basic Attack - Fleurdelys.\n\nPerform up to 5 consecutive attacks, dealing Aero DMG and restoring Conviction on hit.\n\n\n\nMid-air Attack - Fleurdelys \n\nMid-air Attack - Cartethyia is replaced by Mid-air Attack - Fleurdelys.\n\nPerform up to 3 consecutive attacks in the air at the cost of STA, dealing Aero DMG and restoring Conviction on hit.\n\nWhile airborne, hold Normal Attack to cast Mid-air Attack - Fleurdelys Stage 3.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 3.\n\nWhile airborne, casting Resonance Skill - Sword to Answer Waves' Call and Resonance Skill - May Tempest Break the Tides resets the cycle of Mid-air Attack - Fleurdelys.\n\n\n\nHeavy Attack - Fleurdelys\n\nHeavy Attack - Cartethyia is replaced by Heavy Attack - Fleurdelys.\n\nThrust forward to deliver a focused strike, dealing Aero DMG and restoring Conviction on hit. This instance of DMG is considered Basic Attack DMG.\n\n\n\nEnhanced Heavy Attack - Fleurdelys\n\nWhile casting Heavy Attack - Fleurdelys, Normal Attack again to cast Enhanced Heavy Attack - Fleurdelys: fall back and blast the area in a straight line in front, dealing Aero DMG and restoring Conviction on hit. This instance of DMG is considered Basic Attack DMG.\n\nFollow up with Basic Attack shortly after casting Enhanced Heavy Attack - Fleurdelys to cast Upward Cut - Fleurdelys.\n\n\n\nUpward Cut - Fleurdelys\n\nWhile Fleurdelys is on the ground, Jump to cast this skill, dealing Aero DMG and restoring Conviction on hit.\n\n\n\nDodge Counter - Fleurdelys \n\nDodge Counter - Cartethyia is replaced by Dodge Counter - Fleurdelys.\n\nNormal Attack shortly after a successful Dodge to attack the target, dealing Aero DMG and restoring Conviction on hit.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 4 .\n\n\n\nResonance Skill - Sword to Answer Waves' Call \n\nResonance Skill - Cartethyia is replaced by Resonance Skill - Sword to Answer Waves' Call.\n\nSummon a force field near the target's location to continuously pull in nearby targets, dealing Aero DMG and restoring Conviction on hit.\n\nCan be cast in mid-air.\n\n\n\nResonance Skill - May Tempest Break the Tides\n\nFollowing Resonance Skill - Sword to Answer Waves' Call, Resonance Skill again to call down a giant Sword Shadow to crush an area around the target, creating a force field to pull in nearby targets, dealing Aero DMG to ground targets, and restoring Conviction on hit.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 3.\n\nThe Resonance Skill enters cooldown if Resonance Skill - May Tempest Break the Tides is not cast within a certain period or when switching to another Resonator. \n\nCan be cast in mid-air."
-      }
-    },
-    {
-      "id": "cartethyia-skill-2",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "A Knight's Heartfelt Prayers"
-      },
-      "description": {
-        "en": "Resonance Liberation - A Knight's Heartfelt Prayers\n\nBy reducing HP to 50% of the Max HP, Cartethyia transforms into Fleurdelys, unlocking new moves and entering the Manifest state for 12s.\n\nCan be performed in mid-air.\n\nEntering Manifest clears all Conviction.\n\nAs Fleurdelys, Basic Attack - Fleurdelys Stage 5, Mid-air Attack - Fleurdelys Stage 2, and Resonance Skill - May Tempest Break the Tides instantly trigger 1 instance of Aero Erosion DMG and reduce the Aero Erosion stack on the target hit by 1.\n\n- Ending the state will not clear Resonance Energy.\n\n- No HP cost when HP is below 50%.\n\n\n\nFleurdelys's attacks restore Conviction on hit. When Conviction reaches 120 points, Resonance Liberation to cast Resonance Liberation - Blade of Howling Squall.\n\n\n\nWhen Conviction is below 120 points, Resonance Liberation to transform back into Cartethyia. When in Manifest, casting Resonance Liberation - A Knight's Heartfelt Prayers as Cartethyia consumes no Resonance Energy.\n\n\n\nWhen Fleurdelys has Heart of Virtue in Manifest:\n\n- Basic Attack - Fleurdelys Stage 4 will generate a force field to Stagnate the targets within the range.\n\n- Fleurdelys's resistance to interruption increases. \n\nHeart of Virtue is removed when Manifest ends.\n\n\n\nWhen Fleurdelys has Mandate of Divinity in Manifest: \n\nAero Erosion DMG is Amplified by 50% and the damage interval is decreased by 50% for enemies within a certain distance from Fleurdelys.\n\nMandate of Divinity is removed when Manifest ends.\n\n\n\nWhen Fleurdelys has Power of Discord in Manifest:\n\nWhen casting Basic Attack - Fleurdelys Stage 5, Mid-air Attack - Fleurdelys Stage 2 and Enhanced Heavy Attack - Fleurdelys or after Resonance Skill - May Tempest Break the Tides deals damage, raise the Aero Erosion stacks on all nearby targets to the highest count among the targets.\n\nPower of Discord is removed when Manifest ends.\n\n\n\nFleurdelys will transform back to Cartethyia during quest dialogues, environmental interaction animations, or using Utilities.\n\nFleurdelys can walk on water. Doing so on deep waters continuously consumes STA. When in walking state, Fleurdelys can step out of a high place and walk in mid-air by continuously consuming STA.\n\n\n\nAvatar - Cartethyia\n\nAs Fleurdelys, when Conviction is below 120 points, Resonance Liberation to perform Basic Attack - Cartethyia Stage 2 and temporarily transform back to Cartethyia, which pauses the timer on Manifest.\n\nCan be cast in mid-air. Casting the skill in mid-air performs Mid-air Attack - Cartethyia.\n\n\n\nAvatar - Fleurdelys\n\nWhen in Manifest, casting Resonance Liberation as Cartethyia performs Basic Attack - Fleurdelys Stage 2 without consuming Resonance Energy and transforms her back to Fleurdelys, which resumes the timer on Manifest.\n\nCan be cast in mid-air. Casting this skill in mid-air performs Mid-air Attack - Fleurdelys Stage 1.\n\n\n\nResonance Liberation - Blade of Howling Squall\n\nWhen Fleurdelys has 120 points of Conviction, Resonance Liberation - A Knight's Heartfelt Prayers is replaced by Resonance Liberation - Blade of Howling Squall.\n\nCasting Resonance Liberation - Blade of Howling Squall removes all Conviction, ends Manifest, restores 50% of Max HP, and then deals Aero DMG to all targets in an area along a straight line in front. Upon hitting the target, remove all stacks of Aero Erosion on the target. Each stack removed Amplifies the DMG taken by the targets by 20%, up to 5 stacks.\n\nCan be cast in mid-air."
+        "en": "Basic Attack - Cartethyia\n\nPerform up to 4 consecutive attacks, dealing Aero DMG.\n\nFollowing Basic Attack - Cartethyia Stage 4, inflict 1 stack of Aero Erosion on targets hit and summon Sword of Divinity's Shadow.\n\nUp to 1 Sword of Divinity's Shadow may exist at the same time, lasting for 20s.\n\nHeavy Attack - Cartethyia \n\nConsume STA to attack the target, dealing Aero DMG and summoning Sword of Discord's Shadow. Can be performed in mid-air.\n\nUp to 1 Sword of Discord's Shadow may exist at the same time, lasting for 20s.\n\nThis instance of DMG is considered Basic Attack DMG.\n\nMid-air Attack - Cartethyia\n\nRelease Normal Attack button while airborne to perform Plunging Attack at the cost of STA, dealing Aero DMG, also considered Aero Erosion DMG.\n\nNormal Attack shortly after the Plunging Attack to perform Basic Attack - Cartethyia Stage 2.\n\nCasting Mid-air Attack - Cartethyia recalls all Sword Shadows. Based on the types and number of Sword Shadows recalled, perform different forms of Plunging Attack and obtain the corresponding Heart of Virtue, Mandate of Divinity, and Power of Discord.\n\nDodge Counter - Cartethyia\n\nNormal Attack shortly after a successful Dodge to attack the target, dealing Aero DMG."
       }
     },
     {
@@ -90,13 +77,23 @@
       }
     },
     {
-      "id": "cartethyia-skill-4",
-      "type": "Normal Attack",
+      "id": "cartethyia-skill-1",
+      "type": "Forte Circuit",
       "names": {
-        "en": "Sword to Carve My Forms"
+        "en": "Tempest"
       },
       "description": {
-        "en": "Basic Attack - Cartethyia\n\nPerform up to 4 consecutive attacks, dealing Aero DMG.\n\nFollowing Basic Attack - Cartethyia Stage 4, inflict 1 stack of Aero Erosion on targets hit and summon Sword of Divinity's Shadow.\n\nUp to 1 Sword of Divinity's Shadow may exist at the same time, lasting for 20s.\n\n\n\nHeavy Attack - Cartethyia \n\nConsume STA to attack the target, dealing Aero DMG and summoning Sword of Discord's Shadow. Can be performed in mid-air.\n\nUp to 1 Sword of Discord's Shadow may exist at the same time, lasting for 20s.\n\nThis instance of DMG is considered Basic Attack DMG.\n\n\n\nMid-air Attack - Cartethyia\n\nRelease Normal Attack button while airborne to perform Plunging Attack at the cost of STA, dealing Aero DMG, also considered Aero Erosion DMG.\n\nNormal Attack shortly after the Plunging Attack to perform Basic Attack - Cartethyia Stage 2.\n\nCasting Mid-air Attack - Cartethyia recalls all Sword Shadows. Based on the types and number of Sword Shadows recalled, perform different forms of Plunging Attack and obtain the corresponding Heart of Virtue, Mandate of Divinity, and Power of Discord.\n\n\n\nDodge Counter - Cartethyia\n\nNormal Attack shortly after a successful Dodge to attack the target, dealing Aero DMG."
+        "en": "Cartethyia unlocks new moves when she transforms into Fleurdelys:\n\nBasic Attack - Fleurdelys \n\nBasic Attack - Cartethyia is replaced by Basic Attack - Fleurdelys.\n\nPerform up to 5 consecutive attacks, dealing Aero DMG and restoring Conviction on hit.\n\nMid-air Attack - Fleurdelys \n\nMid-air Attack - Cartethyia is replaced by Mid-air Attack - Fleurdelys.\n\nPerform up to 3 consecutive attacks in the air at the cost of STA, dealing Aero DMG and restoring Conviction on hit.\n\nWhile airborne, hold Normal Attack to cast Mid-air Attack - Fleurdelys Stage 3.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 3.\n\nWhile airborne, casting Resonance Skill - Sword to Answer Waves' Call and Resonance Skill - May Tempest Break the Tides resets the cycle of Mid-air Attack - Fleurdelys.\n\nHeavy Attack - Fleurdelys\n\nHeavy Attack - Cartethyia is replaced by Heavy Attack - Fleurdelys.\n\nThrust forward to deliver a focused strike, dealing Aero DMG and restoring Conviction on hit. This instance of DMG is considered Basic Attack DMG.\n\nEnhanced Heavy Attack - Fleurdelys\n\nWhile casting Heavy Attack - Fleurdelys, Normal Attack again to cast Enhanced Heavy Attack - Fleurdelys: fall back and blast the area in a straight line in front, dealing Aero DMG and restoring Conviction on hit. This instance of DMG is considered Basic Attack DMG.\n\nFollow up with Basic Attack shortly after casting Enhanced Heavy Attack - Fleurdelys to cast Upward Cut - Fleurdelys.\n\nUpward Cut - Fleurdelys\n\nWhile Fleurdelys is on the ground, Jump to cast this skill, dealing Aero DMG and restoring Conviction on hit.\n\nDodge Counter - Fleurdelys \n\nDodge Counter - Cartethyia is replaced by Dodge Counter - Fleurdelys.\n\nNormal Attack shortly after a successful Dodge to attack the target, dealing Aero DMG and restoring Conviction on hit.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 4 .\n\nResonance Skill - Sword to Answer Waves' Call \n\nResonance Skill - Cartethyia is replaced by Resonance Skill - Sword to Answer Waves' Call.\n\nSummon a force field near the target's location to continuously pull in nearby targets, dealing Aero DMG and restoring Conviction on hit.\n\nCan be cast in mid-air.\n\nResonance Skill - May Tempest Break the Tides\n\nFollowing Resonance Skill - Sword to Answer Waves' Call, Resonance Skill again to call down a giant Sword Shadow to crush an area around the target, creating a force field to pull in nearby targets, dealing Aero DMG to ground targets, and restoring Conviction on hit.\n\nFollow up with Basic Attack shortly afterward to cast Basic Attack - Fleurdelys Stage 3.\n\nThe Resonance Skill enters cooldown if Resonance Skill - May Tempest Break the Tides is not cast within a certain period or when switching to another Resonator. \n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "cartethyia-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "A Knight's Heartfelt Prayers"
+      },
+      "description": {
+        "en": "Resonance Liberation - A Knight's Heartfelt Prayers\n\nBy reducing HP to 50% of the Max HP, Cartethyia transforms into Fleurdelys, unlocking new moves and entering the Manifest state for 12s.\n\nCan be performed in mid-air.\n\nEntering Manifest clears all Conviction.\n\nAs Fleurdelys, Basic Attack - Fleurdelys Stage 5, Mid-air Attack - Fleurdelys Stage 2, and Resonance Skill - May Tempest Break the Tides instantly trigger 1 instance of Aero Erosion DMG and reduce the Aero Erosion stack on the target hit by 1.\n\n- Ending the state will not clear Resonance Energy.\n\n- No HP cost when HP is below 50%.\n\nFleurdelys's attacks restore Conviction on hit. When Conviction reaches 120 points, Resonance Liberation to cast Resonance Liberation - Blade of Howling Squall.\n\nWhen Conviction is below 120 points, Resonance Liberation to transform back into Cartethyia. When in Manifest, casting Resonance Liberation - A Knight's Heartfelt Prayers as Cartethyia consumes no Resonance Energy.\n\nWhen Fleurdelys has Heart of Virtue in Manifest:\n\n- Basic Attack - Fleurdelys Stage 4 will generate a force field to Stagnate the targets within the range.\n\n- Fleurdelys's resistance to interruption increases. \n\nHeart of Virtue is removed when Manifest ends.\n\nWhen Fleurdelys has Mandate of Divinity in Manifest: \n\nAero Erosion DMG is Amplified by 50% and the damage interval is decreased by 50% for enemies within a certain distance from Fleurdelys.\n\nMandate of Divinity is removed when Manifest ends.\n\nWhen Fleurdelys has Power of Discord in Manifest:\n\nWhen casting Basic Attack - Fleurdelys Stage 5, Mid-air Attack - Fleurdelys Stage 2 and Enhanced Heavy Attack - Fleurdelys or after Resonance Skill - May Tempest Break the Tides deals damage, raise the Aero Erosion stacks on all nearby targets to the highest count among the targets.\n\nPower of Discord is removed when Manifest ends.\n\nFleurdelys will transform back to Cartethyia during quest dialogues, environmental interaction animations, or using Utilities.\n\nFleurdelys can walk on water. Doing so on deep waters continuously consumes STA. When in walking state, Fleurdelys can step out of a high place and walk in mid-air by continuously consuming STA.\n\nAvatar - Cartethyia\n\nAs Fleurdelys, when Conviction is below 120 points, Resonance Liberation to perform Basic Attack - Cartethyia Stage 2 and temporarily transform back to Cartethyia, which pauses the timer on Manifest.\n\nCan be cast in mid-air. Casting the skill in mid-air performs Mid-air Attack - Cartethyia.\n\nAvatar - Fleurdelys\n\nWhen in Manifest, casting Resonance Liberation as Cartethyia performs Basic Attack - Fleurdelys Stage 2 without consuming Resonance Energy and transforms her back to Fleurdelys, which resumes the timer on Manifest.\n\nCan be cast in mid-air. Casting this skill in mid-air performs Mid-air Attack - Fleurdelys Stage 1.\n\nResonance Liberation - Blade of Howling Squall\n\nWhen Fleurdelys has 120 points of Conviction, Resonance Liberation - A Knight's Heartfelt Prayers is replaced by Resonance Liberation - Blade of Howling Squall.\n\nCasting Resonance Liberation - Blade of Howling Squall removes all Conviction, ends Manifest, restores 50% of Max HP, and then deals Aero DMG to all targets in an area along a straight line in front. Upon hitting the target, remove all stacks of Aero Erosion on the target. Each stack removed Amplifies the DMG taken by the targets by 20%, up to 5 stacks.\n\nCan be cast in mid-air."
       }
     },
     {
@@ -106,7 +103,7 @@
         "en": "Sword to Mark Tide's Trace"
       },
       "description": {
-        "en": "Cartethyia - Sword to Mark Tide's Trace\n\nDeal Aero DMG and inflict 2 stacks of Aero Erosion on targets hit. Summon Sword of Discord's Shadow.\n\nUp to 1 Sword of Discord's Shadow may exist at the same time, lasting 20s.\n\nNormal Attack shortly after Cartethyia - Sword to Mark Tide's Trace to perform Basic Attack - Cartethyia Stage 2.\n\n\n\nFleurdelys - Sword to Call for Freedom\n\nThrust forward to impale the target, dealing Aero DMG and restoring Conviction.\n\nNormal Attack shortly after Fleurdelys - Sword to Call for Freedom to cast Basic Attack - Fleurdelys Stage 2."
+        "en": "Cartethyia - Sword to Mark Tide's Trace\n\nDeal Aero DMG and inflict 2 stacks of Aero Erosion on targets hit. Summon Sword of Discord's Shadow.\n\nUp to 1 Sword of Discord's Shadow may exist at the same time, lasting 20s.\n\nNormal Attack shortly after Cartethyia - Sword to Mark Tide's Trace to perform Basic Attack - Cartethyia Stage 2.\n\nFleurdelys - Sword to Call for Freedom\n\nThrust forward to impale the target, dealing Aero DMG and restoring Conviction.\n\nNormal Attack shortly after Fleurdelys - Sword to Call for Freedom to cast Basic Attack - Fleurdelys Stage 2."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "2.4",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Basic Attack*4 → Resonance Skill → Basic Attack → Echo Skill → Resonance Liberation → Basic Attack*5 → Resonance Skill*2 → Basic Attack*3 → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

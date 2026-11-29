@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1209 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1209",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1209 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 3.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "fusion",
-  "weapon_type": "rectifier",
+  "weapon_type": "sword",
   "role_tags": [
     "main-dps"
   ],
@@ -53,12 +55,27 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/34bf12f0ca96c0ad5bbfd06f57f8e564.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/34bf12f0ca96c0ad5bbfd06f57f8e564.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
+    {
+      "id": "mornye-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Ground State Calibration"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack\nConsume STA to attack the target, dealing Fusion DMG.\n\nBasic Attack - Wide Field Observation Mode\nWhile in \"Wide Field Observation Mode\", Basic Attack is replaced with Basic Attack - Wide Field Observation Mode.\nPerform up to 3 consecutive attacks, dealing Fusion DMG. \n\nMid-air Attack\nConsume STA to perform Mid-air Plunging Attack, dealing Fusion DMG. Normal Attack within a certain time afterward to cast Basic Attack Stage 3.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after performing this attack to perform Basic Attack Stage 2.\n\nDodge Counter - Wide Field Observation Mode\nWhile in \"Wide Field Observation Mode\", Dodge Counter is replaced with Dodge Counter - Wide Field Observation Mode.\nNormal Attack right after a successful Dodge to counterattack and deal Fusion DMG.\nWithin a certain time afterward, Normal Attack to cast Basic Attack - Wide Field Observation Mode Stage 3."
+      }
+    },
+    {
+      "id": "mornye-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Resolution"
+      },
+      "description": {
+        "en": "Expectation Error\nHeal all nearby Resonators in the team and enter the Parry state, during which DMG taken is reduced by 100% for a time. Switching to another Resonator ends this state immediately.\nIf attacked while in the Parry state, exit the state and cast Resonance Skill - Optimal Solution.\nIf not attacked while in the Parry state, Normal Attack to exit the state and cast Basic Attack Stage 2.\n.\nOptimal Solution\nStagnate nearby targets and deal Fusion DMG, reducing the cooldown of Resonance Skill - Expectation Error by 2s.\nSwitching to another Resonator ends the Stagnation effect early.\n\nDistributed Array\nWhile in \"Wide Field Observation Mode\", Resonance Skill is replaced with Resonance Skill - Distributed Array.\nHeal all nearby Resonators in the team and summon Hover Cannons to strike the target, dealing Fusion DMG."
+      }
+    },
     {
       "id": "mornye-skill-1",
       "type": "Forte Circuit",
@@ -77,26 +94,6 @@
       },
       "description": {
         "en": "Attack the targets within the effective range, dealing Fusion DMG.\nFor every 1% of Mornye's Energy Regen exceeding 100%, this skill gains an additional 0.5% Crit. Rate (up to 80%) and 1% Crit. DMG (up to 160%).\nWhen casting this skill, if a \"Syntony Field\" is present, remove it and generate a \"High Syntony Field\".\nCan be performed in mid-air.\n\nHigh Syntony Field\n- High Syntony Field lasts for 25s. \n- Increases the DEF of all nearby Resonators in the team within the High Syntony Field by 20%.\n- Inherits the \"Syntony Field\"'s boost to resistance to interruption and Off-Tune Buildup Rate.\n- Inherits the \"Syntony Field\"'s healing effect and increases the Healing Multiplier by 40%."
-      }
-    },
-    {
-      "id": "mornye-skill-3",
-      "type": "Resonance Skill",
-      "names": {
-        "en": "Resolution"
-      },
-      "description": {
-        "en": "Expectation Error\nHeal all nearby Resonators in the team and enter the Parry state, during which DMG taken is reduced by 100% for a time. Switching to another Resonator ends this state immediately.\nIf attacked while in the Parry state, exit the state and cast Resonance Skill - Optimal Solution.\nIf not attacked while in the Parry state, Normal Attack to exit the state and cast Basic Attack Stage 2.\n.\nOptimal Solution\nStagnate nearby targets and deal Fusion DMG, reducing the cooldown of Resonance Skill - Expectation Error by 2s.\nSwitching to another Resonator ends the Stagnation effect early.\n\nDistributed Array\nWhile in \"Wide Field Observation Mode\", Resonance Skill is replaced with Resonance Skill - Distributed Array.\nHeal all nearby Resonators in the team and summon Hover Cannons to strike the target, dealing Fusion DMG."
-      }
-    },
-    {
-      "id": "mornye-skill-4",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Ground State Calibration"
-      },
-      "description": {
-        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack\nConsume STA to attack the target, dealing Fusion DMG.\n\nBasic Attack - Wide Field Observation Mode\nWhile in \"Wide Field Observation Mode\", Basic Attack is replaced with Basic Attack - Wide Field Observation Mode.\nPerform up to 3 consecutive attacks, dealing Fusion DMG. \n\nMid-air Attack\nConsume STA to perform Mid-air Plunging Attack, dealing Fusion DMG. Normal Attack within a certain time afterward to cast Basic Attack Stage 3.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after performing this attack to perform Basic Attack Stage 2.\n\nDodge Counter - Wide Field Observation Mode\nWhile in \"Wide Field Observation Mode\", Dodge Counter is replaced with Dodge Counter - Wide Field Observation Mode.\nNormal Attack right after a successful Dodge to counterattack and deal Fusion DMG.\nWithin a certain time afterward, Normal Attack to cast Basic Attack - Wide Field Observation Mode Stage 3."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.0",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Resonance Skill → Basic Attack*3 → Heavy Attack → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

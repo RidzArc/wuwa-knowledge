@@ -3,7 +3,7 @@
   "project": "wuwa-knowledge",
   "game": "Wuthering Waves",
   "tracked_game_version": "3.8",
-  "knowledge_updated": "2026-11-23",
+  "knowledge_updated": "2026-11-29",
   "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
     "total": 2990,
@@ -14864,9 +14864,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "bfb27579feac69f79f2301e480bfe04cf2513d63ef7b8de6630a8ef5eea754e6",
-      "bytes": 6583
+      "last_verified_at": "2026-11-29",
+      "sha256": "96844fefaec26b11b8a59786abf782e490c593b1161af5785faa0ffa9ca3f836",
+      "bytes": 7328
     },
     {
       "path": "data/characters/aemeath.json",
@@ -14877,9 +14877,9 @@
       "fact_class": "official",
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "5d158a1e9e0591d5d509e9d36b69bb5d9a53f3d38740e1f23fdc4121bd2fadf9",
-      "bytes": 21684
+      "last_verified_at": "2026-11-29",
+      "sha256": "f4b282ba4109a84bd9410e7058973abc07a756e3ae8f39afc06edff2245faa57",
+      "bytes": 22453
     },
     {
       "path": "data/characters/augusta.json",
@@ -14890,9 +14890,9 @@
       "fact_class": "official",
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "5c10155b55ba9e35a37c3469ce43d76eb1880b244fd5d2bbc895296e1193d791",
-      "bytes": 13841
+      "last_verified_at": "2026-11-29",
+      "sha256": "a2f4d0d444d58e79a4392bed11805e9f3aff489fde630f04f7980a3f8fe240dd",
+      "bytes": 14534
     },
     {
       "path": "data/characters/baizhi.json",
@@ -14903,9 +14903,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "f8b70bb0ae465db93f95be0acca2477af002df526a5bca1d65f153c16d456a11",
-      "bytes": 7220
+      "last_verified_at": "2026-11-29",
+      "sha256": "99f2f7b1b779507d04244261f2d541e1e502db1a7a85030625e257b1aae20900",
+      "bytes": 7965
     },
     {
       "path": "data/characters/brant.json",
@@ -14916,9 +14916,9 @@
       "fact_class": "official",
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "a18a9cde89874d45f8daa7adcf69b3617a25b1f4a03a9e0c4e8234ca020f4c37",
-      "bytes": 9622
+      "last_verified_at": "2026-11-29",
+      "sha256": "b9cae278b307bda8ee6f25526db6cb053773742df3d7fe5588a636b7c38ebfa8",
+      "bytes": 10347
     },
     {
       "path": "data/characters/buling.json",
@@ -14929,9 +14929,9 @@
       "fact_class": "official",
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "22fe183ebcb92e22ef0e52221640ec7377e83abd1107106131312c4061cc5deb",
-      "bytes": 8850
+      "last_verified_at": "2026-11-29",
+      "sha256": "ded4395e19bd53ab85b485d43f2d875af8580dfb983fdfee5ff244279e9fe9a2",
+      "bytes": 9619
     },
     {
       "path": "data/characters/calcharo.json",
@@ -14942,9 +14942,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "3e7fd0dbb5e0347184df8b421771ca21fa6dcc9566cd0d6b72b6b950e8adbdc3",
-      "bytes": 7696
+      "last_verified_at": "2026-11-29",
+      "sha256": "a44698bd104ccdf84e9dd1ce451b534c5a096d37fd733e0e4a551ce06ef106c5",
+      "bytes": 8433
     },
     {
       "path": "data/characters/camellya.json",
@@ -14955,9 +14955,9 @@
       "fact_class": "official",
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "02742fea00d2dc90978f0d1ad4a6f06dad52720f20ad5ab1ebb2adbaec911607",
-      "bytes": 9628
+      "last_verified_at": "2026-11-29",
+      "sha256": "90a4447c0936533f5cdf9c7953435339afedd3d27848db582e706eae77dd89ec",
+      "bytes": 10369
     },
     {
       "path": "data/characters/cantarella.json",
@@ -14968,9 +14968,9 @@
       "fact_class": "official",
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "88522dd4bcfe904281126f2fa54f9749b361c4843b0350bf6d8ae303a5d5dbe6",
-      "bytes": 10462
+      "last_verified_at": "2026-11-29",
+      "sha256": "fc70535498df1fba050880acf6d729811c098bd679c99a4fdb8737e60da4fc8d",
+      "bytes": 11183
     },
     {
       "path": "data/characters/carlotta.json",
@@ -14981,9 +14981,9 @@
       "fact_class": "official",
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "074dd9d9fc9f10c5fbcef3a953e225115323e654db599399ede76f0af75c81e3",
-      "bytes": 10112
+      "last_verified_at": "2026-11-29",
+      "sha256": "6e1c900396d946ae1d9ca0facca6feec380c5c2d1eab9f1c95207609ded940b7",
+      "bytes": 10821
     },
     {
       "path": "data/characters/cartethyia.json",
@@ -14994,9 +14994,9 @@
       "fact_class": "official",
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "c388143b983cf4cbb42eb18251a91a8019c436306c73387a414d47a5915488d5",
-      "bytes": 16117
+      "last_verified_at": "2026-11-29",
+      "sha256": "73363e8bf4f3ff05ac9967eb7cd430ddb60fbc31e749d26d2c73e7a4c1ab7a23",
+      "bytes": 16807
     },
     {
       "path": "data/characters/changli.json",
@@ -15007,9 +15007,9 @@
       "fact_class": "official",
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "dd4096b6c1bcc0786324113becd4f502d4ab1063e95627dc84b5c809b617a0f8",
-      "bytes": 7922
+      "last_verified_at": "2026-11-29",
+      "sha256": "040bac5d0239602eeb48696f10d6a0d4fff5ec9202cd41e1d5bac479d792d570",
+      "bytes": 8659
     },
     {
       "path": "data/characters/chisa.json",
@@ -15020,9 +15020,9 @@
       "fact_class": "official",
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e49998b39b1acb967e73f4164c2806d2f2ff998c7b663d4bb16698e73dff1684",
-      "bytes": 16626
+      "last_verified_at": "2026-11-29",
+      "sha256": "4af995b26fed7345ac555a85ae69623136696a8105512dd6be0cc40cac2457fd",
+      "bytes": 17392
     },
     {
       "path": "data/characters/chixia.json",
@@ -15033,9 +15033,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "54e9eec695c14d58cafbfebbd6a9aade734a04507bd68b167b836f7191cfe311",
-      "bytes": 7169
+      "last_verified_at": "2026-11-29",
+      "sha256": "2acb9e747ee5255b2582e92f59767a8ad70cd18272d943c56743905e6e526b71",
+      "bytes": 7573
     },
     {
       "path": "data/characters/ciaccona.json",
@@ -15046,9 +15046,9 @@
       "fact_class": "official",
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "8328f90196c172504bc09927ed04adf851d81ade26edf9316224f8ef5f7bd9c0",
-      "bytes": 9272
+      "last_verified_at": "2026-11-29",
+      "sha256": "f4ea74be6457f2f55895325ceef53c45588a8b29f30c85c7370d0ed472185658",
+      "bytes": 10005
     },
     {
       "path": "data/characters/danjin.json",
@@ -15059,9 +15059,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "71326b307601abb15596258898a00be19db4d094f3f65d03edde5cb387c67053",
-      "bytes": 7287
+      "last_verified_at": "2026-11-29",
+      "sha256": "589d8c386210fbd08d23225f8c640c122805a083b0427029704f9efd2098470b",
+      "bytes": 8021
     },
     {
       "path": "data/characters/denia.json",
@@ -15072,9 +15072,9 @@
       "fact_class": "official",
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "833a73d4bcc980a5336fc1b3bc869b1e8f6cea2c5e93f0f4f67a4afa40ad416e",
-      "bytes": 14326
+      "last_verified_at": "2026-11-29",
+      "sha256": "b7608e6d46dec5d798a45c1211b42b17f5a397c297215610938f4d4ec3cad651",
+      "bytes": 15095
     },
     {
       "path": "data/characters/encore.json",
@@ -15085,9 +15085,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "81b47d5de25d94c1e1d44ac3419bcd15ed4a0d189506584f2259455b608e3d38",
-      "bytes": 8041
+      "last_verified_at": "2026-11-29",
+      "sha256": "5e42ae6dee3761483548a7cc6d63205b74ec1d1ea16e60228cccf37b6579f076",
+      "bytes": 8750
     },
     {
       "path": "data/characters/galbrena.json",
@@ -15098,9 +15098,9 @@
       "fact_class": "official",
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "12af3da311d09aa32f8d37281aa0ca87cf4124e0c27424ba89ba910d8bf1b0b9",
-      "bytes": 13137
+      "last_verified_at": "2026-11-29",
+      "sha256": "c0c2bad9cb06c042cc6c82b50edddca9562d589777137bbcf6ec9fcfbbf3d148",
+      "bytes": 14090
     },
     {
       "path": "data/characters/hiyuki.json",
@@ -15111,9 +15111,9 @@
       "fact_class": "official",
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "6115f06fb725b12a30347bf32e0412ffd29d47b34d1e23ff9e06bfcfe787bf1b",
-      "bytes": 17843
+      "last_verified_at": "2026-11-29",
+      "sha256": "bb19291ded213b3d96a713e5cab3ef3aac0835ca7bef308a286382bec5018601",
+      "bytes": 18607
     },
     {
       "path": "data/characters/hsin.json",
@@ -15124,9 +15124,9 @@
       "fact_class": "official",
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "9465f7a0e68de416f6d9eef946bbc56c349c7870534c1ddbbc4fe1ed1a3419df",
-      "bytes": 25217
+      "last_verified_at": "2026-11-29",
+      "sha256": "434e0c603aef4914a796ee055bbebaa76aca996966c0ef42ca99787fb2e20b43",
+      "bytes": 25984
     },
     {
       "path": "data/characters/iuno.json",
@@ -15137,9 +15137,9 @@
       "fact_class": "official",
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "051d80b9579d7548d56728761a20ccbd58a302eaeaced0a16498a62b99e68cb4",
-      "bytes": 10559
+      "last_verified_at": "2026-11-29",
+      "sha256": "c287f00b2c0fa9ebb55e24acb444a29010665c3c685b11d5693295dbff0cf877",
+      "bytes": 11276
     },
     {
       "path": "data/characters/jianxin.json",
@@ -15150,9 +15150,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "ee2e7dfbd5e3e0f0d2c9a3ac246e27adf184dd971e769cbf40d86e068fe998f6",
-      "bytes": 8095
+      "last_verified_at": "2026-11-29",
+      "sha256": "c417dc7c3ce005b82ae75164b32dc50a4f462bcf1701db1c5f35b2ec6123822b",
+      "bytes": 8828
     },
     {
       "path": "data/characters/jingran.json",
@@ -15163,9 +15163,9 @@
       "fact_class": "official",
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "320f34aa07d6f4d1a6822b421bcf000be3e7287aa605ae7b1cd7744e667cba57",
-      "bytes": 15196
+      "last_verified_at": "2026-11-29",
+      "sha256": "2ca8987905b33de58e82e15f07dab57a240f07bc3a0397ed2fe6c83827664138",
+      "bytes": 15960
     },
     {
       "path": "data/characters/jinhsi.json",
@@ -15176,9 +15176,9 @@
       "fact_class": "official",
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "fb8f56738a01c30e23030c6a23f3f43fe9eb404ebd0e620eeda735fa3044479b",
-      "bytes": 7332
+      "last_verified_at": "2026-11-29",
+      "sha256": "2c26065456d3cdafe23fa11a56b6430a22936335cad6a8eefc3521a84af779f1",
+      "bytes": 10577
     },
     {
       "path": "data/characters/jiyan.json",
@@ -15189,9 +15189,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e7846cd75aa941d200bd4311bd974100eb1cf4d85c2a9f96bdd7e5e91268586e",
-      "bytes": 7981
+      "last_verified_at": "2026-11-29",
+      "sha256": "1047bd0ab77bd8719bd944a3e0e421c91dc20a0926a1bfd9340b9733cc7c7228",
+      "bytes": 8697
     },
     {
       "path": "data/characters/lily.json",
@@ -15202,9 +15202,9 @@
       "fact_class": "official",
       "introduced_in": "3.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e14effa0dbff4b55fa543cb89789ff38507b498acd4d97ead51417dc734bfa95",
-      "bytes": 5058
+      "last_verified_at": "2026-11-29",
+      "sha256": "5840a6f90d8ada453eb916b14a552cb1bed4266d95c8eef91f2807009bcb67e0",
+      "bytes": 13287
     },
     {
       "path": "data/characters/lingyang.json",
@@ -15215,9 +15215,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "ac543f764f41b783104b2235433b53f0239ae84235a18d9651b7fe399d32bc7e",
-      "bytes": 8060
+      "last_verified_at": "2026-11-29",
+      "sha256": "2fc51cdf6871d7a54b4ceacec79645af8f4e1712703b18891d267d39b7914f4f",
+      "bytes": 8789
     },
     {
       "path": "data/characters/lucilla.json",
@@ -15228,9 +15228,9 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "add3dfca3864d178e438cffcb191d2b948a357ff19cb01f6eef8cdb1aa166470",
-      "bytes": 13235
+      "last_verified_at": "2026-11-29",
+      "sha256": "479f433b23c525b0f98ba080a0789fced8e96f1a18a534e8f9de3360bd133866",
+      "bytes": 14006
     },
     {
       "path": "data/characters/lucy.json",
@@ -15241,9 +15241,9 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "a678b2026c347d9270209c1f7fead75da8b357646da1feb8a9efdf08c70a8fd7",
-      "bytes": 18292
+      "last_verified_at": "2026-11-29",
+      "sha256": "70d6e047f4e66942db3cae25fc53f17bc552edd7e0374a0ae688910adcb2a688",
+      "bytes": 19063
     },
     {
       "path": "data/characters/lumi.json",
@@ -15254,9 +15254,9 @@
       "fact_class": "official",
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "abbd71d966483d73f8f61cc246b7d48a839024476c0c90519d4fa93614be50ef",
-      "bytes": 8218
+      "last_verified_at": "2026-11-29",
+      "sha256": "4d3c04fb9a23051415e81f6450f85453b0013da971f763d02905f94292ab4511",
+      "bytes": 8928
     },
     {
       "path": "data/characters/lupa.json",
@@ -15267,9 +15267,9 @@
       "fact_class": "official",
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "303312c4eab6394e8c662f6cf7fcc19b465b72dd888e6d7086ccfa63959f5520",
-      "bytes": 12926
+      "last_verified_at": "2026-11-29",
+      "sha256": "213a9240de2ec1bbeb10a645d19571cf51c18fc5ad3f1666c2d9183d93172155",
+      "bytes": 13618
     },
     {
       "path": "data/characters/luuk-herssen.json",
@@ -15280,9 +15280,9 @@
       "fact_class": "official",
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "c8a17b118497d81c52a42bfcc108a76ea54683db1d701669582e126f860a16c1",
-      "bytes": 14323
+      "last_verified_at": "2026-11-29",
+      "sha256": "2b6cf5d53af4b680fa971fe35c0ecdbbbd8177b6da9860ea592db472c1f1d117",
+      "bytes": 15092
     },
     {
       "path": "data/characters/lynae.json",
@@ -15293,9 +15293,9 @@
       "fact_class": "official",
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "5736ac337c85b42ff39dd5f2b3101050f6bed6d85bda8eca84d0a7535a20e62b",
-      "bytes": 15237
+      "last_verified_at": "2026-11-29",
+      "sha256": "aeece2396561dd71b388b92101a798025b0c52487bcc7a9ea72e07bd59bdc487",
+      "bytes": 16009
     },
     {
       "path": "data/characters/mornye.json",
@@ -15306,9 +15306,9 @@
       "fact_class": "official",
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e8591991254923a9dca9f1881ef3cfc9f84450dcb718b3fee8dd904c702b8ec3",
-      "bytes": 12731
+      "last_verified_at": "2026-11-29",
+      "sha256": "90631534847bb860a5cb8ad5277be111a26d8b00362b8c8fa75ff4798aba7411",
+      "bytes": 13496
     },
     {
       "path": "data/characters/mortefi.json",
@@ -15319,9 +15319,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "ba66b590f4bc61c2450b0be0500268616245ba68256e176bbfd45a1009ddace2",
-      "bytes": 6949
+      "last_verified_at": "2026-11-29",
+      "sha256": "a463d420528a529a5ffe27c354c924e73d75f743f3c314afa91bdacd2be6595c",
+      "bytes": 7692
     },
     {
       "path": "data/characters/phoebe.json",
@@ -15332,9 +15332,9 @@
       "fact_class": "official",
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "da465d0ff87f7fa5d6a7eea20d7f5125f22296a2c3aca8c30dd2d01a64dd6cde",
-      "bytes": 9677
+      "last_verified_at": "2026-11-29",
+      "sha256": "139aedd656c5b7c1ef9537ff1439290c0b793785f7a92a6bd23d4d01357db32b",
+      "bytes": 10414
     },
     {
       "path": "data/characters/phrolova.json",
@@ -15345,9 +15345,9 @@
       "fact_class": "official",
       "introduced_in": "2.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "c5fbfc4cb122ff7fdc1abb7d7484c984ab1922115db3f8c0029d7f1130ffd383",
-      "bytes": 12960
+      "last_verified_at": "2026-11-29",
+      "sha256": "8ec40b7d91dbc7bc4138927ba5046022bb035aaf71139fa488a6c44aa68c312e",
+      "bytes": 13690
     },
     {
       "path": "data/characters/qingxiao.json",
@@ -15358,9 +15358,9 @@
       "fact_class": "official",
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "911362b17e687c3d4261659d0a315c8495108f85f809e3810ac070433edc1d69",
-      "bytes": 13722
+      "last_verified_at": "2026-11-29",
+      "sha256": "2846abe7b61b8deeaf769b3aeac1db0a5f4c121773590aec0203c9a3ea8a9705",
+      "bytes": 14491
     },
     {
       "path": "data/characters/qiuyuan.json",
@@ -15371,9 +15371,9 @@
       "fact_class": "official",
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "323c08c6d574c84b3cd261ab10791d826568282d6edd5716207f28a3a0c07c8a",
-      "bytes": 10030
+      "last_verified_at": "2026-11-29",
+      "sha256": "751fc59d8825f9cb2f080b3d19485ecb875a633965ca445fa1807abcaf6e8900",
+      "bytes": 10803
     },
     {
       "path": "data/characters/rebecca.json",
@@ -15384,9 +15384,9 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "84e5c14e4cadbabe9c8f489477c78d5cacde92412534f031f50b19fd47dca2b6",
-      "bytes": 13981
+      "last_verified_at": "2026-11-29",
+      "sha256": "7e348a13bc04b7301ca45b14553708f1782ef9ac35f55c902e3c31334f0dec15",
+      "bytes": 14748
     },
     {
       "path": "data/characters/roccia.json",
@@ -15397,9 +15397,9 @@
       "fact_class": "official",
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "88336a5d3de6a7f505ad618e9137bc25a7c35beb5f7d4ec8330a465e74fe28d6",
-      "bytes": 7954
+      "last_verified_at": "2026-11-29",
+      "sha256": "46bbfc745644d4b0875ed1d3ea07a3f897f8d07eeee6c90eeb49f7e30f20dc6c",
+      "bytes": 8704
     },
     {
       "path": "data/characters/rover-aero.json",
@@ -15410,9 +15410,9 @@
       "fact_class": "official",
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "78573208099f66050f2717098056b7d24b8a49b8835de716b42ffdd5ceed25b4",
-      "bytes": 7719
+      "last_verified_at": "2026-11-29",
+      "sha256": "13011eb7d4fa41bf67fe9ff638e6348705ad294ab6c59dd509b13160990ae281",
+      "bytes": 8462
     },
     {
       "path": "data/characters/rover-electro.json",
@@ -15423,9 +15423,9 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "bd23f462266953364b56e72ebc83e43cb8e254a738c58a714da783453e8676d5",
-      "bytes": 10289
+      "last_verified_at": "2026-11-29",
+      "sha256": "071a397867d172b7ff10d8d19f05b7b78afd01d09ff963577dab13b8ec189175",
+      "bytes": 11060
     },
     {
       "path": "data/characters/rover-havoc.json",
@@ -15436,9 +15436,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "3b43df20e5046836f56136d02a5990c12a226a9ec10e0af2f24f770468fb5432",
-      "bytes": 6888
+      "last_verified_at": "2026-11-29",
+      "sha256": "324a629b59deb1f88f2476913a92c77e7953b4493114a3cb8fda602b58d91c09",
+      "bytes": 7637
     },
     {
       "path": "data/characters/rover-spectro.json",
@@ -15462,9 +15462,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "fe86fdd7e243b562be39aed3931d8019dfbdf409fe7de041357e6ab9cb8800be",
-      "bytes": 6576
+      "last_verified_at": "2026-11-29",
+      "sha256": "5dd0fc48222b2df0f52bffda7186a83b06e9f12fc9a092f89c9aa79973e111b3",
+      "bytes": 7325
     },
     {
       "path": "data/characters/shorekeeper.json",
@@ -15475,9 +15475,9 @@
       "fact_class": "official",
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "1277bc6526dfed70ce927f463684c4d03e3601e1baf5bfcd7f59ac395c52870d",
-      "bytes": 9383
+      "last_verified_at": "2026-11-29",
+      "sha256": "50cc87433710105ab29c8618f05fd46d436bca765a60254e54c818021c31ca0c",
+      "bytes": 10116
     },
     {
       "path": "data/characters/sigrika.json",
@@ -15488,9 +15488,9 @@
       "fact_class": "official",
       "introduced_in": "3.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "d3696d2877faba10991543f54c0be68cec598d33529f17d5a0866e6a165d9acd",
-      "bytes": 11315
+      "last_verified_at": "2026-11-29",
+      "sha256": "9704d1202ba0d365527a908d27f9e7cdcffd46201d0fdd3ccd01014283f87d86",
+      "bytes": 12086
     },
     {
       "path": "data/characters/suisui.json",
@@ -15501,9 +15501,9 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "8af2f37d99bf08ccb7de28beb51f7ed37192f98f84cdea63aaa68d1707a805cb",
-      "bytes": 11825
+      "last_verified_at": "2026-11-29",
+      "sha256": "7d7620c1f60f3b251c86be54915fe669436fc86700a4bafe00ee9166b5cb6ca9",
+      "bytes": 12592
     },
     {
       "path": "data/characters/suoming.json",
@@ -15514,9 +15514,9 @@
       "fact_class": "official",
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "b42c08a5ab34039ae999a4f0b75e8fd0e193d35f6341222fc0813a664fb3db0b",
-      "bytes": 13844
+      "last_verified_at": "2026-11-29",
+      "sha256": "eb662335c149aa7cd72a85190ce78f6061f341951eef5b70dc9c4e5efd99c4c6",
+      "bytes": 14614
     },
     {
       "path": "data/characters/taoqi.json",
@@ -15527,9 +15527,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "1ac574782c3ae513a3298569ed2e4a1cfc2c9e663aa7c9379dfad87b33e2e827",
-      "bytes": 7140
+      "last_verified_at": "2026-11-29",
+      "sha256": "85078485d7109f66c83daf7bb0a215a0f1e5d52b69afa15e815ed2f99af73243",
+      "bytes": 7881
     },
     {
       "path": "data/characters/verina.json",
@@ -15540,9 +15540,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "ae49d9a871cd05fcc76ce22a439b6ffa2797ec1b23249620a87b0a3909c8a1c1",
-      "bytes": 7458
+      "last_verified_at": "2026-11-29",
+      "sha256": "abee376e4801342e23ff05e59b609737ae9853d9d3f35142f33bc90c3619e95e",
+      "bytes": 8199
     },
     {
       "path": "data/characters/xiangli-yao.json",
@@ -15553,9 +15553,9 @@
       "fact_class": "official",
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "b62e3c04757ab61513ab2aa2ac730610a3901848918708a00223d12557c7440f",
-      "bytes": 7896
+      "last_verified_at": "2026-11-29",
+      "sha256": "d2ff7c9e5df7a097675980054b8867dfa848c911ebbd229a101d7822675697b2",
+      "bytes": 8637
     },
     {
       "path": "data/characters/yangyang-xuanling.json",
@@ -15566,9 +15566,9 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "a109e288054c5e4c46cd812627db0d752ded043192a8c6070b0cae8c68ca7518",
-      "bytes": 19740
+      "last_verified_at": "2026-11-29",
+      "sha256": "2f1698aab4a22c38965b04110e9f9357afd7730fab2635543a9b8f375f194086",
+      "bytes": 20513
     },
     {
       "path": "data/characters/yangyang.json",
@@ -15579,9 +15579,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e05a6bee5ccb76d5a352db4dc53bc2ec86ce1022d799639d872f28c831eaa063",
-      "bytes": 6499
+      "last_verified_at": "2026-11-29",
+      "sha256": "077d19a75529b33b93ac4d27e64e4850d33da73a6bcad7212a6b95f5a8d39dbb",
+      "bytes": 7244
     },
     {
       "path": "data/characters/yinlin.json",
@@ -15592,9 +15592,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "777fd58017fd370957ed8eaadf308cbd71aee36ca8d93381dfd7c9c5258487da",
-      "bytes": 7759
+      "last_verified_at": "2026-11-29",
+      "sha256": "15366e512566c57ea306709695ddee665b4209f33e869ad111d912c6e24a1438",
+      "bytes": 8488
     },
     {
       "path": "data/characters/youhu.json",
@@ -15605,9 +15605,9 @@
       "fact_class": "official",
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "4217964bd80fa4a3f566a8eb1f7df5bf4dfbac1ef69076626c674539b2c0f0d7",
-      "bytes": 8338
+      "last_verified_at": "2026-11-29",
+      "sha256": "f57f0dc8c9f4c18782f9d041e7f2793655f35e1eefbd243d58a55c8607b95c43",
+      "bytes": 9075
     },
     {
       "path": "data/characters/yuanwu.json",
@@ -15618,9 +15618,9 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "e9b78e2739f7909f69d2b0025d73987b5a2512bdc7b5183002a0680e257def50",
-      "bytes": 7609
+      "last_verified_at": "2026-11-29",
+      "sha256": "e3042268066c71d62206e64f3e1eb5eae2617042e6c6b310450b1856b0406dec",
+      "bytes": 8350
     },
     {
       "path": "data/characters/zani.json",
@@ -15631,9 +15631,9 @@
       "fact_class": "official",
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "887ccfa117a3f00595bcd2fb6d9459d7cc31ac3dcd9ff4844f19f46c0ba3db54",
-      "bytes": 11788
+      "last_verified_at": "2026-11-29",
+      "sha256": "f93af8b1589ab756e767cbf986134f1e9e36599c3ef2d072905e3ce404def920",
+      "bytes": 12525
     },
     {
       "path": "data/characters/zhezhi.json",
@@ -15644,9 +15644,9 @@
       "fact_class": "official",
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-11-23",
-      "sha256": "20ae5bee67af3ad3b5ed5dbc7b726cf54662e9ac47dbefa86c51c6dbe7068250",
-      "bytes": 8917
+      "last_verified_at": "2026-11-29",
+      "sha256": "506557da9a79941e17ae9be7961745935034644655982ce49a4210bbb5663cb3",
+      "bytes": 9654
     },
     {
       "path": "data/echoes/bell-borne-geochelone.json",

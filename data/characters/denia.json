@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.3",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1211 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1211",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1211 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 3.3."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "fusion",
   "weapon_type": "sword",
@@ -53,20 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/7cd3a060b03a576b87151cadde4434f5.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/7cd3a060b03a576b87151cadde4434f5.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "denia-skill-1",
-      "type": "Resonance Liberation",
+      "id": "denia-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Final Act"
+        "en": "Dreamweaver's Banquet"
       },
       "description": {
-        "en": "Final Act - Stagecraft Form\nDeal Fusion DMG.\nAfter performing this skill, obtain Entropy Shift: Breakdown Form for 12s, then switch to Breakdown Form.\n\nFinal Act - Breakdown Form\nWhen Conformal Charge is full, consume all Conformal Charge and Void Particle to perform this skill.\nDeal Fusion DMG. \nAfter casting this skill, obtain Entropy Shift: Stagecraft Form, which lasts for 30s, and then switch to Stagecraft Form.\nCan be performed in mid-air.\n\nEntropy Shift: Breakdown Form\nIncreases ATK by 30%.\nObtaining this effect removes the Entropy Shift: Stagecraft Form effect.\n\nEntropy Shift: Stagecraft Form\nGrants 1 point of Void Particle per second.\nObtaining this effect removes the Entropy Shift: Breakdown Form effect."
+        "en": "Basic Attack - Stagecraft Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack - Breakdown Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack - Stagecraft Form\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Breakdown Form\nConsume STA to pull in nearby targets, dealing Fusion DMG.\n\nMid-air Attack - Stagecraft Form\nConsume STA to perform Mid-air Plunging Attack, dealing Fusion DMG. \n\nMid-air Attack - Breakdown Form\nConsume STA to perform up to 4 consecutive attacks in mid-air, dealing Fusion DMG. \n\nMid-air Heavy Attack - Breakdown Form\nHold Normal Attack in the air to perform Mid-air Plunging Attack at the cost of STA, dealing Fusion DMG.\n\nDodge Counter - Stagecraft Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after casting this skill to perform Basic Attack - Stagecraft Form Stage 4.\n\nDodge Counter - Breakdown Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCan be cast in mid-air.\nNormal Attack shortly after casting this skill to perform Basic Attack - Breakdown Form Stage 4 or Mid-air Attack - Breakdown Form Stage 4."
       }
     },
     {
@@ -90,13 +87,13 @@
       }
     },
     {
-      "id": "denia-skill-4",
-      "type": "Normal Attack",
+      "id": "denia-skill-1",
+      "type": "Resonance Liberation",
       "names": {
-        "en": "Dreamweaver's Banquet"
+        "en": "Final Act"
       },
       "description": {
-        "en": "Basic Attack - Stagecraft Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack - Breakdown Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack - Stagecraft Form\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Breakdown Form\nConsume STA to pull in nearby targets, dealing Fusion DMG.\n\nMid-air Attack - Stagecraft Form\nConsume STA to perform Mid-air Plunging Attack, dealing Fusion DMG. \n\nMid-air Attack - Breakdown Form\nConsume STA to perform up to 4 consecutive attacks in mid-air, dealing Fusion DMG. \n\nMid-air Heavy Attack - Breakdown Form\nHold Normal Attack in the air to perform Mid-air Plunging Attack at the cost of STA, dealing Fusion DMG.\n\nDodge Counter - Stagecraft Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after casting this skill to perform Basic Attack - Stagecraft Form Stage 4.\n\nDodge Counter - Breakdown Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCan be cast in mid-air.\nNormal Attack shortly after casting this skill to perform Basic Attack - Breakdown Form Stage 4 or Mid-air Attack - Breakdown Form Stage 4."
+        "en": "Final Act - Stagecraft Form\nDeal Fusion DMG.\nAfter performing this skill, obtain Entropy Shift: Breakdown Form for 12s, then switch to Breakdown Form.\n\nFinal Act - Breakdown Form\nWhen Conformal Charge is full, consume all Conformal Charge and Void Particle to perform this skill.\nDeal Fusion DMG. \nAfter casting this skill, obtain Entropy Shift: Stagecraft Form, which lasts for 30s, and then switch to Stagecraft Form.\nCan be performed in mid-air.\n\nEntropy Shift: Breakdown Form\nIncreases ATK by 30%.\nObtaining this effect removes the Entropy Shift: Stagecraft Form effect.\n\nEntropy Shift: Stagecraft Form\nGrants 1 point of Void Particle per second.\nObtaining this effect removes the Entropy Shift: Breakdown Form effect."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.3",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill→Basic Attack*1→Resonance Skill→Resonance Liberation→Basic Attack*4→Resonance Skill*2→Resonance Liberation→Echo Skill→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

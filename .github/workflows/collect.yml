@@ -1,7 +1,7 @@
-name: Collect knowledge candidates (scaffold)
+name: Collect knowledge candidates (Mode 1)
 
-# Collectors write ONLY to inbox/ and the result is opened as a pull request for human review.
-# Nothing is committed to data/ or knowledge/ automatically. No collectors are registered yet.
+# Mode 1: official-source candidates that pass safe auto-promotion are committed to main.
+# Sensitive/non-official/ambiguous candidates remain in inbox/ and are opened as a review PR.
 on:
   workflow_dispatch:
     inputs:
@@ -9,12 +9,16 @@ on:
         description: "Collector id from collectors/registry.json (empty = all enabled)"
         required: false
         default: ""
-  # schedule:
-  #   - cron: "0 3 * * 1"   # enable once a collector is registered and reviewed
+  schedule:
+    - cron: "0 3 * * *"
 
 permissions:
   contents: write
   pull-requests: write
+
+concurrency:
+  group: collect-knowledge
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -22,25 +26,68 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+
       - name: Run collectors into inbox/
         run: python tools/collect/run.py ${{ inputs.collector && format('--collector {0}', inputs.collector) || '' }}
-      - name: Open review PR if the inbox changed
+
+      - name: Auto-promote safe official candidates
+        id: autopromote
+        run: |
+          set -e
+          python tools/auto_promote.py > auto-promote.log 2>&1 || (cat auto-promote.log && exit 1)
+          cat auto-promote.log
+          if git diff --quiet -- data knowledge manifest.json archive; then
+            echo "promoted=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "promoted=true" >> "$GITHUB_OUTPUT"
+          fi
+          if [ -n "$(git status --porcelain inbox)" ]; then
+            echo "inbox_remaining=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "inbox_remaining=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate after auto-promotion
+        if: steps.autopromote.outputs.promoted == 'true'
+        run: |
+          python tools/format_json.py --check
+          python tools/validate.py --strict
+          python tools/build_manifest.py --check
+
+      - name: Commit promoted changes to main
+        if: steps.autopromote.outputs.promoted == 'true' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data knowledge manifest.json archive
+          git commit -m "chore(data): auto-promote official collector candidates [skip ci]"
+          git push origin HEAD:main
+
+      - name: Open review PR for remaining inbox candidates
+        if: steps.autopromote.outputs.inbox_remaining == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain inbox)" ]; then echo "No new candidates."; exit 0; fi
-          branch="collect/${GITHUB_RUN_ID}"
+          branch="collect/review-${GITHUB_RUN_ID}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "$branch"
+          git checkout -B "$branch"
           git add inbox
-          git commit -m "chore(collect): candidate records from run ${GITHUB_RUN_ID}"
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Collected candidates (run ${GITHUB_RUN_ID})" \
-            --body "Automated candidates in \`inbox/\`. Review sources and facts, then promote with \`python tools/promote.py\`. Do not merge unreviewed."
+          git commit -m "chore(collect): review candidates from run ${GITHUB_RUN_ID}" || exit 0
+          git push -f origin "$branch"
+          existing=$(gh pr list --head "$branch" --json number --jq '.[0].number')
+          body='Automated candidates in `inbox/` require human review. Mode 1 auto-promoted only safe official-source changes; remaining candidates are sensitive, non-official, ambiguous, or touched protected fields. Review sources/facts, then promote with `python tools/promote.py --allow-update` as appropriate.'
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --title "Review collected candidates (run ${GITHUB_RUN_ID})" --body "$body"
+          else
+            gh pr create --base main --head "$branch" \
+              --title "Review collected candidates (run ${GITHUB_RUN_ID})" \
+              --body "$body"
+          fi

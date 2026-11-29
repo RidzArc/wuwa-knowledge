@@ -1,4 +1,15 @@
 {
   "schema_version": "1.0",
-  "collectors": []
+  "collectors": [
+    {
+      "id": "kuro-guide-resonators",
+      "module": "collectors.kuro_guide_resonators",
+      "enabled": true,
+      "description": "Collect Resonator identity/skills/artwork from official Kuro guide API into inbox candidates.",
+      "sources": [
+        "kuro-guide-server",
+        "kuro-guide-res-cdn"
+      ]
+    }
+  ]
 }

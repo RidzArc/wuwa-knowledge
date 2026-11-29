@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1404 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1404",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1404 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "aero",
-  "weapon_type": "broadblade",
+  "weapon_type": "sword",
   "role_tags": [
     "main-dps"
   ],
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/dfed76d9925a4a98924242b231e236cc.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/dfed76d9925a4a98924242b231e236cc.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "jiyan-skill-1",
-      "type": "Forte Circuit",
+      "id": "jiyan-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Qingloong at War"
+        "en": "Lone Lance"
       },
       "description": {
-        "en": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more \"Resolve\", he consumes 30 \"Resolve\" to increase the DMG of this Resonance Skill Windqueller by 20%.\n\nWhen Jiyan is in Qingloong Mode, DMG of Resonance Skill Windqueller is increased by 20% and no longer consumes \"Resolve\".\n\n\n\nResonance Liberation: Emerald Storm - Finale\n\nWhen casting Resonance Liberation Emerald Storm - Prelude, if Jiyan has 30 \"Resolve\" or more, he will consume 30 \"Resolve\" to cast Emerald Storm - Finale, dealing Aero DMG, considered as Heavy Attack DMG.\n\nEmerald Storm: Finale can be cast in mid-air at low altitude.\n\n\n\nResolve\n\nJiyan can hold up to 60 Resolve.\n\nJiyan gains \"Resolve\" when his Normal Attack Lone Lance hits the target.\n\nJiyan gains \"Resolve\" when the Intro Skill Tactical Strike hits the target.\n\n\"Resolve\" will gradually decrease if Jiyan does not hit a target within 15s."
-      }
-    },
-    {
-      "id": "jiyan-skill-2",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Emerald Storm - Prelude"
-      },
-      "description": {
-        "en": "After releasing Emerald Storm - Prelude, Jiyan enters Qingloong Mode.\n\n\n\nQingloong Mode\n\nJiyan has increased resistance to interruption.\n\nBasic Attack, Heavy Attack and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.\n\n\n\nHeavy Attack: Lance of Qingloong\n\nPerform up to 3 consecutive attacks, dealing Aero DMG, considered as Heavy Attack DMG."
+        "en": "Basic Attack\n\nPerform up to 5 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\n\nConsume Stamina to thrust forward, dealing Aero DMG.\n\nHeavy Attack: Windborne Strike\n\nHold Basic Attack during Heavy Attack to cast Windborne Strike after Heavy Attack ends, dealing Aero DMG.\n\nHeavy Attack: Abyssal Slash\n\nRelease Basic Attack during Heavy Attack to cast Abyssal Slash after Heavy Attack ends, dealing Aero DMG.\n\nMid-Air Attack\n\nConsume Stamina to perform a Plunging Attack while in mid-air, dealing Aero DMG.\n\nAfter performing the Plunging Attack, use Basic Attack to perform a follow-up attack, dealing Aero DMG.\n\nMid-Air Attack: Banner of Triumph\n\nAfter casting Heavy Attack Windborne Strike or Resonance Skill Windqueller in mid-air, Jiyan can perform a mid-air attack, dealing Aero DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
       }
     },
     {
@@ -86,17 +73,27 @@
         "en": "Windqueller"
       },
       "description": {
-        "en": "Dash forward a certain distance, dealing Aero DMG.\n\n\n\n\n\nCan be cast in the air."
+        "en": "Dash forward a certain distance, dealing Aero DMG.\n\nCan be cast in the air."
       }
     },
     {
-      "id": "jiyan-skill-4",
-      "type": "Normal Attack",
+      "id": "jiyan-skill-1",
+      "type": "Forte Circuit",
       "names": {
-        "en": "Lone Lance"
+        "en": "Qingloong at War"
       },
       "description": {
-        "en": "Basic Attack\n\nPerform up to 5 consecutive attacks, dealing Aero DMG.\n\n\n\nHeavy Attack\n\nConsume Stamina to thrust forward, dealing Aero DMG.\n\n\n\nHeavy Attack: Windborne Strike\n\nHold Basic Attack during Heavy Attack to cast Windborne Strike after Heavy Attack ends, dealing Aero DMG.\n\n\n\nHeavy Attack: Abyssal Slash\n\nRelease Basic Attack during Heavy Attack to cast Abyssal Slash after Heavy Attack ends, dealing Aero DMG.\n\n\n\nMid-Air Attack\n\nConsume Stamina to perform a Plunging Attack while in mid-air, dealing Aero DMG.\n\nAfter performing the Plunging Attack, use Basic Attack to perform a follow-up attack, dealing Aero DMG.\n\n\n\nMid-Air Attack: Banner of Triumph\n\nAfter casting Heavy Attack Windborne Strike or Resonance Skill Windqueller in mid-air, Jiyan can perform a mid-air attack, dealing Aero DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
+        "en": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more \"Resolve\", he consumes 30 \"Resolve\" to increase the DMG of this Resonance Skill Windqueller by 20%.\n\nWhen Jiyan is in Qingloong Mode, DMG of Resonance Skill Windqueller is increased by 20% and no longer consumes \"Resolve\".\n\nResonance Liberation: Emerald Storm - Finale\n\nWhen casting Resonance Liberation Emerald Storm - Prelude, if Jiyan has 30 \"Resolve\" or more, he will consume 30 \"Resolve\" to cast Emerald Storm - Finale, dealing Aero DMG, considered as Heavy Attack DMG.\n\nEmerald Storm: Finale can be cast in mid-air at low altitude.\n\nResolve\n\nJiyan can hold up to 60 Resolve.\n\nJiyan gains \"Resolve\" when his Normal Attack Lone Lance hits the target.\n\nJiyan gains \"Resolve\" when the Intro Skill Tactical Strike hits the target.\n\n\"Resolve\" will gradually decrease if Jiyan does not hit a target within 15s."
+      }
+    },
+    {
+      "id": "jiyan-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Emerald Storm - Prelude"
+      },
+      "description": {
+        "en": "After releasing Emerald Storm - Prelude, Jiyan enters Qingloong Mode.\n\nQingloong Mode\n\nJiyan has increased resistance to interruption.\n\nBasic Attack, Heavy Attack and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.\n\nHeavy Attack: Lance of Qingloong\n\nPerform up to 3 consecutive attacks, dealing Aero DMG, considered as Heavy Attack DMG."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Resonance Liberation → Resonance Skill → Hold - Basic Attack →Resonance Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

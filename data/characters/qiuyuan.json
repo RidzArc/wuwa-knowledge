@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "2.7",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1411 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1411",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1411 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 2.7."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "aero",
-  "weapon_type": "sword",
+  "weapon_type": "gauntlets",
   "role_tags": [
     "main-dps"
   ],
@@ -53,12 +55,27 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/d5e2a4a3f93538f69107a2ee95222de4.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/d5e2a4a3f93538f69107a2ee95222de4.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
+    {
+      "id": "qiuyuan-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Inkwash"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\nConsume STA to attack the target, dealing Aero DMG. Normal Attack within a certain period of time after casting this skill to perform Basic Attack Thus Spoke the Blade: Inkwash Stage 4.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Aero DMG.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Aero DMG, considered as Heavy Attack.\nMoments after a Basic Attack or Heavy Attack, Qiuyuan becomes immune to the next instance of DMG he takes and casts Dodge Counter upon being attacked, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "qiuyuan-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Through the Groves"
+      },
+      "description": {
+        "en": "Resonance Skill to dash forward for a distance, dealing Aero DMG, considered as Echo Skill DMG. If Resonance Skill is cast upon being attacked by an enemy target, Qiuyuan becomes immune to this instance of DMG and stagnates nearby enemies, while gaining immunity to interruption during this Resonance Skill.\nSwitching to other Resonators removes the Stagnation effect from enemies.\n\nUndaunted Wayfarer\nHold Resonance Skill to dash forward for a distance at the cost of STA, dealing Aero DMG to the target, considered as Echo Skill DMG.\nIf there are no targets nearby, Qiuyuan will leap up and dash through the air by continuously consuming STA until it runs out. Release Resonance Skill to immediately end the dash and land. If there are targets nearby when Qiuyuan lands, deal Aero DMG to nearby targets, considered as Echo Skill DMG. This skill can be cast in mid-air."
+      }
+    },
     {
       "id": "qiuyuan-skill-1",
       "type": "Forte Circuit",
@@ -77,26 +94,6 @@
       },
       "description": {
         "en": "Deal Aero DMG to targets within range, considered as Echo Skill DMG.\nFor every 1% of Qiuyuan's Crit. Rate over 50%, this skill increases the Crit. DMG of all nearby active Resonators in the team by 2% for 30s, up to 30%."
-      }
-    },
-    {
-      "id": "qiuyuan-skill-3",
-      "type": "Resonance Skill",
-      "names": {
-        "en": "Through the Groves"
-      },
-      "description": {
-        "en": "Resonance Skill to dash forward for a distance, dealing Aero DMG, considered as Echo Skill DMG. If Resonance Skill is cast upon being attacked by an enemy target, Qiuyuan becomes immune to this instance of DMG and stagnates nearby enemies, while gaining immunity to interruption during this Resonance Skill.\nSwitching to other Resonators removes the Stagnation effect from enemies.\n\nUndaunted Wayfarer\nHold Resonance Skill to dash forward for a distance at the cost of STA, dealing Aero DMG to the target, considered as Echo Skill DMG.\nIf there are no targets nearby, Qiuyuan will leap up and dash through the air by continuously consuming STA until it runs out. Release Resonance Skill to immediately end the dash and land. If there are targets nearby when Qiuyuan lands, deal Aero DMG to nearby targets, considered as Echo Skill DMG. This skill can be cast in mid-air."
-      }
-    },
-    {
-      "id": "qiuyuan-skill-4",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Inkwash"
-      },
-      "description": {
-        "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\nConsume STA to attack the target, dealing Aero DMG. Normal Attack within a certain period of time after casting this skill to perform Basic Attack Thus Spoke the Blade: Inkwash Stage 4.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Aero DMG.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Aero DMG, considered as Heavy Attack.\nMoments after a Basic Attack or Heavy Attack, Qiuyuan becomes immune to the next instance of DMG he takes and casts Dodge Counter upon being attacked, dealing Aero DMG."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "2.7",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Echo Skill → Resonance Liberation → Resonance Skill → Basic Attack*2 → Hold - Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

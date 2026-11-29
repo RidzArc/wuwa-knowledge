@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1601 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1601",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1601 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 4,
   "element": "havoc",
   "weapon_type": "broadblade",
@@ -53,12 +55,27 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/80e25dc73edb84d45d2ca8a60a01ec6b.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/80e25dc73edb84d45d2ca8a60a01ec6b.png"
   },
-  "stats": {
-    "hp": 9500,
-    "atk": 365,
-    "def": 1080
-  },
   "skills": [
+    {
+      "id": "taoqi-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Concealed Edge"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nConsume Stamina to deal Havoc DMG.\n\nHold Basic Attack to enter Rocksteady Defense.\n\nRocksteady Defense\n\n- Taoqi's damage taken is reduced by 35%;\n\n- When Taoqi is attacked during Rocksteady Defense, she will cast Strategic Parry;\n\n- Strategic Parry is automatically cast after Rocksteady Defense lasts for 3s;\n\nIf Taoqi is attacked when casting Resonance Skill Fortified Defense, Strategic Parry is automatically cast.\n\nStrategic Parry\n\nAttack the target, dealing Havoc DMG.\n\nMid-Air Attack\n\nConsume Stamina to perform a Plunging Attack while in mid-air, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "taoqi-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Fortified Defense"
+      },
+      "description": {
+        "en": "Taoqi deals Havoc DMG to surrounding targets, generating 3 Rocksteady Shield and healing herself.\n\nIf attacked when casting Fortified Defense, Strategic Parry will be automatically cast.\n\nRocksteady Shield\n\nWhen the active character on the team is attacked, 1 Rocksteady Shield is consumed to reduce the damage taken."
+      }
+    },
     {
       "id": "taoqi-skill-1",
       "type": "Forte Circuit",
@@ -66,7 +83,7 @@
         "en": "Power Shift"
       },
       "description": {
-        "en": "Timed Counters\n\nWhen carrying \"Resolving Caliber\", use Basic Attack after Heavy Attack Strategic Parry or Intro Skill Defense Formation to cast Timed Counters, performing up to 3 consecutive attacks, dealing Havoc DMG, considered as Basic Attack DMG.\n\nTimed Counters consume 1 \"Resolving Caliber\" upon hitting an enemy to grant a shield.\n\nAfter casting the Intro Skill Defense Formation, use Basic Attack to directly cast Timed Counters.\n\n\n\nResolving Caliber\n\nTaoqi can hold up to 3 Resolving Caliber.\n\nBasic Attack 4 will consume all of Taoqi's \"Rocksteady Shields\" to grant that many \"Resolving Caliber\".\n\nWhile Rocksteady Shield exists, when the active character is attacked, 1 \"Rocksteady Shield\" will be consumed to recover \"Resolving Caliber\".\n\nAfter Rocksteady Shield ends, all remaining \"Rocksteady Shield\" will be consumed to grant that many \"Resolving Caliber\"."
+        "en": "Timed Counters\n\nWhen carrying \"Resolving Caliber\", use Basic Attack after Heavy Attack Strategic Parry or Intro Skill Defense Formation to cast Timed Counters, performing up to 3 consecutive attacks, dealing Havoc DMG, considered as Basic Attack DMG.\n\nTimed Counters consume 1 \"Resolving Caliber\" upon hitting an enemy to grant a shield.\n\nAfter casting the Intro Skill Defense Formation, use Basic Attack to directly cast Timed Counters.\n\nResolving Caliber\n\nTaoqi can hold up to 3 Resolving Caliber.\n\nBasic Attack 4 will consume all of Taoqi's \"Rocksteady Shields\" to grant that many \"Resolving Caliber\".\n\nWhile Rocksteady Shield exists, when the active character is attacked, 1 \"Rocksteady Shield\" will be consumed to recover \"Resolving Caliber\".\n\nAfter Rocksteady Shield ends, all remaining \"Rocksteady Shield\" will be consumed to grant that many \"Resolving Caliber\"."
       }
     },
     {
@@ -77,26 +94,6 @@
       },
       "description": {
         "en": "Attack the target based on Taoqi's DEF, dealing Havoc DMG."
-      }
-    },
-    {
-      "id": "taoqi-skill-3",
-      "type": "Resonance Skill",
-      "names": {
-        "en": "Fortified Defense"
-      },
-      "description": {
-        "en": "Taoqi deals Havoc DMG to surrounding targets, generating 3 Rocksteady Shield and healing herself.\n\nIf attacked when casting Fortified Defense, Strategic Parry will be automatically cast.\n\n\n\nRocksteady Shield\n\nWhen the active character on the team is attacked, 1 Rocksteady Shield is consumed to reduce the damage taken."
-      }
-    },
-    {
-      "id": "taoqi-skill-4",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Concealed Edge"
-      },
-      "description": {
-        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Havoc DMG.\n\n\n\nHeavy Attack\n\nConsume Stamina to deal Havoc DMG.\n\nHold Basic Attack to enter Rocksteady Defense.\n\n\n\nRocksteady Defense\n\n- Taoqi's damage taken is reduced by 35%;\n\n- When Taoqi is attacked during Rocksteady Defense, she will cast Strategic Parry;\n\n- Strategic Parry is automatically cast after Rocksteady Defense lasts for 3s;\n\nIf Taoqi is attacked when casting Resonance Skill Fortified Defense, Strategic Parry is automatically cast.\n\n\n\nStrategic Parry\n\nAttack the target, dealing Havoc DMG.\n\n\n\nMid-Air Attack\n\nConsume Stamina to perform a Plunging Attack while in mid-air, dealing Havoc DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Intro Skill → Basic Attack*3 → Resonance Skill → Resonance Liberation → Basic Attack*4 → Hold - Basic Attack (Charge) → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

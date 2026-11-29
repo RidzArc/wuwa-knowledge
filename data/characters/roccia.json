@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "2.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1606 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1606",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1606 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 2.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "havoc",
-  "weapon_type": "gauntlets",
+  "weapon_type": "broadblade",
   "role_tags": [
     "main-dps"
   ],
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/8c0be7d51ff69ecaf9f6dd6a8825f804.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/8c0be7d51ff69ecaf9f6dd6a8825f804.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "roccia-skill-1",
-      "type": "Forte Circuit",
+      "id": "roccia-skill-5",
+      "type": "Normal Attack",
       "names": {
-        "en": "A Prop Master Prepares"
+        "en": "Pero, Easy"
       },
       "description": {
-        "en": "Beyond Imagination\n\n- When Roccia is in Beyond Imagination with at least 100 Imagination, the Basic Attack button to consume 100 Imagination to cast Basic Attack Real Fantasy.\n\n- Roccia exits this state when she is not airborne or when switched off the field.\n\n\n\nBasic Attack - Real Fantasy\n\n- Perform up to 3 consecutive attacks, dealing Havoc DMG, considered Heavy Attack DMG. When Roccia lands after Stage 1 and Stage 2 attacks with over 100 Imagination, she will launch into mid-air and activate Beyond Imagination.\n\n\n\nImagination\n\nRoccia can hold up to 300 Imagination.\n\n- Dealing DMG with Normal Attacks restores Imagination.\n\n- Hold Normal Attack to charge the next attack while restoring Imagination.\n\n- Casting Resonance Skill Acrobatic Trick restores 100 Imagination.\n\n- Casting Intro Skill Pero, Help restores 100 Imagination."
-      }
-    },
-    {
-      "id": "roccia-skill-2",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Commedia Improvviso!"
-      },
-      "description": {
-        "en": "Roccia's improvised comedy begins! Deal Havoc DMG to the target, considered Heavy Attack DMG. For every 0.1% of Roccia's Crit. Rate over 50%, this skill increases the ATK of all Resonators in the team by 1 for 30s, up to 200 points."
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nConsume STA to attack, dealing Havoc DMG. Hitting a target with at least 100 Imagination sends Roccia into mid-air and activates the Beyond Imagination state. The longer you hold the Basic Attack button, the more Imagination Roccia gains. In this state, Roccia can continue to charge the attack even when her STA depletes. Heavy Attack will be automatically cast when you release the Basic Attack button while charging or when Imagination reaches the max limit.\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack right after a successful Dodge to attack the target, dealing Havoc DMG."
       }
     },
     {
@@ -90,6 +77,26 @@
       }
     },
     {
+      "id": "roccia-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "A Prop Master Prepares"
+      },
+      "description": {
+        "en": "Beyond Imagination\n\n- When Roccia is in Beyond Imagination with at least 100 Imagination, the Basic Attack button to consume 100 Imagination to cast Basic Attack Real Fantasy.\n\n- Roccia exits this state when she is not airborne or when switched off the field.\n\nBasic Attack - Real Fantasy\n\n- Perform up to 3 consecutive attacks, dealing Havoc DMG, considered Heavy Attack DMG. When Roccia lands after Stage 1 and Stage 2 attacks with over 100 Imagination, she will launch into mid-air and activate Beyond Imagination.\n\nImagination\n\nRoccia can hold up to 300 Imagination.\n\n- Dealing DMG with Normal Attacks restores Imagination.\n\n- Hold Normal Attack to charge the next attack while restoring Imagination.\n\n- Casting Resonance Skill Acrobatic Trick restores 100 Imagination.\n\n- Casting Intro Skill Pero, Help restores 100 Imagination."
+      }
+    },
+    {
+      "id": "roccia-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Commedia Improvviso!"
+      },
+      "description": {
+        "en": "Roccia's improvised comedy begins! Deal Havoc DMG to the target, considered Heavy Attack DMG. For every 0.1% of Roccia's Crit. Rate over 50%, this skill increases the ATK of all Resonators in the team by 1 for 30s, up to 200 points."
+      }
+    },
+    {
       "id": "roccia-skill-4",
       "type": "Intro Skill",
       "names": {
@@ -97,16 +104,6 @@
       },
       "description": {
         "en": "Attack the target, dealing Havoc DMG. Use Basic Attack right after casting this skill to cast Basic Attack Stage 4."
-      }
-    },
-    {
-      "id": "roccia-skill-5",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Pero, Easy"
-      },
-      "description": {
-        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Havoc DMG.\n\n\n\nHeavy Attack\n\nConsume STA to attack, dealing Havoc DMG. Hitting a target with at least 100 Imagination sends Roccia into mid-air and activates the Beyond Imagination state. The longer you hold the Basic Attack button, the more Imagination Roccia gains. In this state, Roccia can continue to charge the attack even when her STA depletes. Heavy Attack will be automatically cast when you release the Basic Attack button while charging or when Imagination reaches the max limit.\n\n\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack, dealing Havoc DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack right after a successful Dodge to attack the target, dealing Havoc DMG."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "2.0",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Basic Attack → Resonance Liberation → Resonance Skill → Basic Attack*3 → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

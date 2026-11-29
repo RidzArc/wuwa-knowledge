@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1403 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1403",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1403 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 4,
   "element": "aero",
   "weapon_type": "pistols",
@@ -53,11 +55,6 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/3fbfcf454c32a1b6d81aa5fd20ac90a4.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/3fbfcf454c32a1b6d81aa5fd20ac90a4.png"
   },
-  "stats": {
-    "hp": 9500,
-    "atk": 365,
-    "def": 1080
-  },
   "skills": [
     {
       "id": "aalto-skill-1",
@@ -66,7 +63,7 @@
         "en": "Half Truths"
       },
       "description": {
-        "en": "Basic Attack\n\nAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the \"Mist\" forward, which lasts for 1.5s.\n\n\n\nHeavy Attack\n\nAalto enters the aiming state for a more powerful shot.\n\nThe aimed shot fired after charging finishes deals Aero DMG.\n\n\n\nMid-air Attack\n\nAalto consumes STA to perform consecutive shots at the target in mid-air, dealing Aero DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
+        "en": "Basic Attack\n\nAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the \"Mist\" forward, which lasts for 1.5s.\n\nHeavy Attack\n\nAalto enters the aiming state for a more powerful shot.\n\nThe aimed shot fired after charging finishes deals Aero DMG.\n\nMid-air Attack\n\nAalto consumes STA to perform consecutive shots at the target in mid-air, dealing Aero DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
       }
     },
     {
@@ -76,7 +73,7 @@
         "en": "Shift Trick"
       },
       "description": {
-        "en": "Mist Avatar\n\nCasts \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.\n\n\n\nMist Bullets\n\nDeals Aero DMG, considered as Resonance Skill DMG."
+        "en": "Mist Avatar\n\nCasts \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.\n\nMist Bullets\n\nDeals Aero DMG, considered as Resonance Skill DMG."
       }
     },
     {
@@ -86,7 +83,7 @@
         "en": "Misty Cover"
       },
       "description": {
-        "en": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters the Mistcloak Dash.\n\n\n\nMistcloak Dash\n\n-Movement speed increased;\n\n-During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Mist Bullet(s) is generated.\n\n\n\nMist Drops\n\nAalto can hold up to 6 \"Mist Drops\".\n\nWhen Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered."
+        "en": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters the Mistcloak Dash.\n\nMistcloak Dash\n\n-Movement speed increased;\n\n-During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Mist Bullet(s) is generated.\n\nMist Drops\n\nAalto can hold up to 6 \"Mist Drops\".\n\nWhen Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Resonance Liberation → Resonance Skill → Basic Attack*5 → Dodge → Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

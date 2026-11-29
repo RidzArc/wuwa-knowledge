@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1102 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1102",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1102 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 4,
   "element": "glacio",
   "weapon_type": "sword",
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/016f91853740e75f2548041f7b86db3b.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/016f91853740e75f2548041f7b86db3b.png"
   },
-  "stats": {
-    "hp": 9500,
-    "atk": 365,
-    "def": 1080
-  },
   "skills": [
     {
-      "id": "sanhua-skill-1",
-      "type": "Forte Circuit",
+      "id": "sanhua-skill-5",
+      "type": "Normal Attack",
       "names": {
-        "en": "Clarity of Mind"
+        "en": "Frigid Light"
       },
       "description": {
-        "en": "Heavy Attack: Detonate\n\nWhen holding Basic Attack, a cursor moves back and forth on the Forte Gauge. Release Basic Attack while cursor falls in the \"Frostbite\" area, to perform Heavy Attack Detonate, dealing Glacio DMG considered as Heavy Attack DMG.\n\n\n\nIce Burst\n\nSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio DMG. Ice Burst deals Resonance Skill DMG.\n\n\n\nFrostbite Area\n\nThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.\n\nSanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack 5.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.\n\nSanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.\n\nUpon casting Heavy Attack Detonate, all \"Clarity\" is removed."
-      }
-    },
-    {
-      "id": "sanhua-skill-2",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Glacial Gaze"
-      },
-      "description": {
-        "en": "Sanhua deals Glacio DMG and creates 1 \"Glacier\"."
+        "en": "Basic Attack\n\nSanhua performs up to 5 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\n\nSanhua consumes STA to launch attacks, dealing Glacio DMG.\n\nMid-air Attack\n\nSanhua consumes STA to perform a Mid-Air Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
       }
     },
     {
@@ -90,6 +77,26 @@
       }
     },
     {
+      "id": "sanhua-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Clarity of Mind"
+      },
+      "description": {
+        "en": "Heavy Attack: Detonate\n\nWhen holding Basic Attack, a cursor moves back and forth on the Forte Gauge. Release Basic Attack while cursor falls in the \"Frostbite\" area, to perform Heavy Attack Detonate, dealing Glacio DMG considered as Heavy Attack DMG.\n\nIce Burst\n\nSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio DMG. Ice Burst deals Resonance Skill DMG.\n\nFrostbite Area\n\nThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.\n\nSanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack 5.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.\n\nSanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.\n\nUpon casting Heavy Attack Detonate, all \"Clarity\" is removed."
+      }
+    },
+    {
+      "id": "sanhua-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Glacial Gaze"
+      },
+      "description": {
+        "en": "Sanhua deals Glacio DMG and creates 1 \"Glacier\"."
+      }
+    },
+    {
       "id": "sanhua-skill-4",
       "type": "Intro Skill",
       "names": {
@@ -97,16 +104,6 @@
       },
       "description": {
         "en": "Sanhua swings her blade downward and creates 1 \"Ice Thorn\", dealing Glacio DMG."
-      }
-    },
-    {
-      "id": "sanhua-skill-5",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Frigid Light"
-      },
-      "description": {
-        "en": "Basic Attack\n\nSanhua performs up to 5 consecutive attacks, dealing Glacio DMG.\n\n\n\nHeavy Attack\n\nSanhua consumes STA to launch attacks, dealing Glacio DMG.\n\n\n\nMid-air Attack\n\nSanhua consumes STA to perform a Mid-Air Plunging Attack, dealing Glacio DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Basic Combo：Basic Attack*2 → Resonance Skill → Hold - Basic Attack (Charge) → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

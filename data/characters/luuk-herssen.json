@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.1",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1510 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1510",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1510 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 3.1."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "spectro",
-  "weapon_type": "gauntlets",
+  "weapon_type": "rectifier",
   "role_tags": [
     "main-dps"
   ],
@@ -53,20 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/53996829319d425f877060d282523896.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/53996829319d425f877060d282523896.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "luuk-herssen-skill-1",
-      "type": "Resonance Liberation",
+      "id": "luuk-herssen-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Rewritten in Winter's Margins"
+        "en": "Such is Light"
       },
       "description": {
-        "en": "Deal Spectro DMG, considered Basic Attack DMG.\nCan be cast in mid-air."
+        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Spectro DMG.\nHurl out a whirling blade on Stage 3, which disappears when Luuk Herssen casts other skills that can deal damage or leaves the field.\n\nHeavy Attack\nConsume STA to jump into the air, dealing Spectro DMG.\n\nMid-air Attack\nPerform up to 4 consecutive attacks in mid-air, dealing Spectro DMG. Stage 4 is a Plunging Attack at the cost of STA.\nNormal Attack or Jump to perform Basic Attack Stage 2 and 3 in mid-air.\nLuuk Herssen attacks with Scythe: Dissection when the input is Normal Attack.\nLuuk Herssen attacks with Scythe: Resection when the input is Jump. He also inflicts \"Tune Strain - Shifting\" on the target hit for 25s and reduces DMG taken by 15% for 1s.\nAs the active Resonator, while in mid-air, this skill's cycle will not be reset.\nWhile in mid-air, hold Normal Attack to perform a Plunging Attack at the cost of STA.\n\nDodge Counter\nNormal Attack right after a successful Dodge on the ground to deal Spectro DMG. Normal Attack right after casting this skill to cast Basic Attack Stage 3.\nNormal Attack right after a successful Dodge in mid-air to flash toward the target, dealing Spectro DMG."
       }
     },
     {
@@ -90,13 +87,13 @@
       }
     },
     {
-      "id": "luuk-herssen-skill-4",
-      "type": "Normal Attack",
+      "id": "luuk-herssen-skill-1",
+      "type": "Resonance Liberation",
       "names": {
-        "en": "Such is Light"
+        "en": "Rewritten in Winter's Margins"
       },
       "description": {
-        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Spectro DMG.\nHurl out a whirling blade on Stage 3, which disappears when Luuk Herssen casts other skills that can deal damage or leaves the field.\n\nHeavy Attack\nConsume STA to jump into the air, dealing Spectro DMG.\n\nMid-air Attack\nPerform up to 4 consecutive attacks in mid-air, dealing Spectro DMG. Stage 4 is a Plunging Attack at the cost of STA.\nNormal Attack or Jump to perform Basic Attack Stage 2 and 3 in mid-air.\nLuuk Herssen attacks with Scythe: Dissection when the input is Normal Attack.\nLuuk Herssen attacks with Scythe: Resection when the input is Jump. He also inflicts \"Tune Strain - Shifting\" on the target hit for 25s and reduces DMG taken by 15% for 1s.\nAs the active Resonator, while in mid-air, this skill's cycle will not be reset.\nWhile in mid-air, hold Normal Attack to perform a Plunging Attack at the cost of STA.\n\nDodge Counter\nNormal Attack right after a successful Dodge on the ground to deal Spectro DMG. Normal Attack right after casting this skill to cast Basic Attack Stage 3.\nNormal Attack right after a successful Dodge in mid-air to flash toward the target, dealing Spectro DMG."
+        "en": "Deal Spectro DMG, considered Basic Attack DMG.\nCan be cast in mid-air."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.1",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill→Basic Attack*2→Resonance Skill→Basic Attack*4→Resonance Skill→Basic Attack*4→Resonance Skill→Basic Attack→Resonance Liberation→Echo Skill→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

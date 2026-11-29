@@ -48,7 +48,9 @@ def promote(root: Path, allow_update: bool = False, dry_run: bool = False) -> in
                 print(f"unchanged   {rel}")
                 continue
             print(f"--- existing vs candidate: {rel}")
-            sys.stdout.writelines(difflib.unified_diff(old.decode().splitlines(True), new.decode().splitlines(True), "existing", "candidate"))
+            diff = difflib.unified_diff(old.decode("utf-8", "replace").splitlines(True), new.decode("utf-8", "replace").splitlines(True), "existing", "candidate")
+            text = "".join(diff)
+            sys.stdout.buffer.write(text.encode(sys.stdout.encoding or "utf-8", "replace"))
             if not allow_update:
                 print(f"CONFLICT    {rel}: target exists; review the diff, then re-run with --allow-update")
                 conflicts += 1

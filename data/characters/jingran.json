@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.6",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1212 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1212",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1212 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 3.6."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "fusion",
-  "weapon_type": "broadblade",
+  "weapon_type": "sword",
   "role_tags": [
     "main-dps"
   ],
@@ -53,12 +55,27 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/a424a39132444fd097ba1a57f3588a2a/7ba64e1c268d88cf24c5e6e63f7449a3.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/3b3c0d664435a2fa97373594dd68ba01/7ba64e1c268d88cf24c5e6e63f7449a3.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
+    {
+      "id": "jingran-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Edge of Life and Death"
+      },
+      "description": {
+        "en": "Basic Attack - Drink Soul\nWhile in the Yin Vessel state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Drink Soul Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Drink Soul Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nBasic Attack - Devil's Bane\nWhile in the Yang Font state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Devil's Bane Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Devil's Bane Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack in the air, dealing Fusion DMG.\nWhile in the Yin Vessel state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2.\n\nDodge Counter - Nether Dive\nWhile in the Yin Vessel state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Nether Dive restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 4.\n\nDodge Counter - Light Watch\nWhile in the Yang Font state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Light Watch restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 4.\n\nShadow Step\nWhile in combat and on the ground, Dodge with directional input to cast Shadow Step, dealing fix amount of Fusion DMG, considered Basic Attack DMG. This instance of damage is not affect by any DMG Bonus effects. Successful Dodge may be triggered within a certain time into the action of this skill.\nWhile in the Yin Vessel state, Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
+      }
+    },
+    {
+      "id": "jingran-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Malevolent Encounter"
+      },
+      "description": {
+        "en": "Resonance Skill - Encroaching Yin\nWhile in the Yin Vessel state, Resonance Skill - Encroaching Yin is available, which deals Fusion DMG.\nResonance Skill - Encroaching Yin can be cast in mid-air.\n\nResonance Skill - Scorching Yang\nWhile in the Yang Font state, Resonance Skill - Scorching Yang is available, which deals Fusion DMG.\nResonance Skill - Scorching Yang can be cast in mid-air.\n\nCleanse of Impurity\nCasting Resonance Skill - Encroaching Yin or Resonance Skill - Scorching Yang grants Cleanse of Impurity for 4s or until one of the following conditions is met:\n- Switching to another Resonator.\n- Switching to the Yin Vessel or Yang Font state.\n- Casting Resonance Skill - Netherworld Traverse or Resonance Skill - Afterlife's Guide.\n\nResonance Skill - Netherworld Traverse\nWhile in the Yin Vessel state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Netherworld Traverse, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Netherworld Traverse, restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\n\nResonance Skill - Afterlife's Guide\nWhile in the Yang Font state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Afterlife's Guide, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Afterlife's Guide restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
+      }
+    },
     {
       "id": "jingran-skill-1",
       "type": "Forte Circuit",
@@ -77,26 +94,6 @@
       },
       "description": {
         "en": "Resonance Liberation - Burial of Thousand Souls can be cast in mid-air close to the ground.\nAttack the target, dealing Fusion DMG, considered Heavy Attack DMG, and granting 100 of Fire of Life.\nGain the following effects after casting this skill:\n- If Jingran's current HP is above 50% of the Max HP, reduce his current HP to 50% of the Max HP.\n- Gain 200 of Qi.\n- Gain 3 of Wayfarer's Mark.\n- Enter the Yinghuo state for 15s.\n\nWayfarer's Mark\nMax 3 stacks.\nCasting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander restores 200 of Qi and reduces 1 of Wayfarer's Mark. This effect lasts for 15s.\n\nYinghuo\n- Dealing damage with Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander summons Chimei Wangliang to attack the targets, which deals Fusion DMG, considered Heavy Attack DMG. This effect can be triggered once per Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander.\n- All Fire of Life will be removed as Yinghuo ends."
-      }
-    },
-    {
-      "id": "jingran-skill-3",
-      "type": "Resonance Skill",
-      "names": {
-        "en": "Malevolent Encounter"
-      },
-      "description": {
-        "en": "Resonance Skill - Encroaching Yin\nWhile in the Yin Vessel state, Resonance Skill - Encroaching Yin is available, which deals Fusion DMG.\nResonance Skill - Encroaching Yin can be cast in mid-air.\n\nResonance Skill - Scorching Yang\nWhile in the Yang Font state, Resonance Skill - Scorching Yang is available, which deals Fusion DMG.\nResonance Skill - Scorching Yang can be cast in mid-air.\n\nCleanse of Impurity\nCasting Resonance Skill - Encroaching Yin or Resonance Skill - Scorching Yang grants Cleanse of Impurity for 4s or until one of the following conditions is met:\n- Switching to another Resonator.\n- Switching to the Yin Vessel or Yang Font state.\n- Casting Resonance Skill - Netherworld Traverse or Resonance Skill - Afterlife's Guide.\n\nResonance Skill - Netherworld Traverse\nWhile in the Yin Vessel state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Netherworld Traverse, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Netherworld Traverse, restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\n\nResonance Skill - Afterlife's Guide\nWhile in the Yang Font state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Afterlife's Guide, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Afterlife's Guide restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
-      }
-    },
-    {
-      "id": "jingran-skill-4",
-      "type": "Normal Attack",
-      "names": {
-        "en": "Edge of Life and Death"
-      },
-      "description": {
-        "en": "Basic Attack - Drink Soul\nWhile in the Yin Vessel state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Drink Soul Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Drink Soul Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nBasic Attack - Devil's Bane\nWhile in the Yang Font state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Devil's Bane Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Devil's Bane Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack in the air, dealing Fusion DMG.\nWhile in the Yin Vessel state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2.\n\nDodge Counter - Nether Dive\nWhile in the Yin Vessel state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Nether Dive restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 4.\n\nDodge Counter - Light Watch\nWhile in the Yang Font state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Light Watch restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 4.\n\nShadow Step\nWhile in combat and on the ground, Dodge with directional input to cast Shadow Step, dealing fix amount of Fusion DMG, considered Basic Attack DMG. This instance of damage is not affect by any DMG Bonus effects. Successful Dodge may be triggered within a certain time into the action of this skill.\nWhile in the Yin Vessel state, Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.6",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Resonance Liberation → Hold - Heavy Attack →  Resonance Skill → Hold - Heavy Attack →  Resonance Skill →  Hold - Heavy Attack → Basic Attack*3 →  Hold - Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

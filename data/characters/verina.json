@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1503 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1503",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1503 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "spectro",
   "weapon_type": "rectifier",
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/deb60fc64c2de8328301b889518f593f.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/deb60fc64c2de8328301b889518f593f.png"
   },
-  "stats": {
-    "hp": 11800,
-    "atk": 320,
-    "def": 1250
-  },
   "skills": [
     {
-      "id": "verina-skill-1",
-      "type": "Resonance Liberation",
+      "id": "verina-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Arboreal Flourish"
+        "en": "Cultivation"
       },
       "description": {
-        "en": "Verina nourishes nearby foliage at rapid speed, dealing Spectro DMG while healing all Characters on teams nearby. A Photosynthesis Mark is applied to the target on hit.\n\n\n\nPhotosynthesis Mark\n\nWhenever a Character on a team nearby performs an attack on targets with a Photosynthesis Mark, Verina performs a Coordinated Attack, dealing Spectro DMG while healing the active Character dealing damage on a team nearby, triggered 1 time per second."
-      }
-    },
-    {
-      "id": "verina-skill-2",
-      "type": "Forte Circuit",
-      "names": {
-        "en": "Starflower Blooms"
-      },
-      "description": {
-        "en": "Heavy Attack: Starflower Blooms\n\nWhen casting Heavy Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nHeavy Attack: Starflower Blooms deals Spectro DMG, considered as Heavy Attack DMG.\n\n\n\nMid-air Attack: Starflower Blooms\n\nWhen casting Mid-air Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nMid-air Attack: Starflower Blooms deals Spectro DMG, considered as Basic Attack DMG.\n\nVerina can cast Mid-air Attack: Starflower Blooms by using Basic Attack after casting Heavy Attack: Starflower Blooms.\n\n\n\nPhotosynthesis Energy\n\nVerina can hold up to 4 \"Photosynthesis Energy\".\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Basic Attack 5 on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Resonance Skill Botany Experiment on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Intro Skill Verdant Growth on hit."
+        "en": "Basic Attack\n\nVerina performs up to 5 consecutive attacks with vines, dealing Spectro DMG.\n\nHeavy Attack\n\nVerina consumes STA to charge forward, dealing Spectro DMG.\n\nMid-air Attack\n\nVerina consumes STA to perform up to 3 consecutive attacks in mid-air, dealing Spectro DMG.\n\nMid-air Heavy Attack\n\nHold Basic Attack to consume STA and perform a mid-air Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG."
       }
     },
     {
@@ -90,13 +77,23 @@
       }
     },
     {
-      "id": "verina-skill-4",
-      "type": "Normal Attack",
+      "id": "verina-skill-2",
+      "type": "Forte Circuit",
       "names": {
-        "en": "Cultivation"
+        "en": "Starflower Blooms"
       },
       "description": {
-        "en": "Basic Attack\n\nVerina performs up to 5 consecutive attacks with vines, dealing Spectro DMG.\n\n\n\nHeavy Attack\n\nVerina consumes STA to charge forward, dealing Spectro DMG.\n\n\n\nMid-air Attack\n\nVerina consumes STA to perform up to 3 consecutive attacks in mid-air, dealing Spectro DMG.\n\n\n\nMid-air Heavy Attack\n\nHold Basic Attack to consume STA and perform a mid-air Plunging Attack, dealing Spectro DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG."
+        "en": "Heavy Attack: Starflower Blooms\n\nWhen casting Heavy Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nHeavy Attack: Starflower Blooms deals Spectro DMG, considered as Heavy Attack DMG.\n\nMid-air Attack: Starflower Blooms\n\nWhen casting Mid-air Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nMid-air Attack: Starflower Blooms deals Spectro DMG, considered as Basic Attack DMG.\n\nVerina can cast Mid-air Attack: Starflower Blooms by using Basic Attack after casting Heavy Attack: Starflower Blooms.\n\nPhotosynthesis Energy\n\nVerina can hold up to 4 \"Photosynthesis Energy\".\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Basic Attack 5 on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Resonance Skill Botany Experiment on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Intro Skill Verdant Growth on hit."
+      }
+    },
+    {
+      "id": "verina-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Arboreal Flourish"
+      },
+      "description": {
+        "en": "Verina nourishes nearby foliage at rapid speed, dealing Spectro DMG while healing all Characters on teams nearby. A Photosynthesis Mark is applied to the target on hit.\n\nPhotosynthesis Mark\n\nWhenever a Character on a team nearby performs an attack on targets with a Photosynthesis Mark, Verina performs a Coordinated Attack, dealing Spectro DMG while healing the active Character dealing damage on a team nearby, triggered 1 time per second."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 11800,
+    "atk": 320,
+    "def": 1250
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Basic Attack*5 → Resonance Skill → Jump → Basic Attack *3 → Echo Skill → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

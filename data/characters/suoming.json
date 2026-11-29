@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.7",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1312 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1312",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1312 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 3.7."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "electro",
-  "weapon_type": "gauntlets",
+  "weapon_type": "broadblade",
   "role_tags": [
     "main-dps"
   ],
@@ -53,22 +55,7 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/6c8e198aa4a055604c1f15b1e8a05b66/54fd2e32125570d522a2215931905740.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/47b38add35af39ee8218fe1733ab4d54/54fd2e32125570d522a2215931905740.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
-    {
-      "id": "suoming-skill-1",
-      "type": "Forte Circuit",
-      "names": {
-        "en": "Bound Obsession, Forged Mind"
-      },
-      "description": {
-        "en": "Resonance Skill - Furled Canopy: Sealed Delusion\nWhile in the Awakened Mind state, when Delusion reaches 800 points, Resonance Skill is replaced with Resonance Skill - Furled Canopy: Sealed Delusion, dealing Electro DMG, considered Basic Attack DMG.\n- Casting this skill sends Suoming into Deep Mind and clears all Delusion.\n\nResonance Skill - Unfurled Canopy: Unforsaken Mind\nWhile in the Deep Mind state, when Delusion reaches 800 points, Resonance Skill is replaced with Resonance Skill - Unfurled Canopy: Unforsaken Mind, pulling in nearby targets and dealing Electro DMG, considered Basic Attack DMG.\n\nBasic Attack - Umbral Canopy: Engraved Heart\nWithin a certain period after casting Resonance Skill - Unfurled Canopy: Unforsaken Mind, Basic Attack and Resonance Skill are replaced with Basic Attack - Umbral Canopy: Engraved Heart. or hold Normal Attack or Resonance Skill to cast this skill. Attack targets within range, dealing Electro DMG, considered Basic Attack DMG.\n- Casting this skill sends Suoming into Calamity Mind and clears all Delusion; she enters Awakened Mind once the skill ends.\n- When casting this skill, hold Normal Attack or Resonance Skill to continuously attack the target for a certain period.\n- While casting this skill, Suoming is immune to DMG and interruption for a certain period.\n- During the skill action, she cannot move, sprint, jump, dodge, or cast Basic Attack, Resonance Skill, Resonance Liberation, Dodge Counter, Plunging Attack, Mid-air Attack, or Intro Skill, and Resonator switching is also restricted.\n\nUnison\nWhen Suoming has Unison, switching to another Resonator will remove her Unison to trigger Suoming's Outro Skill and the incoming Resonator's Intro Skill. When Suoming's Concerto Energy is full and she has Unison, only the Unison effect is consumed.\n\nUnison Response\nSuoming can trigger Unison Response.\nWhen the active Resonator in the team has Unison, Suoming triggers Unison Response after she is switched in and casts Intro Skill, granting all Resonators in the team 1 of Unison Boon for 30s.\nSuoming can grant up to 1 of Unison Boon. Gaining it again only resets the duration.\nUnison Response cannot be triggered in Co-op.\n\nUnison Boon\nOnly the Resonators who can trigger Unison Response can gain this effect. Each stack of Unison Boon increases the total DMG dealt by Resonators in the team who can trigger Unison Response by 3%, up to 2 stacks.\n\nDelusion\nCan hold up to 800 points of Delusion.\n- Hitting a target with Basic Attack, Basic Attack - Unfurled Canopy, Basic Attack - Unfurled Canopy: Whirling Thunder, Dodge Counter, Dodge Counter - Unfurled Canopy, or Resonance Skill - Unfurled Canopy: Crimson Gleam grants Delusion if Suoming is the active Resonator.\n- Casting Resonance Liberation grants 200 of Delusion.\n- Casting Intro Skill - Unfurled Canopy: Thunder Rending or Intro Skill - Unfurled Canopy: Whirling Thunder (Unison) grants 200 of Delusion."
-      }
-    },
     {
       "id": "suoming-skill-2",
       "type": "Normal Attack",
@@ -80,16 +67,6 @@
       }
     },
     {
-      "id": "suoming-skill-3",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Umbral Canopy: Miasma Lock"
-      },
-      "description": {
-        "en": "While in the Deep Mind state, Resonance Liberation becomes available. Casting Resonance Liberation deals Electro DMG to targets within range.\n- Casting Resonance Liberation grants Suoming Unison for 5s.\nCan be cast in mid-air close to the ground.\n\nBlight Rain, Miasmic Thunder\nWhile casting Outro Skill, if Suoming has Unison, when the active Resonator deals damage, a Thunder Crest is summoned as a Coordinated Attack on the target, dealing Electro DMG.\n- Within 3s after this damage is dealt, a Thunder Crest can be summoned each second. This effect is triggered once per second. The damage dealt by Thunder Crest does not trigger this effect.\n- Only 1 Thunder Crest can be summoned per second, up to 6 in total.\n- This effect lasts 8s, or until the number of summoned Thunder Crest reaches the limit."
-      }
-    },
-    {
       "id": "suoming-skill-4",
       "type": "Resonance Skill",
       "names": {
@@ -97,6 +74,26 @@
       },
       "description": {
         "en": "Attack targets within range, dealing Electro DMG.\n- Within a certain period after opening the umbrella and dashing forward, when attacked by an enemy target, Suoming becomes immune to this damage and stagnates nearby targets. She then becomes immune to interruption and receives 100% less DMG for a certain period, and casts Resonance Skill - Unfurled Canopy: Crimson Gleam.\n- Entering the Deep Mind state resets the Cooldown of Resonance Skill.\n- While in the Awakened Mind state, Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n- While in the Deep Mind state, Normal Attack shortly after casting this skill to chain into Basic Attack - Unfurled Canopy Stage 3.\n\nResonance Skill - Unfurled Canopy: Crimson Gleam\nAttack targets within range, dealing Electro DMG.\n- While in the Awakened Mind state, Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.\n- While in the Deep Mind state, Normal Attack shortly after casting this skill to chain into Basic Attack - Unfurled Canopy Stage 4."
+      }
+    },
+    {
+      "id": "suoming-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Bound Obsession, Forged Mind"
+      },
+      "description": {
+        "en": "Resonance Skill - Furled Canopy: Sealed Delusion\nWhile in the Awakened Mind state, when Delusion reaches 800 points, Resonance Skill is replaced with Resonance Skill - Furled Canopy: Sealed Delusion, dealing Electro DMG, considered Basic Attack DMG.\n- Casting this skill sends Suoming into Deep Mind and clears all Delusion.\n\nResonance Skill - Unfurled Canopy: Unforsaken Mind\nWhile in the Deep Mind state, when Delusion reaches 800 points, Resonance Skill is replaced with Resonance Skill - Unfurled Canopy: Unforsaken Mind, pulling in nearby targets and dealing Electro DMG, considered Basic Attack DMG.\n\nBasic Attack - Umbral Canopy: Engraved Heart\nWithin a certain period after casting Resonance Skill - Unfurled Canopy: Unforsaken Mind, Basic Attack and Resonance Skill are replaced with Basic Attack - Umbral Canopy: Engraved Heart. or hold Normal Attack or Resonance Skill to cast this skill. Attack targets within range, dealing Electro DMG, considered Basic Attack DMG.\n- Casting this skill sends Suoming into Calamity Mind and clears all Delusion; she enters Awakened Mind once the skill ends.\n- When casting this skill, hold Normal Attack or Resonance Skill to continuously attack the target for a certain period.\n- While casting this skill, Suoming is immune to DMG and interruption for a certain period.\n- During the skill action, she cannot move, sprint, jump, dodge, or cast Basic Attack, Resonance Skill, Resonance Liberation, Dodge Counter, Plunging Attack, Mid-air Attack, or Intro Skill, and Resonator switching is also restricted.\n\nUnison\nWhen Suoming has Unison, switching to another Resonator will remove her Unison to trigger Suoming's Outro Skill and the incoming Resonator's Intro Skill. When Suoming's Concerto Energy is full and she has Unison, only the Unison effect is consumed.\n\nUnison Response\nSuoming can trigger Unison Response.\nWhen the active Resonator in the team has Unison, Suoming triggers Unison Response after she is switched in and casts Intro Skill, granting all Resonators in the team 1 of Unison Boon for 30s.\nSuoming can grant up to 1 of Unison Boon. Gaining it again only resets the duration.\nUnison Response cannot be triggered in Co-op.\n\nUnison Boon\nOnly the Resonators who can trigger Unison Response can gain this effect. Each stack of Unison Boon increases the total DMG dealt by Resonators in the team who can trigger Unison Response by 3%, up to 2 stacks.\n\nDelusion\nCan hold up to 800 points of Delusion.\n- Hitting a target with Basic Attack, Basic Attack - Unfurled Canopy, Basic Attack - Unfurled Canopy: Whirling Thunder, Dodge Counter, Dodge Counter - Unfurled Canopy, or Resonance Skill - Unfurled Canopy: Crimson Gleam grants Delusion if Suoming is the active Resonator.\n- Casting Resonance Liberation grants 200 of Delusion.\n- Casting Intro Skill - Unfurled Canopy: Thunder Rending or Intro Skill - Unfurled Canopy: Whirling Thunder (Unison) grants 200 of Delusion."
+      }
+    },
+    {
+      "id": "suoming-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Umbral Canopy: Miasma Lock"
+      },
+      "description": {
+        "en": "While in the Deep Mind state, Resonance Liberation becomes available. Casting Resonance Liberation deals Electro DMG to targets within range.\n- Casting Resonance Liberation grants Suoming Unison for 5s.\nCan be cast in mid-air close to the ground.\n\nBlight Rain, Miasmic Thunder\nWhile casting Outro Skill, if Suoming has Unison, when the active Resonator deals damage, a Thunder Crest is summoned as a Coordinated Attack on the target, dealing Electro DMG.\n- Within 3s after this damage is dealt, a Thunder Crest can be summoned each second. This effect is triggered once per second. The damage dealt by Thunder Crest does not trigger this effect.\n- Only 1 Thunder Crest can be summoned per second, up to 6 in total.\n- This effect lasts 8s, or until the number of summoned Thunder Crest reaches the limit."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.7",
   "combat_combo": {
     "en": "Basic Combo：\nUnison Combo：Intro Skill → Resonance Liberation → Union Response → Basic Attack*3 → Enhanced Resonance Skill → Hold - Heavy Attack → Outro Skill\nDPS Combo：Intro Skill → Resonance Liberation → Resonance Skill → Basic Attack*5 → Enhanced Resonance Skill → Hold - Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

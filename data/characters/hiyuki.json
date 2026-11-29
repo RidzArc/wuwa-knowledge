@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "3.3",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1108 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1108",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1108 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 3.3."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "glacio",
-  "weapon_type": "broadblade",
+  "weapon_type": "sword",
   "role_tags": [
     "main-dps"
   ],
@@ -53,32 +55,7 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/cca7f28cb5e35e396e2f027394780b9a.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/cca7f28cb5e35e396e2f027394780b9a.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
-    {
-      "id": "hiyuki-skill-1",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Foreclaiming"
-      },
-      "description": {
-        "en": "Foreclaiming: Inward Vision\nForeclaiming: Inward Vision becomes available after casting Heavy Attack - Frost Splinter: Present Self.\nWhile in Present Self, Resonance Liberation to cast this skill, dealing Glacio DMG. Upon casting this skill, gain 3 points of Frostharden Iai, remove 300 points of Dedication and Frostheart. Then, enter Foreclaimed Self and restore 50 points of Frostheart.\nForeclaiming: Inward Vision applies 4 stacks of Glacio Chafe on hit.\nCasting Foreclaiming: Inward Vision does not consume Resonance Energy.\n\nForeclaiming: Blade Liberation\nWhile in Foreclaimed Self, Foreclaiming: Blade Liberation can be cast via the following ways:\n- Resonance Liberation and release to cast Foreclaiming: Blade Liberation. If Hiyuki has 3 points of Snowforged Blade, consume all Snowforged Blade. Otherwise, this cast does not consume Snowforged Blade.\n- Hold Resonance Liberation to enter a charging state. During this state, consume 1 point of Snowforged Blade periodically. Release Resonance Liberation to cast Foreclaiming: Blade Liberation. If no Snowforged Blade is consumed when Resonance Liberation is released, Hiyuki will continue to charge the attack and cast the skill automatically after certain time. Foreclaiming: Blade Liberation will also be cast automatically when Snowforged Blade depletes. \nHiyuki deals Glacio DMG. Each point of Snowforged Blade consumed increases the DMG Multiplier of this attack.\nCasting the skill consumes 300 points of Dedication and Frostheart, and ends Foreclaimed Self."
-      }
-    },
-    {
-      "id": "hiyuki-skill-2",
-      "type": "Forte Circuit",
-      "names": {
-        "en": "Everfrost Dominion"
-      },
-      "description": {
-        "en": "Glacio Bite\n- While Hiyuki is in the team, Glacio Chafe inflicted by nearby Resonators in the team is converted to Glacio Bite. Every time a new stack of Glacio Bite is inflicted on a target, an instance of Glacio Bite DMG is triggered based on that enemy's current Glacio Bite stack limit. Glacio Bite can be inflicted on frozen targets. Glacio Bite is also considered Glacio Chafe and Glacio Bite DMG is also considered Glacio Chafe DMG.\n- When Foreclaiming: Inward Vision or Basic Attack - Iai hits a target, if the target has no fewer than 10 stacks of Glacio Bite, consume 10 and trigger Frostbind once. \n- When Hiyuki joins the team, remove all stacks of Glacio Chafe from the targets. When Hiyuki leaves the team, if there is no other Resonator in the team who can convert Glacio Chafe into Glacio Bite, all enemies' Glacio Bite stacks are cleared.\n\nPresent Self\nHiyuki starts in Present Self. While in Present Self, casting certain skills restores Dedication.\n\nForeclaimed Self\nHiyuki enters Foreclaimed Self after casting Foreclaiming: Inward Vision. While in Foreclaimed Self, Hiyuki unlocks new moves and restores Frostheart through certain attacks.\n\nIai Stance\nIf Hiyuki has at least 100 points of Frostheart, performing any of the following actions causes her to flash backward at the cost of STA and enter Iai Stance:\n- Dodge after casting any Normal Attacks - Foreclaimed Self other than Heavy Attack - Bitterfrost: Foreclaimed Self, Frostblight: Jade Cleave, Frostblight: Petalfall, Basic Attack - Iai, or Intro Skill - Frostedge.\n- Hold Resonance Skill within a certain period after casting Frostblight: Jade Cleave or Frostblight: Petalfall.\nWhile performing the actions above, if there is a valid target within the range and the forward input is held down, Hiyuki instead flashes behind the enemy at the cost of STA and enters Iai Stance.\nHiyuki may enter Iai Stance while airborne. Upon entering the Iai Stance, Hiyuki's mid-air Dodge charges are reset. Iai Stance ends if Hiyuki is switched out.\n\nBasic Attack - Iai\nWithin a certain period after entering Iai Stance, Normal Attack and consume 100 points of Frostheart to cast Basic Attack - Iai, dealing Glacio DMG, considered Resonance Liberation DMG.\nIf Frostheart remains at 100 points or above after casting this skill, Normal Attack within a certain period to cast Basic Attack - Iai again.\nIf Hiyuki is attacked by an enemy within a certain period during Basic Attack - Iai, neutralize this instance of damage and become immune to interruptions for a certain duration afterwards while reducing all incoming DMG by 100%.\nEach time Basic Attack - Iai is cast, if Hiyuki has Frostharden Iai, consume 1 point of Frostharden Iai to inflict 3 stacks of Glacio Chafe on hit, and gain 1 stack of Whiteout Bitterfrost.\n\nDedication\nHiyuki holds up to 300 points of Dedication.\nWhile in Present Self, Dedication may be restored via the following ways:\n- Casting Basic Attack - Present Self Stage 3 restores 100 points of Dedication.\n- Casting Intro Skill - Frostedge restores 200 points of Dedication.\nCasting Resonance Skill - Present Self enhances the next Basic Attack - Present Self Stage 3, which now additionally restores 100 points of Dedication. This effect ends when Hiyuki is switched out.\n\nFrostheart\nHiyuki holds up to 300 points of Frostheart.\nFrostheart is restored while casting Frostblight: Jade Cleave and Frostblight: Petalfall, or when Normal Attacks - Foreclaimed Self other than Heavy Attack - Bitterfrost: Foreclaimed Self hits the target.\n\nFrostharden Iai\nFrostharden Iai has a maximum of 3 points.\nCasting Foreclaiming: Inward Vision grants 3 points of Frostharden Iai.\n\nWhiteout Bitterfrost\nWhiteout Bitterfrost stacks up to 3 times.\nEach time Frostharden Iai is consumed through Basic Attack - Iai, gain 1 stack of Whiteout Bitterfrost.\n\nSnowforged Blade\nSnowforged Blade stacks up to 3 times.\nEach time Heavy Attack - Bitterfrost: Foreclaimed Self is cast, gain 1 stack of Snowforged Blade."
-      }
-    },
     {
       "id": "hiyuki-skill-3",
       "type": "Normal Attack",
@@ -97,6 +74,26 @@
       },
       "description": {
         "en": "Resonance Skill - Present Self\nDeal Glacio DMG.\nCasting this skill enhances the next Basic Attack - Present Self Stage 3, which now restores 100 points of Dedication when cast. Switching to another Resonator ends this effect.\nor hold Normal Attack within a certain period after casting this skill to perform Basic Attack - Present Self Stage 3.\n\nWhile in Foreclaimed Self, Resonance Skill - Present Self is replaced by Frostblight: Jade Cleave and Frostblight: Petalfall:\n\nFrostblight: Jade Cleave\nWhile on the ground, Resonance Skill to pull in nearby targets and deal Glacio DMG, removing the targets' Frostbind.\nThis skill shares a Cooldown with Frostblight: Petalfall.\n\nFrostblight: Petalfall\nWhile in mid-air, Resonance Skill to pull in nearby targets and deal Glacio DMG, removing the targets' Frostbind.\nThis skill shares a Cooldown with Frostblight: Jade Cleave."
+      }
+    },
+    {
+      "id": "hiyuki-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Everfrost Dominion"
+      },
+      "description": {
+        "en": "Glacio Bite\n- While Hiyuki is in the team, Glacio Chafe inflicted by nearby Resonators in the team is converted to Glacio Bite. Every time a new stack of Glacio Bite is inflicted on a target, an instance of Glacio Bite DMG is triggered based on that enemy's current Glacio Bite stack limit. Glacio Bite can be inflicted on frozen targets. Glacio Bite is also considered Glacio Chafe and Glacio Bite DMG is also considered Glacio Chafe DMG.\n- When Foreclaiming: Inward Vision or Basic Attack - Iai hits a target, if the target has no fewer than 10 stacks of Glacio Bite, consume 10 and trigger Frostbind once. \n- When Hiyuki joins the team, remove all stacks of Glacio Chafe from the targets. When Hiyuki leaves the team, if there is no other Resonator in the team who can convert Glacio Chafe into Glacio Bite, all enemies' Glacio Bite stacks are cleared.\n\nPresent Self\nHiyuki starts in Present Self. While in Present Self, casting certain skills restores Dedication.\n\nForeclaimed Self\nHiyuki enters Foreclaimed Self after casting Foreclaiming: Inward Vision. While in Foreclaimed Self, Hiyuki unlocks new moves and restores Frostheart through certain attacks.\n\nIai Stance\nIf Hiyuki has at least 100 points of Frostheart, performing any of the following actions causes her to flash backward at the cost of STA and enter Iai Stance:\n- Dodge after casting any Normal Attacks - Foreclaimed Self other than Heavy Attack - Bitterfrost: Foreclaimed Self, Frostblight: Jade Cleave, Frostblight: Petalfall, Basic Attack - Iai, or Intro Skill - Frostedge.\n- Hold Resonance Skill within a certain period after casting Frostblight: Jade Cleave or Frostblight: Petalfall.\nWhile performing the actions above, if there is a valid target within the range and the forward input is held down, Hiyuki instead flashes behind the enemy at the cost of STA and enters Iai Stance.\nHiyuki may enter Iai Stance while airborne. Upon entering the Iai Stance, Hiyuki's mid-air Dodge charges are reset. Iai Stance ends if Hiyuki is switched out.\n\nBasic Attack - Iai\nWithin a certain period after entering Iai Stance, Normal Attack and consume 100 points of Frostheart to cast Basic Attack - Iai, dealing Glacio DMG, considered Resonance Liberation DMG.\nIf Frostheart remains at 100 points or above after casting this skill, Normal Attack within a certain period to cast Basic Attack - Iai again.\nIf Hiyuki is attacked by an enemy within a certain period during Basic Attack - Iai, neutralize this instance of damage and become immune to interruptions for a certain duration afterwards while reducing all incoming DMG by 100%.\nEach time Basic Attack - Iai is cast, if Hiyuki has Frostharden Iai, consume 1 point of Frostharden Iai to inflict 3 stacks of Glacio Chafe on hit, and gain 1 stack of Whiteout Bitterfrost.\n\nDedication\nHiyuki holds up to 300 points of Dedication.\nWhile in Present Self, Dedication may be restored via the following ways:\n- Casting Basic Attack - Present Self Stage 3 restores 100 points of Dedication.\n- Casting Intro Skill - Frostedge restores 200 points of Dedication.\nCasting Resonance Skill - Present Self enhances the next Basic Attack - Present Self Stage 3, which now additionally restores 100 points of Dedication. This effect ends when Hiyuki is switched out.\n\nFrostheart\nHiyuki holds up to 300 points of Frostheart.\nFrostheart is restored while casting Frostblight: Jade Cleave and Frostblight: Petalfall, or when Normal Attacks - Foreclaimed Self other than Heavy Attack - Bitterfrost: Foreclaimed Self hits the target.\n\nFrostharden Iai\nFrostharden Iai has a maximum of 3 points.\nCasting Foreclaiming: Inward Vision grants 3 points of Frostharden Iai.\n\nWhiteout Bitterfrost\nWhiteout Bitterfrost stacks up to 3 times.\nEach time Frostharden Iai is consumed through Basic Attack - Iai, gain 1 stack of Whiteout Bitterfrost.\n\nSnowforged Blade\nSnowforged Blade stacks up to 3 times.\nEach time Heavy Attack - Bitterfrost: Foreclaimed Self is cast, gain 1 stack of Snowforged Blade."
+      }
+    },
+    {
+      "id": "hiyuki-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Foreclaiming"
+      },
+      "description": {
+        "en": "Foreclaiming: Inward Vision\nForeclaiming: Inward Vision becomes available after casting Heavy Attack - Frost Splinter: Present Self.\nWhile in Present Self, Resonance Liberation to cast this skill, dealing Glacio DMG. Upon casting this skill, gain 3 points of Frostharden Iai, remove 300 points of Dedication and Frostheart. Then, enter Foreclaimed Self and restore 50 points of Frostheart.\nForeclaiming: Inward Vision applies 4 stacks of Glacio Chafe on hit.\nCasting Foreclaiming: Inward Vision does not consume Resonance Energy.\n\nForeclaiming: Blade Liberation\nWhile in Foreclaimed Self, Foreclaiming: Blade Liberation can be cast via the following ways:\n- Resonance Liberation and release to cast Foreclaiming: Blade Liberation. If Hiyuki has 3 points of Snowforged Blade, consume all Snowforged Blade. Otherwise, this cast does not consume Snowforged Blade.\n- Hold Resonance Liberation to enter a charging state. During this state, consume 1 point of Snowforged Blade periodically. Release Resonance Liberation to cast Foreclaiming: Blade Liberation. If no Snowforged Blade is consumed when Resonance Liberation is released, Hiyuki will continue to charge the attack and cast the skill automatically after certain time. Foreclaiming: Blade Liberation will also be cast automatically when Snowforged Blade depletes. \nHiyuki deals Glacio DMG. Each point of Snowforged Blade consumed increases the DMG Multiplier of this attack.\nCasting the skill consumes 300 points of Dedication and Frostheart, and ends Foreclaimed Self."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "3.3",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill→Echo Skill→Heavy Attack→Resonance Liberation→Resonance Skill*2→Normal Attack*5→Dodge→Basic Attack*3→Enhanced Heavy Attack→Hold - Resonance Liberation→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

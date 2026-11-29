@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "2.3",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1507 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1507",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1507 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,18 +45,9 @@
       "note": "Verifies introduced_in = 2.3."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 5,
   "element": "spectro",
-  "weapon_type": "sword",
+  "weapon_type": "rectifier",
   "role_tags": [
     "main-dps"
   ],
@@ -53,30 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/e0d01f1b2ae2b6adfd257c349484d292.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/e0d01f1b2ae2b6adfd257c349484d292.png"
   },
-  "stats": {
-    "hp": 10450,
-    "atk": 435,
-    "def": 1150
-  },
   "skills": [
     {
-      "id": "zani-skill-1",
-      "type": "Forte Circuit",
+      "id": "zani-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "There Will Be A Light"
+        "en": "Routine Negotiation"
       },
       "description": {
-        "en": "Heliacal Ember\n\nWhen Zani is in the team and a nearby Resonator inflicts Spectro Frazzle upon a target, immediately consume all Spectro Frazzle stacks and trigger the corresponding DMG, then convert Spectro Frazzle into an equal number of Heliacal Embers. Every time the conversion happens, Zani obtains Blaze based on the stacks of Heliacal Ember inflicted. Heliacal Ember is capped at 60 stacks, with each stack lasting for 6s. Heliacal Ember stacks are counted toward the Spectro Frazzle stacks for the Eternal Radiance Sonata Effect.\n\n\n\nScorching Light\n\nWhen Zani is in Inferno Mode, Heavy Slash - Daybreak, Heavy Slash - Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash become available, which deal Spectro DMG that is considered both Heavy Attack DMG and Spectro Frazzle DMG.\n\nWhen Blaze is no less than 30, Resonance Skill Standard Defense Protocol is replaced with Resonance Skill Scorching Light.\n\nHold Resonance Skill to enter Ready Stance, during which Zani is immune to interruption. This state ends early when Zani is switched off the field. While in Ready Stance, release Resonance Skill button within a certain time to consume Blaze and perform Heavy Slash - Daybreak.\n\nWhen attacked in a certain time after entering Ready Stance, reduce this instance of damage by 100% and Stagnate nearby targets, then perform Heavy Slash - Lightsmash, consuming Blazes and further reducing their Vibration Strength by 10%. Zani's DMG taken within the next 2s is reduced by 30%.\n\nAfter casting Heavy Slash - Lightsmash, Basic Attack is replaced with Heavy Slash - Nightfall, consuming up to 40 Blazes on hit, with each Blaze increasing the DMG Multiplier of Heavy Slash - Nightfall. If Heavy Slash - Nightfall Stage 1 is interrupted, Basic Attack again to cast Heavy Slash - Nightfall Stage 2.\n\nUpon releasing the button after a certain time or when Ready Stance ends, immediately perform Heavy Slash - Nightfall.\n\nWhen Blaze is no less than 30, Basic Attack is replaced with Heavy Slash - Daybreak. After entering Inferno Mode, casting Basic Attack immediately replaces the current Basic Attack with Resonance Skill Scorching Light. Hold Basic Attack to enter Ready Stance.\n\nAfter performing Heavy Slash - Daybreak, Basic Attack immediately to perform Heavy Slash - Dawning at the cost of Blaze.\n\nAfter performing Heavy Slash - Dawning, Basic Attack is replaced with Heavy Slash - Nightfall.\n\nIf Basic Attack is not replaced with Heavy Slash - Nightfall after a successful Dodge and Zani has no less than 30 Blazes, Normal Attack within a certain time to perform Heavy Slash - Lightsmash at the cost of Blazes.\n\n\n\nRedundant Energy\n\nZani can hold up to 100 Redundant Energy.\n\nObtain Redundant Energy when Normal Attacks hit a target.\n\nObtain Redundant Energy when casting Intro Skill Immediate Execution.\n\nObtain Redundant Energy when casting Resonance Skill Standard Defense Protocol.\n\nObtain Redundant Energy when casting Pinpoint Strike.\n\nCannot obtain Redundant Energy while in Inferno Mode.\n\n\n\nBlaze\n\nBlaze is capped at 100 when not in Inferno Mode.\n\nBlaze is capped at 150 in Inferno Mode.\n\nCasting Targeted Action or Forcible Riposte grants 10 Blazes.\n\nEvery stack of Heliacal Ember converted from Spectro Frazzle grants 5 Blazes.\n\nCasting Resonance Liberation Rekindle grants 50 Blazes."
-      }
-    },
-    {
-      "id": "zani-skill-2",
-      "type": "Resonance Liberation",
-      "names": {
-        "en": "Between Dawn and Dusk"
-      },
-      "description": {
-        "en": "Rekindle\n\nDeal Spectro DMG and enter Inferno Mode, increasing Max Blaze from 100 to 150 and granting 50 Blazes. When in Inferno Mode, the DMG Multiplier of Basic Attack is increased.\n\n\n\nThe Last Stand\n\nWhen in Inferno Mode, Resonance Liberation The Last Stand becomes available when Blaze is lower than 30 or after 8s in Inferno Mode.\n\nCasting Resonance Liberation The Last Stand deals Spectro DMG and ends the Inferno Mode."
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks to deal Spectro DMG.\n\nAfter performing Basic Attack Stage 3, Normal Attack at the right time to perform Basic Attack Breakthrough, which can be followed by Basic Attack Stage 4 by Normal Attack again.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Spectro DMG. Normal Attack within a certain time to perform Basic Attack Stage 3.\n\nMid-air Attack\n\nConsume STA to perform a plunging attack, dealing Spectro DMG. Normal Attack within a certain time to perform Basic Attack Stage 3.\n\nDodge Counter\n\nNormal Attack within a certain time after a successful Dodge to attack the target, dealing Spectro DMG. Then Normal Attack at the right time to cast Basic Attack Breakthrough."
       }
     },
     {
@@ -86,17 +73,27 @@
         "en": "Restless Watch"
       },
       "description": {
-        "en": "Standard Defense Protocol\n\nAttack the target to deal Spectro DMG and enter a block stance. This state ends early if Zani is switched off the field. Normal Attack within a certain time to perform Basic Attack Stage 3, recovering 10 points of Redundant Energy and Stagnating the target on hit.\n\nWhen attacked by an enemy while in block stance, reduce this instance of damage by 100% and Stagnate nearby targets, then cast Pinpoint Strike, dealing Spectro DMG and further reducing their Vibration Strength by 5%. DMG taken by Zani is reduced by 30% within the next 2s.\n\n\n\nCrisis Response Protocol\n\nWhen Zani is not in Inferno Mode and has full Redundant Energy, her Resonance Skill is replaced with Resonance Skill Crisis Response Protocol.\n\nHold Resonance Skill to enter Ready Stance. While in Ready Stance, Zani is immune to interruption. This state ends early if Zani is switched off the field. After releasing Resonance Skill button or when the stance duration ends, consume all Redundant Energy to cast Targeted Action, dealing Spectro DMG, which is also considered Spectro Frazzle DMG.\n\nWhen attacked by an enemy in while in Ready Stance, reduce this instance of damage by 100% and consume all Redundant Energy to cast Forcible Riposte, dealing Spectro DMG (also considered Spectro Frazzle DMG), Stagnating the target, and further reducing their Vibration Strength by 5%. DMG taken by Zani is reduced by 30% within the next 2s.\n\nCasting Targeted Action or Forcible Riposte sends Zani into Sunburst mode and inflicts a stack of Heliacal Ember upon the target on hit. The last stage of the attack recovers Blaze.\n\n\n\nSunburst\n\nThe Spectro Frazzle DMG dealt by Zani to the target is Amplified by 20%."
+        "en": "Standard Defense Protocol\n\nAttack the target to deal Spectro DMG and enter a block stance. This state ends early if Zani is switched off the field. Normal Attack within a certain time to perform Basic Attack Stage 3, recovering 10 points of Redundant Energy and Stagnating the target on hit.\n\nWhen attacked by an enemy while in block stance, reduce this instance of damage by 100% and Stagnate nearby targets, then cast Pinpoint Strike, dealing Spectro DMG and further reducing their Vibration Strength by 5%. DMG taken by Zani is reduced by 30% within the next 2s.\n\nCrisis Response Protocol\n\nWhen Zani is not in Inferno Mode and has full Redundant Energy, her Resonance Skill is replaced with Resonance Skill Crisis Response Protocol.\n\nHold Resonance Skill to enter Ready Stance. While in Ready Stance, Zani is immune to interruption. This state ends early if Zani is switched off the field. After releasing Resonance Skill button or when the stance duration ends, consume all Redundant Energy to cast Targeted Action, dealing Spectro DMG, which is also considered Spectro Frazzle DMG.\n\nWhen attacked by an enemy in while in Ready Stance, reduce this instance of damage by 100% and consume all Redundant Energy to cast Forcible Riposte, dealing Spectro DMG (also considered Spectro Frazzle DMG), Stagnating the target, and further reducing their Vibration Strength by 5%. DMG taken by Zani is reduced by 30% within the next 2s.\n\nCasting Targeted Action or Forcible Riposte sends Zani into Sunburst mode and inflicts a stack of Heliacal Ember upon the target on hit. The last stage of the attack recovers Blaze.\n\nSunburst\n\nThe Spectro Frazzle DMG dealt by Zani to the target is Amplified by 20%."
       }
     },
     {
-      "id": "zani-skill-4",
-      "type": "Normal Attack",
+      "id": "zani-skill-1",
+      "type": "Forte Circuit",
       "names": {
-        "en": "Routine Negotiation"
+        "en": "There Will Be A Light"
       },
       "description": {
-        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks to deal Spectro DMG.\n\nAfter performing Basic Attack Stage 3, Normal Attack at the right time to perform Basic Attack Breakthrough, which can be followed by Basic Attack Stage 4 by Normal Attack again.\n\n\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Spectro DMG. Normal Attack within a certain time to perform Basic Attack Stage 3.\n\n\n\nMid-air Attack\n\nConsume STA to perform a plunging attack, dealing Spectro DMG. Normal Attack within a certain time to perform Basic Attack Stage 3.\n\n\n\nDodge Counter\n\nNormal Attack within a certain time after a successful Dodge to attack the target, dealing Spectro DMG. Then Normal Attack at the right time to cast Basic Attack Breakthrough."
+        "en": "Heliacal Ember\n\nWhen Zani is in the team and a nearby Resonator inflicts Spectro Frazzle upon a target, immediately consume all Spectro Frazzle stacks and trigger the corresponding DMG, then convert Spectro Frazzle into an equal number of Heliacal Embers. Every time the conversion happens, Zani obtains Blaze based on the stacks of Heliacal Ember inflicted. Heliacal Ember is capped at 60 stacks, with each stack lasting for 6s. Heliacal Ember stacks are counted toward the Spectro Frazzle stacks for the Eternal Radiance Sonata Effect.\n\nScorching Light\n\nWhen Zani is in Inferno Mode, Heavy Slash - Daybreak, Heavy Slash - Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash become available, which deal Spectro DMG that is considered both Heavy Attack DMG and Spectro Frazzle DMG.\n\nWhen Blaze is no less than 30, Resonance Skill Standard Defense Protocol is replaced with Resonance Skill Scorching Light.\n\nHold Resonance Skill to enter Ready Stance, during which Zani is immune to interruption. This state ends early when Zani is switched off the field. While in Ready Stance, release Resonance Skill button within a certain time to consume Blaze and perform Heavy Slash - Daybreak.\n\nWhen attacked in a certain time after entering Ready Stance, reduce this instance of damage by 100% and Stagnate nearby targets, then perform Heavy Slash - Lightsmash, consuming Blazes and further reducing their Vibration Strength by 10%. Zani's DMG taken within the next 2s is reduced by 30%.\n\nAfter casting Heavy Slash - Lightsmash, Basic Attack is replaced with Heavy Slash - Nightfall, consuming up to 40 Blazes on hit, with each Blaze increasing the DMG Multiplier of Heavy Slash - Nightfall. If Heavy Slash - Nightfall Stage 1 is interrupted, Basic Attack again to cast Heavy Slash - Nightfall Stage 2.\n\nUpon releasing the button after a certain time or when Ready Stance ends, immediately perform Heavy Slash - Nightfall.\n\nWhen Blaze is no less than 30, Basic Attack is replaced with Heavy Slash - Daybreak. After entering Inferno Mode, casting Basic Attack immediately replaces the current Basic Attack with Resonance Skill Scorching Light. Hold Basic Attack to enter Ready Stance.\n\nAfter performing Heavy Slash - Daybreak, Basic Attack immediately to perform Heavy Slash - Dawning at the cost of Blaze.\n\nAfter performing Heavy Slash - Dawning, Basic Attack is replaced with Heavy Slash - Nightfall.\n\nIf Basic Attack is not replaced with Heavy Slash - Nightfall after a successful Dodge and Zani has no less than 30 Blazes, Normal Attack within a certain time to perform Heavy Slash - Lightsmash at the cost of Blazes.\n\nRedundant Energy\n\nZani can hold up to 100 Redundant Energy.\n\nObtain Redundant Energy when Normal Attacks hit a target.\n\nObtain Redundant Energy when casting Intro Skill Immediate Execution.\n\nObtain Redundant Energy when casting Resonance Skill Standard Defense Protocol.\n\nObtain Redundant Energy when casting Pinpoint Strike.\n\nCannot obtain Redundant Energy while in Inferno Mode.\n\nBlaze\n\nBlaze is capped at 100 when not in Inferno Mode.\n\nBlaze is capped at 150 in Inferno Mode.\n\nCasting Targeted Action or Forcible Riposte grants 10 Blazes.\n\nEvery stack of Heliacal Ember converted from Spectro Frazzle grants 5 Blazes.\n\nCasting Resonance Liberation Rekindle grants 50 Blazes."
+      }
+    },
+    {
+      "id": "zani-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Between Dawn and Dusk"
+      },
+      "description": {
+        "en": "Rekindle\n\nDeal Spectro DMG and enter Inferno Mode, increasing Max Blaze from 100 to 150 and granting 50 Blazes. When in Inferno Mode, the DMG Multiplier of Basic Attack is increased.\n\nThe Last Stand\n\nWhen in Inferno Mode, Resonance Liberation The Last Stand becomes available when Blaze is lower than 30 or after 8s in Inferno Mode.\n\nCasting Resonance Liberation The Last Stand deals Spectro DMG and ends the Inferno Mode."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "2.3",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Basic Attack*3 → Enhanced Resonance Skill → Resonance Liberation → Basic Attack*6 → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }

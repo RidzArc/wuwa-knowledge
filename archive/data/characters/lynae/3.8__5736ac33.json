@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "id": "lynae",
+  "entity_type": "character",
+  "names": {
+    "en": "Lynae"
+  },
+  "summary": {
+    "en": "Lynae is a 5-star Spectro Pistols Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "introduced_in": "3.0",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-23",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1509 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1509",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Lynae — Version 3.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.0."
+    }
+  ],
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  },
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/acd70405164cb93b7dffe29fb3f6acb8.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/acd70405164cb93b7dffe29fb3f6acb8.png"
+  },
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "skills": [
+    {
+      "id": "lynae-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Chromaticity Modeling"
+      },
+      "description": {
+        "en": "Optical Sampling Stage\nLynae is in \"Optical Sampling Stage\" by default. While in this state, \"Overflow\" recovers during certain skills.\n\nKaleidoscopic Parade\nCasting Basic Attack - Spark Collision sends Lynae into \"Kaleidoscopic Parade\". In this state, Lynae continuously recovers \"Lumiflow\" while moving on the ground or during certain periods of certain skills. Lynae will not Walk during this state, and her Running and Sprinting will be replaced by the faster Free Skating and Speed Skating.\n\nBasic Attack - Polychrome Leap\nWhile in \"Kaleidoscopic Parade\", with at least 1/3 of the max \"Lumiflow\", Jump is replaced by Basic Attack - Polychrome Leap.\nConsume 1/3 of the max \"Lumiflow\" to deal Spectro DMG. Inflict \"Photochromic Flux\" on targets hit. Successful Dodges can be triggered within a certain time during this skill. While airborne, Basic Attack - Polychrome Leap chains up to 3 stages. Switching to another Resonator resets the combo.\nWhile in combat, each stage of Basic Attack - Polychrome Leap cast recovers 1 point of \"True Color\".\nWithin a certain time after Basic Attack - Polychrome Leap Stage 1 Normal Attack on the ground to cast Kaleidoscopic Parade - Basic Attack Stage 2.\nCasting Basic Attack - Polychrome Leap Stage 2 also pulls in nearby targets.\n\nBasic Attack - Iridescent Splash\nDuring \"Kaleidoscopic Parade\", when Lynae is in mid-air with 3 points of \"True Color\", and Basic Attack - Visual Impact is on cooldown, Normal Attack or Resonance Skill to deal Spectro DMG and inflict \"Photochromic Flux\" on targets hit.\nThis skill consumes 3 points of \"True Color\".\nNormal Attack within a certain time during this skill to cast Kaleidoscopic Parade - Basic Attack Stage 2.\n\nBasic Attack - Visual Impact\nDuring \"Kaleidoscopic Parade\", when Lynae is in mid-air with 3 points of \"True Color\", and this skill is not on cooldown, Normal Attack or Resonance Skill to deal Spectro DMG and inflict \"Photochromic Flux\" on targets hit.\nThis skill consumes 3 points of \"True Color\" and grants all nearby Resonators in the team 40 points of Tune Break Boost for 30s.\nNormal Attack within a certain time during this skill to cast Kaleidoscopic Parade - Basic Attack Stage 2. \n\nResonance Mode\nInflict \"Photochromic Flux\" when hitting a target with Basic Attack - Polychrome Leap, Basic Attack - Iridescent Splash, Basic Attack - Visual Impact and Intro Skill - Time to Show Some Colors!.\nLynae can switch between Resonance Mode - Tune Rupture and Resonance Mode - Tune Strain:\n- When in Resonance Mode - Tune Rupture, \"Photochromic Flux\" inflicts \"Tune Rupture - Shifting\" on targets for 25s.\n- When in Resonance Mode - Tune Strain, \"Photochromic Flux\" inflicts \"Tune Strain - Shifting\" on targets for 25s.\n\nTune Rupture Response - Spectral Analysis\nDeal an instance of Spectro DMG, considered Tune Rupture DMG, to targets within range affected by \"Tune Rupture - Interfered\".\n\nOverflow\nLynae can hold up to 120 points of Overflow.\nWhile in \"Optical Sampling Stage\", \"Overflow\" recovers during Basic Attack, Lynae-Style Palettes, Mid-air Attack, and Dodge Counter, or when Intro Skill is cast.\nWhen \"Overflow\" is full, Basic Attack - Spark Collision becomes available.\nCasting Basic Attack - Spark Collision removes all \"Overflow\".\n\nLumiflow\nLynae can hold up to 120 points of Lumiflow.\nDuring \"Kaleidoscopic Parade\":\n- Restore 20% of Lumiflow per second when Lynae is moving on the ground/climbing, or performs a successful Dodge on the ground, or within a certain time during Kaleidoscopic Parade - Basic Attack, Kaleidoscopic Parade - Ground Heavy Attack, Kaleidoscopic Parade - Mid-air Heavy Attack, Kaleidoscopic Parade - Dodge Counter, Additive Color, ground Dodge, Intro Skill, or Basic Attack - To a Vivid Tomorrow!.\n- Lumiflow starts to deplete by 20% per second while Lynae is staying still on the ground/climbing/swimming or off the field, or after a certain time following the use of the skills listed above.\n- \"Lumiflow\" does not change while Lynae is not in any of the states described above.\nExiting \"Kaleidoscopic Parade\" removes all \"Lumiflow\".\nWith 120 points of \"Lumiflow\", Lynae's roller skating speed further increases. Speed Skating consumes STA over time.\n\nTrue Color\nLynae can hold up to 3 points of True Color.\nDuring combat, each time Basic Attack - Polychrome Leap is cast, gain 1 point of \"True Color\". With 3 points of \"True Color\", Basic Attack - Iridescent Splash and Basic Attack - Visual Impact become available.\nExiting \"Kaleidoscopic Parade\" removes all \"True Color\"."
+      }
+    },
+    {
+      "id": "lynae-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Prismatic Overblast"
+      },
+      "description": {
+        "en": "Deal Spectro DMG. Casting this skill increases the DMG dealt by all nearby Resonators in the team by 24% for 30s.\n\nBasic Attack - To a Vivid Tomorrow!\nNormal Attack within a certain time after casting Resonance Liberation - Prismatic Overblast to cast Basic Attack - To a Vivid Tomorrow!, dealing Spectro DMG.\nWhile in \"Kaleidoscopic Parade\", Normal Attack within a certain time during the skill to cast Kaleidoscopic Parade - Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "lynae-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Chroma Drift"
+      },
+      "description": {
+        "en": "Basic Attack\nor hold Normal Attack to perform up to 3 consecutive attacks, dealing Spectro DMG.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Spectro DMG.\n\nBasic Attack - Spark Collision\nWith full \"Overflow\" in the \"Optical Sampling Stage\", hold Normal Attack to enter a charging state.\nDuring this state, 15 points of \"Overflow\" will be converted to 12.5% of \"Lumiflow\" every 0.2s. Lynae is immune to interruption and takes 0.5 less DMG.\nUpon releasing Normal Attack or when \"Lumiflow\" is full, Lynae casts Spark Collision of varying strengths based on the ratio of \"Lumiflow\", dealing Spectro DMG:\n- Spark Collision Lv. 1: \"Lumiflow\" <50%\n- Spark Collision Lv. 2: 50% ≤ \"Lumiflow\" < 100%\n- Spark Collision Lv. 3: \"Lumiflow\"=100%\n\nKaleidoscopic Parade - Basic Attack\nWhile in \"Kaleidoscopic Parade\", Basic Attack is replaced with Kaleidoscopic Parade - Basic Attack.\nPerform up to 5 consecutive attacks, dealing Spectro DMG.\nWith 120 points of \"Lumiflow\", Kaleidoscopic Parade - Basic Attack Stage 1 & 4 track enemies in a greater distance.\n\nKaleidoscopic Parade - Ground Heavy Attack\nWhile in \"Kaleidoscopic Parade\", hold Normal Attack on the ground to cast this skill. Consume STA to continuously attack the target, dealing Spectro DMG, considered Basic Attack DMG. Release to cast Kaleidoscopic Parade - Graffiti Blast, dealing Spectro DMG, considered Basic Attack DMG.\n\nKaleidoscopic Parade - Mid-air Heavy Attack\nWhile in \"Kaleidoscopic Parade\", hold Normal Attack in mid-air to cast this skill. Consume STA to attack the target, dealing Spectro DMG, considered Basic Attack DMG.\nCannot gain new charges while in the air. The available charges reset when Lynae is the active Resonator and is on the ground.\n\nKaleidoscopic Parade - Mid-air Attack\nWhile in \"Kaleidoscopic Parade\", Mid-air Attack is replaced with Kaleidoscopic Parade - Mid-air Attack.\nConsume STA to perform Plunging Attack, dealing Spectro DMG.\n\nKaleidoscopic Parade - Dodge Counter\nWhile in \"Kaleidoscopic Parade\", Dodge Counter is replaced with Kaleidoscopic Parade - Dodge Counter.\nNormal Attack right after a successful Dodge to attack the target, dealing Spectro DMG.\nWhile in \"Kaleidoscopic Parade\", Normal Attack shortly after casting this skill to cast Kaleidoscopic Parade - Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "lynae-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Lynae-Style Palettes"
+      },
+      "description": {
+        "en": "Lynae-Style Palettes\nResonance Skill to deal Spectro DMG. \nWhile in \"Kaleidoscopic Parade\", hold Resonance Skill to attack the target, dealing Spectro DMG and exiting the \"Kaleidoscopic Parade\". \nNormal Attack within a certain time after this skill to cast Basic Attack Stage 2.\nLynae-Style Palettes and Additive Color share a cooldown.\n\nAdditive Color\nDuring \"Kaleidoscopic Parade\", Resonance Skill on the ground to attack the target, dealing Spectro DMG.\nWithin a certain time during the skill, Normal Attack to cast Kaleidoscopic Parade - Basic Attack Stage 2.\nLynae-Style Palettes and Additive Color share a cooldown."
+      }
+    },
+    {
+      "id": "lynae-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Time to Show Some Colors!"
+      },
+      "description": {
+        "en": "Deal Spectro DMG, inflicting \"Photochromic Flux\" on targets hit.\nWhile in \"Optical Sampling Stage\", casting this skill recovers 100 points of \"Overflow\"."
+      }
+    },
+    {
+      "id": "lynae-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Colors Never Fade!"
+      }
+    },
+    {
+      "id": "lynae-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "\"Adaptive Optics: Everyday Applications\""
+      }
+    },
+    {
+      "id": "lynae-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Let's Hit the Road!"
+      }
+    },
+    {
+      "id": "lynae-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Spectral Analysis"
+      }
+    }
+  ],
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The DMG Multiplier of Basic Attack - Polychrome Leap is increased by 120%.\nThe duration of \"Spray Paint\" is increased by 100%. Targets within the range of \"Spray Paint\" are pulled in towards the center every 6s.\nLynae is now immune to interruptions during Basic Attack - Polychrome Leap and Basic Attack - Visual Impact.\nDuring \"Optical Sampling Stage\", after staying in a non-combat state for 2s, restore 120 points of \"Overflow\" every 2s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Gain 25% All DMG Amplification.\nOutro Skill gains the following effect:\nCasting Outro Skill now additionally grants the incoming Resonator 25% All DMG Amplification for 14s or until the Resonator is switched out."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Basic Attack - Visual Impact and Basic Attack - Iridescent Splash is increased by 90%.\nWhile Lynae is in combat, when \"Lumiflow\" is at least 120 points, gain 1 stack of Premixed Hue every 1s, up to 25 stacks. Each stack of Premixed Hue increases the Spectro DMG Bonus of Additive Color by 55%. No Premixed Hue is gained while casting Additive Color. When Additive Color ends, remove all stacks of Premixed Hue. Lynae loses a stack of Premixed Hue every 0.5s when \"Lumiflow\" is below 120 points.\nWhile Lynae is out of combat, with at least 120 points of \"Lumiflow\", gain 1 stack of Premixed Hue every 0.5s; when \"Lumiflow\" is below 120 points, lose 1 stack of Premixed Hue every 1s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "ATK is increased by 20%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation - Prismatic Overblast is increased by 70%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Each time Kaleidoscopic Parade - Graffiti Blast or Kaleidoscopic Parade - Mid-air Heavy Attack is cast, Lynae gains 1 stack of Color of Soul, up to 3 stacks. Each stack of Color of Soul increases the DMG the target takes from Basic Attack - Iridescent Splash and Basic Attack - Visual Impact by 30%. After casting Basic Attack - Iridescent Splash or Basic Attack - Visual Impact, all stacks of Color of Soul are removed.\nCasting Basic Attack - Polychrome Leap resets the charges of Kaleidoscopic Parade - Mid-air Heavy Attack.\nLynae is immune to interruptions, and DMG taken is reduced by 30% during Kaleidoscopic Parade - Mid-air Heavy Attack.\nLynae now stays in \"Kaleidoscopic Parade\" after casting Outro Skill - Let's Hit the Road!.\nThe \"Lumiflow\" upper limit is increased from 120 to 360. At the max limit, Lynae's roller skating speed further increases.\nIf Intro Skill is cast during \"Kaleidoscopic Parade\", restore 120 points of \"Lumiflow\"."
+      }
+    }
+  ],
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Resonance Skill → Hold - Basic Attack (Charge) → Jump*3 → Enhanced Resonance Skill/Basic Attack → Resonance Liberation → Outro Skill"
+  }
+}

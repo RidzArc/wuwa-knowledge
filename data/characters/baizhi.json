@@ -10,10 +10,21 @@
   },
   "record_status": "verified",
   "fact_class": "official",
-  "introduced_in": "1.0",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-11-23",
+  "last_verified_at": "2026-11-29",
   "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1103 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1103",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /introduction/info?roleGbId=1103 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
@@ -34,15 +45,6 @@
       "note": "Verifies introduced_in = 1.0."
     }
   ],
-  "field_provenance": {
-    "/introduced_in": {
-      "fact_class": "community_verified",
-      "source_ids": [
-        "senseos-wuwa"
-      ],
-      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
-    }
-  },
   "rarity": 4,
   "element": "glacio",
   "weapon_type": "rectifier",
@@ -53,20 +55,15 @@
     "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/a47bcae3046ffd93badb14bfa62ca24c.png",
     "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/a47bcae3046ffd93badb14bfa62ca24c.png"
   },
-  "stats": {
-    "hp": 9500,
-    "atk": 365,
-    "def": 1080
-  },
   "skills": [
     {
-      "id": "baizhi-skill-1",
-      "type": "Resonance Liberation",
+      "id": "baizhi-skill-4",
+      "type": "Normal Attack",
       "names": {
-        "en": "Momentary Union"
+        "en": "Destined Promise"
       },
       "description": {
-        "en": "Baizhi summons You'tan to heal all characters on nearby teams, generating 4 stacks of Remnant Entities.\n\n\n\nRemnant Entities\n\nRemnant Entities follow the active team members. 1 stack(s) of Remnant Entities are automatically consumed to perform Coordinated Attacks every 2.5s, dealing Glacio DMG on hit while healing all characters of the team when the active character is within the range."
+        "en": "Basic Attack\n\nBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\n\nBaizhi continuously consumes STA to command You'tan to attack enemies, dealing Glacio DMG. During Heavy Attack, Baizhi can command You'tan to move.\n\nMid-air Attack\n\nBaizhi consumes STA and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
       }
     },
     {
@@ -86,17 +83,17 @@
         "en": "Cycle of Life"
       },
       "description": {
-        "en": "You'tan\n\nA Remnant Creature that answers to Baizhi's mind and desires while sharing all her stats. You'tan goes back to Baizhi when Baizhi dodges.\n\n\n\nConcentration\n\nBaizhi consumes all \"Concentration\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously heal all Resonators on nearby teams. Each 1 \"Concentration\" consumed provides 1 healing. The healing happens every 2s.\n\nWhen Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy.\n\nWhen Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.\n\n\n\nForte Gauge: Concentration\n\nBaizhi can hold up to 4 \"Concentration\".\n\nBaizhi obtains 1 \"Concentration\" for every Basic Attack on hit."
+        "en": "You'tan\n\nA Remnant Creature that answers to Baizhi's mind and desires while sharing all her stats. You'tan goes back to Baizhi when Baizhi dodges.\n\nConcentration\n\nBaizhi consumes all \"Concentration\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously heal all Resonators on nearby teams. Each 1 \"Concentration\" consumed provides 1 healing. The healing happens every 2s.\n\nWhen Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy.\n\nWhen Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.\n\nForte Gauge: Concentration\n\nBaizhi can hold up to 4 \"Concentration\".\n\nBaizhi obtains 1 \"Concentration\" for every Basic Attack on hit."
       }
     },
     {
-      "id": "baizhi-skill-4",
-      "type": "Normal Attack",
+      "id": "baizhi-skill-1",
+      "type": "Resonance Liberation",
       "names": {
-        "en": "Destined Promise"
+        "en": "Momentary Union"
       },
       "description": {
-        "en": "Basic Attack\n\nBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio DMG.\n\n\n\nHeavy Attack\n\nBaizhi continuously consumes STA to command You'tan to attack enemies, dealing Glacio DMG. During Heavy Attack, Baizhi can command You'tan to move.\n\n\n\nMid-air Attack\n\nBaizhi consumes STA and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio DMG.\n\n\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
+        "en": "Baizhi summons You'tan to heal all characters on nearby teams, generating 4 stacks of Remnant Entities.\n\nRemnant Entities\n\nRemnant Entities follow the active team members. 1 stack(s) of Remnant Entities are automatically consumed to perform Coordinated Attacks every 2.5s, dealing Glacio DMG on hit while healing all characters of the team when the active character is within the range."
       }
     },
     {
@@ -138,6 +135,11 @@
       }
     }
   ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
   "sequence_nodes": [
     {
       "node": "S1",
@@ -176,7 +178,17 @@
       }
     }
   ],
+  "introduced_in": "1.0",
   "combat_combo": {
     "en": "Basic Combo：Intro Skill → Resonance Liberation → Basic Attack*4 → Resonance Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
   }
 }
