@@ -222,5 +222,5 @@ def collect(root: Path, dry_run: bool = False) -> dict:
         if old != text:
             written.append(target.relative_to(root).as_posix())
             if not dry_run:
-                target.write_text(text, "utf-8")
+                target.write_text(text, encoding="utf-8", newline="\n")
     return {"collector": "kuro-guide-resonators", "retrieved_at": retrieved_at, "roles_seen": len(ids), "written": written}

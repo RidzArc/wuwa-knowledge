@@ -64,7 +64,7 @@ def main() -> int:
             return 1
         print("manifest.json is up to date")
         return 0
-    target.write_text(text, "utf-8")
+    target.write_text(text, encoding="utf-8", newline="\n")
     print(f"wrote manifest.json ({manifest['counts']['total']} records)")
     return 0
 

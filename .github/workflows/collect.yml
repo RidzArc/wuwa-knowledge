@@ -84,10 +84,18 @@ jobs:
           git push -f origin "$branch"
           existing=$(gh pr list --head "$branch" --json number --jq '.[0].number')
           body='Automated candidates in `inbox/` require human review. Mode 1 auto-promoted only safe official-source changes; remaining candidates are sensitive, non-official, ambiguous, or touched protected fields. Review sources/facts, then promote with `python tools/promote.py --allow-update` as appropriate.'
+          set +e
           if [ -n "$existing" ]; then
             gh pr edit "$existing" --title "Review collected candidates (run ${GITHUB_RUN_ID})" --body "$body"
+            rc=$?
           else
             gh pr create --base main --head "$branch" \
               --title "Review collected candidates (run ${GITHUB_RUN_ID})" \
               --body "$body"
+            rc=$?
+          fi
+          set -e
+          if [ "$rc" -ne 0 ]; then
+            echo "::warning::Could not create/update PR (repo setting may block Actions PR creation). Branch pushed: $branch"
+            echo "Enable: Settings -> Actions -> General -> Workflow permissions -> Allow GitHub Actions to create and approve pull requests"
           fi
