@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "yangyang-xuanling",
+  "entity_type": "character",
+  "names": {
+    "en": "Yangyang: Xuanling"
+  },
+  "summary": {
+    "en": "Yangyang: Xuanling is a 5-star Havoc Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-29",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1610 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-29",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1610",
+      "retrieved_at": "2026-11-29",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1610 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1610",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Yangyang: Xuanling — Version 3.5",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/55b3b96fcdfc9942bff4bf963ce2bf96/605b547fe33aa6a8ffd6db8c94e24ada.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/46a2036c6e6e5a89133570f18abe6d7f/605b547fe33aa6a8ffd6db8c94e24ada.png"
+  },
+  "skills": [
+    {
+      "id": "yangyang-xuanling-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Succor and Smite"
+      },
+      "description": {
+        "en": "Basic Attack - Azure Sword Stance\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack repeatedly or hold it down to consume Melody and perform up to 4 consecutive attacks, dealing Havoc DMG. While Melody is not depleted, the Energy Regen is increased by 20% when Basic Attack - Azure Sword Stance deals damage.\nBasic Attack - Azure Sword Stance Stage 4 applies 1 stack of Havoc Bane to the targets hit.\n\nBasic Attack - Feather Sword Stance\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack repeatedly or hold it down to consume Melody and perform up to 4 consecutive attacks, dealing Havoc DMG. While Melody is not depleted, the Energy Regen is increased by 20% when Basic Attack - Feather Sword Stance deals damage.\nBasic Attack - Feather Sword Stance Stage 4 applies 1 stack of Havoc Bane to the targets hit.\n\nMid-air Attack - Azure Sword Stance\nConsume STA to perform a Plunging Attack, consuming Melody and dealing Havoc DMG.\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after casting this skill triggers Basic Attack - Azure Sword Stance Stage 2.\n\nMid-air Attack - Feather Sword Stance\nConsume STA to perform a Plunging Attack, consuming Melody and dealing Havoc DMG.\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after casting this skill triggers Basic Attack - Feather Sword Stance Stage 2.\n\nDodge Counter - Azure Sword Stance\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after a successful Dodge consumes Melody to attack the target, dealing Havoc DMG.\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after casting this skill triggers Basic Attack - Azure Sword Stance Stage 3.\nCasting Dodge Counter - Azure Sword Stance counts as casting Basic Attack - Azure Sword Stance Stage 2.\n\nDodge Counter - Feather Sword Stance\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after a successful Dodge consumes Melody to attack the target, dealing Havoc DMG.\n{Cus:Ipt,Touch=Tapping PC=Pressing Gamepad=Pressing} Normal Attack within a short time after casting this skill triggers Basic Attack - Feather Sword Stance Stage 3.\nCasting Dodge Counter - Feather Sword Stance counts as casting Basic Attack - Feather Sword Stance Stage 2."
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Feather's Edge"
+      },
+      "description": {
+        "en": "Sword Stance Switch\nWhile in Azure Sword Stance, {Cus:Ipt,Touch=tap PC=press Gamepad=press} Resonance Skill to switch to Feather Sword Stance and perform Basic Attack - Feather Sword Stance Stage 1, dealing Havoc DMG.\n\nWhile in Feather Sword Stance, {Cus:Ipt,Touch=tap PC=press Gamepad=press} Resonance Skill to switch to Azure Sword Stance and perform Basic Attack - Azure Sword Stance Stage 1, dealing Havoc DMG.\n\nSword Stance Switch: Azure\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Resonance Skill within a short time after casting Basic Attack - Feather Sword Stance to switch to Azure Sword Stance and cast Sword Stance Switch: Azure, dealing Havoc DMG, considered Heavy Attack DMG.\nA successful Dodge can be triggered within a short time into the action of this skill, which consumes 50 Melody.\nAfter casting this skill, the Basic Attack cycle will not reset for a short time.\n\nSword Stance Switch: Feather\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Resonance Skill within a short time after casting Basic Attack - Azure Sword Stance to switch to Feather Sword Stance and cast Sword Stance Switch: Feather, dealing Havoc DMG, considered Heavy Attack DMG.\nA successful Dodge can be triggered within a short time into the action of this skill, which consumes 50 Melody.\nAfter casting this skill, the Basic Attack cycle will not reset for a short time."
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "The Way of Ten Thousand Voices"
+      },
+      "description": {
+        "en": "Resonance Skill - Sword Stance Flow: Azure\nYangyang: Xuanling is in Azure Sword Stance by default. When Melody is depleted while in Feather Sword Stance, Resonance Skill - Feather's Edge is replaced by Resonance Skill - Sword Stance Flow: Azure.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Resonance Skill to switch to Azure Sword Stance and cast Resonance Skill - Sword Stance Flow: Azure, dealing Havoc DMG and restoring 100 {Cus:Sap,S=point P=points SapTag=0} of Melody and 1 {Cus:Sap,S=point P=points SapTag=1} of Azure Plume. This instance of DMG is considered Heavy Attack DMG.\nWhen Resonance Skill - Sword Stance Flow: Azure hits the target, consume 1 {Cus:Sap,S=stack P=stacks SapTag=2} of Havoc Bane on the target.\nThe Basic Attack - Feather Sword Stance cycle is not reset within a short time after casting Resonance Skill - Sword Stance Flow: Azure. If casting Resonance Skill - Sword Stance Flow: Azure resets the cycle, summon a Wraith of Sound to finish the current attack and deal a fixed instance of Havoc DMG, considered Basic Attack DMG, which is not affected by any DMG Bonus effects and does not inflict Havoc Bane.\nSuccessful Dodge can be triggered within a short time into the action of this skill, which consumes 50 {Cus:Sap,S=point P=points SapTag=3} of Melody.\n\nResonance Skill - Sword Stance Flow: Feather\nWhen Melody is depleted while in Azure Sword Stance, Resonance Skill - Feather's Edge is replaced by Resonance Skill - Sword Stance Flow: Feather.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Resonance Skill to switch to Feather Sword Stance and cast Resonance Skill - Sword Stance Flow: Feather, dealing Havoc DMG and restoring 100 {Cus:Sap,S=point P=points SapTag=4} of Melody and 1 {Cus:Sap,S=point P=points SapTag=5} of Azure Plume. This instance of DMG is considered Heavy Attack DMG.\nWhen Resonance Skill - Sword Stance Flow: Feather hits, consume 1 {Cus:Sap,S=stack P=stacks SapTag=6} of Havoc Bane on the target.\nThe Basic Attack - Azure Sword Stance cycle is not reset within a short time after casting Resonance Skill - Sword Stance Flow: Feather. If casting Resonance Skill - Sword Stance Flow: Feather resets the cycle, summon a Wraith of Sound to finish the current attack and deal a fixed instance of Havoc DMG, considered Basic Attack DMG, which is not affected by any DMG Bonus effects and does not inflict Havoc Bane.\nSuccessful Dodge can be triggered within a short time into the action of this skill, which consumes 50 {Cus:Sap,S=point P=points SapTag=7} of Melody.\n\nHeavy Attack - Azure Sword Stance\nWhen Azure Plume is restored to its maximum while in Azure Sword Stance, hold Normal Attack to consume STA and all Azure Plume to cast Heavy Attack - Azure Sword Stance, generating a massive cyclone that strikes the area in front, dealing Havoc DMG, considered Heavy Attack DMG.\nWhen casting Heavy Attack - Azure Sword Stance, gain Bated Breath: If Yangyang: Xuanling is the active Resonator in the field, the Crit. DMG of this Heavy Attack - Azure Sword Stance increases by 160%. When Heavy Attack - Azure Sword Stance ends, Bated Breath is removed. Bated Breath can be gained up to once every 25s.\nHeavy Attack - Azure Sword Stance applies 2 stacks of Havoc Bane to the targets hit.\n\nHeavy Attack - Feather Sword Stance\nWhen Azure Plume is restored to its maximum while in Feather Sword Stance, if Yangyang: Xuanling is on the ground and not in a Basic Attack - Havoc in Bloom cycle, hold Normal Attack to consume STA and cast Heavy Attack - Feather Sword Stance, dealing Havoc DMG. After it hits a target, Mid-air Attack - Feather Fall is automatically cast.\nWhen casting Heavy Attack - Feather Sword Stance, gain Streaming Storm, which lasts 15s. While Yangyang: Xuanling is the active Resonator in the team, the Crit. DMG of this Heavy Attack - Feather Sword Stance or the next Mid-air Attack - Feather Fall, Basic Attack - Havoc in Bloom, or Dodge Counter - Havoc in Bloom is increased by 160%. Streaming Storm is removed when Basic Attack - Havoc in Bloom Stage 3 or Dodge Counter - Havoc in Bloom Stage 3 ends. Streaming Storm can be gained up to once every 25s.\nHeavy Attack - Feather Sword Stance applies 2 {Cus:Sap,S=stack P=stacks SapTag=A} stacks of Havoc Bane to the targets hit.\n\nMid-air Attack - Feather Fall\nWhen Azure Plume is restored to its maximum while in Feather Sword Stance and airborne, Mid-air Attack - Feather Sword Stance is replaced by Mid-air Attack - Feather Fall.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} or hold Normal Attack to consume STA and all Azure Plume to cast Mid-air Attack - Feather Fall, dealing Havoc DMG. Casting Mid-air Attack - Feather Fall enters Hark the Wind for 12s.\n\nHark the Wind\nWhile in Feather Sword Stance, Basic Attack - Feather Sword Stance is replaced by Basic Attack - Havoc in Bloom, which performs up to 3 consecutive attacks, dealing Havoc DMG, considered Heavy Attack DMG.\nBasic Attack - Havoc in Bloom Stage 2 and Stage 3 can be cast in mid-air close to the ground. Casting Stage 3 ends Basic Attack - Havoc in Bloom. This attack cycle cannot be reset.\nDuring Hark the Wind, a Dodge Counter counts towards the Basic Attack - Havoc in Bloom cycle.\n\nFeathered Oath\nWhen nearby Resonators in the team inflict Havoc Bane on a target, Yangyang: Xuanling gains 1 stack of Feathered Oath for 4s. Feathered Oath can be gained once every 1s, stacking up to 6 times. While Yangyang: Xuanling is the active Resonator in the team, each stack increases the Crit. DMG of Heavy Attack - Azure Sword Stance, Heavy Attack - Feather Sword Stance, Mid-air Attack - Feather Fall, Basic Attack - Havoc in Bloom, and Dodge Counter - Havoc in Bloom by 25%, up to 150%.\n\nRefrain\nBefore Yangyang: Xuanling's Basic Attack - Azure Sword Stance Stage 4, Basic Attack - Feather Sword Stance Stage 4, Heavy Attack - Azure Sword Stance, or Heavy Attack - Feather Sword Stance hits a target, record and propagate the highest stack count of Havoc Bane on targets within a certain range to all targets within range.\n\nMelody\nMelody has a maximum of 100 points.\nCasting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather restores 100 points of Melody.\nCasting Resonance Liberation Hush of a Thousand Voices consumes all Melody.\nNormal Attacks consumes Melody upon dealing damage.\nSuccessful Dodge can be triggered during the action of Resonance Skill - Sword Stance Switch: Azure, Resonance Skill - Sword Stance Switch: Feather, Resonance Skill - Sword Stance Flow: Azure, or Resonance Skill - Sword Stance Flow: Feather within a certain time of casting these skills, which consumes 50 {Cus:Sap,S=point P=points SapTag=B} of Melody.\n\nAzure Plume\nAzure Plume has a maximum of 2 points.\nCasting Resonance Skill - Sword Stance Flow: Azure, Resonance Skill - Sword Stance Flow: Feather, or Intro Skill - Skybound Feather restores 1 {Cus:Sap,S=point P=points SapTag=C} of Azure Plume.\nCasting Resonance Liberation - Hush of a Thousand Voices restores 1 {Cus:Sap,S=point P=points SapTag=D} of Azure Plume.\nCasting Heavy Attack - Azure Sword Stance or Mid-air Attack - Feather Fall consumes all Azure Plume."
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Hush of a Thousand Voices"
+      },
+      "description": {
+        "en": "Hush of a Thousand Voices\nConsume all Melody to deal Havoc DMG and restore 1 point of Azure Plume. This DMG is considered Heavy Attack DMG.\n\nUpon casting this skill, obtain Voice upon Voice. When casting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather, summon Shadow of Xuanling to attack the target, dealing Havoc DMG, considered Heavy Attack DMG.\nVoice upon Voice cannot stack. Once Shadow of Xuanling is summoned, the Voice upon Voice state is removed."
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Skybound Feather"
+      },
+      "description": {
+        "en": "Deal Havoc DMG and restore 1 {Cus:Sap,S=point P=points SapTag=0} of Azure Plume.\nWhen Intro Skill - Skybound Feather deals damage, it applies 1 stack of Havoc Bane on the target."
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Unbroken Vow"
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "One Life, One Blade"
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "As the Wind Wills"
+      }
+    },
+    {
+      "id": "yangyang-xuanling-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break - Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Casting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather summons a Shadow of Xuanling: Unfaltering to attack the target, dealing Havoc DMG equal to 337.98% of Yangyang: Xuanling's ATK. This DMG is considered Heavy Attack DMG.\nCasting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather Stagnates nearby enemies.\n\nHeavy Attack - Azure Sword Stance, Basic Attack - Havoc in Bloom and Dodge Counter - Havoc in Bloom are immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG dealt by Heavy Attack - Azure Sword Stance, Heavy Attack - Feather Sword Stance, Mid-air Attack - Feather Fall, Basic Attack - Havoc in Bloom, and Dodge Counter - Havoc in Bloom is increased by 100%.\n\nEvery time Yangyang: Xuanling remains out of combat for more than 4s after she leaves the combat state or revives, she gains the following effects once:\n- Gain Strung Notes, up to 1 stack. Casting Basic Attack - Azure Sword Stance or Basic Attack - Feather Sword Stance summons Shadow of Xuanling: Strung Notes to attack the target, dealing Havoc DMG equal to 337.98% of Yangyang: Xuanling's ATK, considered Heavy Attack DMG. Strung Notes is removed after Shadow of Xuanling: Strung Notes is summoned.\n- Restore 2 points of Azure Plume.\n- Reset the Cooldown of gaining Bated Breath and Streaming Storm."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG dealt via Resonance Liberation Hush of a Thousand Voices is Amplified by 175%.\n\nAfter casting Intro Skill - Skybound Feather, Resonance Skill - Sword Stance Flow: Azure, or Resonance Skill - Sword Stance Flow: Feather, increase the maximum Havoc Bane stacks on targets within a certain range by 3, lasting 20s. This effect does not stack.\n\nBasic Attack - Azure Sword Stance Stage 4, Basic Attack - Feather Sword Stance Stage 4, Heavy Attack - Azure Sword Stance, and Heavy Attack - Feather Sword Stance inflict 1 additional stack of Havoc Bane on the target."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When casting Intro Skill - Skybound Feather, Resonance Skill - Sword Stance Switch: Azure, Resonance Skill - Sword Stance Switch: Feather, Resonance Skill - Sword Stance Flow: Azure, or Resonance Skill - Sword Stance Flow: Feather, the ATK of Resonators in the team is increased by 20% for 20s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When Yangyang: Xuanling takes a fatal blow, she will not be downed, but instead recover HP equal to 50% of her Max HP while becoming immune to DMG and interruption for 3s. This effect can be triggered once every 10 min."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "After Yangyang: Xuanling inflicts Havoc Bane on a target, gain Voice Flux for 30s. While Voice Flux is active, the Heavy Attack DMG from Yangyang: Xuanling is increased by 40%.\n\nCasting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather grants Still as Withered Wood for 30s. While Still as Withered Wood is active, if Yangyang: Xuanling is on the field, then after nearby Resonators in the team inflict Glacio Chafe, Fusion Burst, Electro Flare, Aero Erosion, Spectro Frazzle, or Havoc Bane, Yangyang: Xuanling summons Shadow of Xuanling: Still as Withered Wood to attack the target, dealing Havoc DMG equal to 337.98% of Yangyang: Xuanling's ATK. The DMG of Shadow of Xuanling: Still as Withered Wood is considered Heavy Attack DMG and is guaranteed to be a critical hit.\n\nShadow of Xuanling: Still as Withered Wood can be summoned once every 1s, and Still as Withered Wood expires after it is summoned 5 times. When Still as Withered Wood expires or is removed, reset the available summon charges of Shadow of Xuanling: Still as Withered Wood. Still as Withered Wood has a Cooldown of 25s."
+      }
+    }
+  ],
+  "introduced_in": "3.5",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Hold - Basic Attack → Enhanced Resonance Skill → Hold - Heavy Attack → Resonance Liberation → Enhanced Resonance Skill → Hold - Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
