@@ -22777,8 +22777,8 @@
       "introduced_in": "3.8",
       "last_verified_version": "3.8",
       "last_verified_at": "2026-11-23",
-      "sha256": "d1c1fcd6a26dd634825e8eb3d1195c2aaa6ee03a09dc8f3f2bb3feaf8cd820b1",
-      "bytes": 2712
+      "sha256": "d58b8b7244e26486ff6c50a457d383c8169c7a23353d8134785d362b727ee81e",
+      "bytes": 4309
     },
     {
       "path": "data/quests/quest-102000000.json",

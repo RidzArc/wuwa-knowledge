@@ -114,10 +114,10 @@ def main() -> int:
                     key=lambda c: c["chunk_id"])
     out = (a.out or root / "dist" / "rag"); out.mkdir(parents=True, exist_ok=True)
     body = "".join(json.dumps(c, ensure_ascii=False, sort_keys=True) + "\n" for c in chunks)
-    (out / "chunks.jsonl").write_text(body, "utf-8")
+    (out / "chunks.jsonl").write_text(body, "utf-8", newline="\n")
     (out / "chunks.meta.json").write_text(json.dumps({
         "chunk_count": len(chunks), "sha256": sha256_bytes(body.encode()),
-        "tracked_game_version": repo.config["tracked_game_version"], "excluded_record_statuses": sorted(exclude)}, indent=2) + "\n", "utf-8")
+        "tracked_game_version": repo.config["tracked_game_version"], "excluded_record_statuses": sorted(exclude)}, indent=2) + "\n", "utf-8", newline="\n")
     print(f"wrote {len(chunks)} chunks to {out}")
     return 0
 

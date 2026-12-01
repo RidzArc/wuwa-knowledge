@@ -6,7 +6,7 @@
     "en": "Lilies in a Dying Dream"
   },
   "summary": {
-    "en": "Version 3.8 of Wuthering Waves, released 2026-11-12. Introduced the Resonator Lily, her signature weapon Lullaby, the Train of Souls area and Main Quest Chapter IV Act V. This is the version the knowledge base is currently tracked against."
+    "en": "Version 3.8 of Wuthering Waves, released 2026-11-12. Phase 1 features the debut Resonator Lily with her signature weapon Lullaby, plus reruns for Sigrika and Qiuyuan. Phase 2 (starting 2026-12-03) features Yangyang: Xuanling with Azure Oath, alongside reruns for Suisui (Firstlight's Herald) and Hiyuki (Frostburn) with 4-star rate-ups Danjin, Baizhi, and Yuanwu. Also introduced the Train of Souls area and Main Quest Chapter IV Act V. This is the version the knowledge base is currently tracked against."
   },
   "record_status": "verified",
   "fact_class": "official",
@@ -24,6 +24,12 @@
     },
     {
       "en": "New 5-star weapon: Lullaby (Pistols), Lily's signature weapon."
+    },
+    {
+      "en": "Phase 2 character banners (2026-12-03 – 2026-12-23): featured 5-star Yangyang: Xuanling (Havoc/Sword) alongside Azure Oath; rerun banners for Suisui (Glacio/Rectifier, Firstlight's Herald) and Hiyuki (Glacio/Sword, Frostburn); 4-star rate-ups Danjin, Baizhi, and Yuanwu."
+    },
+    {
+      "en": "Special selective convenes active throughout Version 3.8 (2026-11-12 – 2026-12-23): Starpath Reverb II (selective 5-star Resonator: Camellya, Roccia, Phoebe, Brant) and The Tideforge Reverb II (selective 5-star Weapon: Red Spring, Tragicomedy, Luminous Hymn, Unflickering Valor)."
     },
     {
       "en": "New area: Train of Souls, reached during Main Quest Chapter IV Act V 'A Bouquet for Tomorrow'."
@@ -57,6 +63,20 @@
       "locator": "Current Character Banners > Patch 3.8 Phase 1 (Nov 12 - Dec 3, 2026)",
       "retrieved_at": "2026-11-23",
       "note": "Community cross-check only; confirms Patch 3.8 is the live version as of 2026-11-20."
+    },
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/banners",
+      "locator": "Next Character Banners > Patch 3.8 Phase 2 (Dec 3 - Dec 23, 2026)",
+      "retrieved_at": "2026-12-01",
+      "note": "Prydwen banner schedule: confirms Patch 3.8 Phase 2 lineup (Yangyang Xuanling, Suisui, Hiyuki; 4★ Danjin, Baizhi, Yuanwu)."
+    },
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/banners",
+      "locator": "Starpath Reverbs II & Tideforge Reverbs II (Patch 3.8)",
+      "retrieved_at": "2026-12-01",
+      "note": "Prydwen banner schedule: confirms Starpath Reverb II and Tideforge Reverb II selective banners for Patch 3.8."
     }
   ],
   "field_provenance": {
