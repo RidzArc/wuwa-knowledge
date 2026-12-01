@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-electro",
+  "entity_type": "character",
+  "names": {
+    "en": "Rover: Electro"
+  },
+  "summary": {
+    "en": "Rover: Electro is a 5-star Electro Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-11-30",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1309 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-11-30",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1309",
+      "retrieved_at": "2026-11-30",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1309 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1309",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — 'Rover's elements by version' table: Electro (added in Version 3.5)",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.5 for Rover: Electro. Spectro and Havoc are launch elements (first named in Kuro's 1.1 notes); Aero was added in 2.2 and Electro in 3.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/55b3b96fcdfc9942bff4bf963ce2bf96/7bb61d835380e06fad688a778964e88a.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/46a2036c6e6e5a89133570f18abe6d7f/7bb61d835380e06fad688a778964e88a.png"
+  },
+  "skills": [
+    {
+      "id": "rover-electro-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Deterrence"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Electro DMG.\n\nParry Stance\nHold Normal Attack to enter Parry Stance at the cost of STA. \nWhile active, Rover is immune to interruptions, takes 60% less DMG, and continuously consumes STA. Release Normal Attack to exit Parry Stance and perform Basic Attack - Riposte Strike, dealing Electro DMG.\nIf an attack hits Rover during a certain period of Basic Attack - Riposte Strike, neutralize this attack and temporarily Stagnate the target before performing Basic Attack - Riposte Strike: Crumble, dealing Electro DMG.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after casting Basic Attack - Riposte Strike to cast Basic Attack Stage 2.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after casting Basic Attack - Riposte Strike: Crumble to cast Mid-air Attack - Havoc\nIn Parry Stance, use Dodge to consume STA to perform Dodge: Flicker, which can trigger successful Dodges during the action of this skill shortly after it's cast.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack from mid-air, dealing Electro DMG.\n\nMid-air Attack - Havoc\nPerform up to 3 consecutive strikes, dealing Havoc DMG. {Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after casting Stage 3 of this skill to perform Basic Attack - Repel.\n\nDodge Counter\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack right after a successful Dodge to attack the target, dealing Electro DMG.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after to perform Basic Attack Stage 4.\n\nMid-air Dodge Counter\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack right after a successful Dodge in mid-air to perform Plunging Attack at the cost of STA, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "rover-electro-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Thunderclap"
+      },
+      "description": {
+        "en": "Launch the Cloudrift Bolt and grapple towards the target, dealing Electro DMG. {Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after to cast Basic Attack - Repel, dealing Electro DMG, considered Basic Attack DMG."
+      }
+    },
+    {
+      "id": "rover-electro-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Myriad Omens' Mandate"
+      },
+      "description": {
+        "en": "Overshock\nAt max Electric Surge, Resonance Skill is replaced with Resonance Skill Overshock, dealing Electro DMG.\n{Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Normal Attack shortly after casting this skill to perform Normal Attack Stage 4.\nThis skill can be cast in mid-air.\nIf Resonance Skill Overshock is cast by {Cus:Ipt,Touch=tapping PC=pressing Gamepad=pressing} the button, clear all Electric Surge to grant Resonators in the team 10% ATK Bonus for 20s.\nIf Resonance Skill Overshock is cast by holding down the button, consume 60 {Cus:Sap,S=point P=points SapTag=3} of Concerto Energy to deal damage, then clear all Electric Surge to enter Apex Resonance.\n\nApex Resonance\nWhile in Apex Resonance, Resonance Skill Thrum of All Sounds is unlocked, which consumes 10% Thunder Rage per second:\nWhile on the ground, {Cus:Ipt,Touch=tap PC=press Gamepad=press} Resonance Skill to launch up to 7 consecutive attacks:\n- The first 3 {Cus:Sap,S=stage P=stages SapTag=5}: Thrum of All Sounds: Spectro, dealing Spectro DMG.\n- The next 3 {Cus:Sap,S=stage P=stages SapTag=6}: Thrum of All Sounds: Havoc, dealing Havoc DMG.\n- The last 1 {Cus:Sap,S=stage P=stages SapTag=7}: Thrum of All Sounds: Silencing Blade, dealing Aero DMG.\nWhile on the ground, hold Resonance Skill to cast Thrum of All Sounds: Aero, dealing Aero DMG and leaping into the air.\nWhile airborne, {Cus:Ipt,Touch=tap PC=press Gamepad=press} Resonance Skill to perform up to 6 stages of Mid-air Attacks:\n- The first 3 {Cus:Sap,S=stage P=stages SapTag=9}: Thrum of All Sounds: Havoc Mid-air Attack, dealing Havoc DMG.\n- The next 2 {Cus:Sap,S=stage P=stages SapTag=A}: Thrum of All Sounds: Aero Mid-air Attack, dealing Aero DMG and healing all nearby Resonators in the team.\n- The last 1 {Cus:Sap,S=stage P=stages SapTag=B}: Thrum of All Sounds: Aero Plunging Attack, dealing Aero DMG. {Cus:Ipt,Touch=Tap PC=Press Gamepad=Press} Resonance Skill shortly after landing to cast Thrum of All Sounds: Silencing Blade.\nHold Resonance Skill in mid-air to cast Thrum of All Sounds: Aero Plunging Attack.\nEach time Thrum of All Sounds hits the target, Thunder Bane is triggered, dealing Electro DMG to the target within range, considered Resonance Skill DMG.\nWhile in Apex Resonance, {Cus:Ipt,Touch=tap PC=press Gamepad=press} Resonance Skill shortly after casting a Basic Attack to chain into a specific Thrum of All Sounds skill based on the different Basic Attack Stages.\n\nElectric Surge\nRover can hold up to 120 points of Electric Surge.\nElectric Surge is restored when Intro Skill - Thunderous Fury, Normal Attack - Deterrence, Resonance Skill - Thunderclap, or Basic Attack - Repel deals damage.\n\nThunder Rage\nRover can hold up to 100 points of Thunder Rage.\nEntering Apex Resonance restores Thunder Rage to the max limit.\nThunder Rage is restored when Thrum of All Sounds deals damage."
+      }
+    },
+    {
+      "id": "rover-electro-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Ultimate Tactics"
+      },
+      "description": {
+        "en": "Launch the Thunder Quietus, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "rover-electro-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Thunderous Fury"
+      },
+      "description": {
+        "en": "Attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "rover-electro-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Decipher"
+      }
+    },
+    {
+      "id": "rover-electro-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Regression"
+      }
+    },
+    {
+      "id": "rover-electro-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Rumbling Thunders"
+      }
+    },
+    {
+      "id": "rover-electro-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break - Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "While casting Normal Attack and Resonance Skill Thrum of All Sounds, gain increased resistance to interruption for 0.5s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Inflict 5 of Electro Flare on the targets hit after Resonance Liberation Ultimate Tactics deals damage."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill Overshock is increased by 20%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation Ultimate Tactics is increased by 20%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Crit. DMG is increased by 20% while in Apex Resonance."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill Thrum of All Sounds and Thunder Bane is increased by 20%."
+      }
+    }
+  ],
+  "introduced_in": "3.5",
+  "combat_combo": {
+    "en": "Basic Combo：\nSupport Combo：Intro Skill → Resonance Skill → Basic Attack*5 → Enhanced Resonance Skill → Resonance Liberation → Outro Skill\nDPS Combo：Intro Skill → Resonance Skill → Basic Attack*5 → Hold - Enhanced Resonance Skill → Resonance Liberation → Resonance Skill*7 → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's Rover detail page (compiled from Kuro patch notes and Convene notices). Spectro/Havoc are launch elements; Aero (2.2) and Electro (3.5) were explicitly added later."
+    }
+  }
+}
