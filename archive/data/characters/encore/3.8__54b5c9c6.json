@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "encore",
+  "entity_type": "character",
+  "names": {
+    "en": "Encore"
+  },
+  "summary": {
+    "en": "Encore is a 5-star Fusion Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-01",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1203 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-01",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1203",
+      "retrieved_at": "2026-12-01",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1203 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1203",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Encore — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/52f422d633124cf6e287e57dda5cb98f.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/52f422d633124cf6e287e57dda5cb98f.png"
+  },
+  "skills": [
+    {
+      "id": "encore-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Wooly Attack"
+      },
+      "description": {
+        "en": "Basic Attack\n\nEncore performs up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack: Wooly Strike\n\nAfter Basic Attack 4, press the Normal Attack button to attack the target, dealing Fusion DMG.\n\nHeavy Attack\n\nEncore consumes STA to attack the target, dealing Fusion DMG.\n\nMid-air Attack\n\nEncore consumes STA to perform a Mid-Air Plunging Attack, dealing Fusion DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "encore-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Flaming Woolies"
+      },
+      "description": {
+        "en": "Flaming Woolies\n\nEncore summons Cloudy and Cosmos to attack with burning rays, dealing Fusion DMG.\n\nEnergetic Welcome\n\nAfter casting Flaming Woolies, use Resonance Skill to perform Energetic Welcome, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "encore-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Black & White Woolies"
+      },
+      "description": {
+        "en": "Heavy Attack: Cloudy Frenzy\n\nWhen Encore's \"Mayhem\" is full, after casting a Heavy Attack, Encore will consume all \"Mayhem\" to enter the Mayhem state, reducing damage taken by 70%. Switching Characters does not interrupt the Mayhem state.\n\nAfter the Mayhem state ends, Encore will cast Cloudy Frenzy, dealing Fusion DMG, considered as Resonance Liberation damage.\n\nHeavy Attack: Cosmos Rupture\n\nDuring Cosmos Rave, when casting Heavy Attack, if \"Mayhem\" is full, Encore will consume all \"Mayhem\" to enter Cosmos' Mayhem state, reducing damage taken by 70%. Switching Characters does not interrupt the Cosmos' Mayhem state.\n\nAfter Cosmos' Mayhem state ends, Encore will cast Cosmos Rupture, dealing Fusion DMG, considered as Resonance Liberation DMG. \n\nMayhem\n\nEncore can hold up to 100 \"Mayhem\".\n\nWhen Normal Attack Wooly Attack hits a target, Encore restores \"Mayhem\".\n\nWhen Resonance Skill Flaming Woolies hits a target, Encore restores \"Mayhem\".\n\nWhen Resonance Skill Energetic Welcome hits a target, Encore restores \"Mayhem\".\n\nWhen Intro Skill Woolies Helpers hits a target, Encore restores \"Mayhem\".\n\nDuring the duration of Resonance Liberation Cosmos Rave, Encore restores \"Mayhem\" when hitting a target."
+      }
+    },
+    {
+      "id": "encore-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Cosmos Rave"
+      },
+      "description": {
+        "en": "As Encore loses control, Cosmos breaks free and wreaks havoc on its surroundings.\n\nBasic Attack: Cosmos - Frolicking\n\nDuring Cosmos Rave, the Basic Attack is replaced with Cosmos - Frolicking, which performs up to 4 consecutive attacks, dealing Fusion DMG, considered as Basic Attack DMG.\n\nCosmos: Heavy Attack\n\nDuring Cosmos Rave, the Heavy Attack is replaced with Cosmos - Heavy Attack, consuming STA to attack the target, dealing Fusion DMG, considered as Heavy Attack DMG.\n\nResonance Skill: Cosmos - Rampage\n\nDuring Cosmos Rave, Flaming Woolies is replaced with Cosmos - Rampage, dealing Fusion DMG, considered as Resonance Skill DMG.\n\nCosmos: Dodge Counter\n\nDuring Cosmos Rave, use Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG, considered as Basic Attack DMG."
+      }
+    },
+    {
+      "id": "encore-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Woolies Helpers"
+      },
+      "description": {
+        "en": "Encore pounces at the enemies with Cosmos, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "encore-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Angry Cosmos"
+      }
+    },
+    {
+      "id": "encore-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Woolies Cheer Dance"
+      }
+    },
+    {
+      "id": "encore-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Thermal Field"
+      }
+    },
+    {
+      "id": "encore-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "When Basic Attack hits a target, Encore's Fusion DMG Bonus is increased by 3%, stacking up to 4 time(s) for 6s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Encore additionally restores 10 Resonance Energy when casting Basic Attack Wooly Strike or Resonance Skill Energetic Welcome. This can be triggered once every 10s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG multiplier of Heavy Attack Cloudy Frenzy and Heavy Attack Cosmos Rupture is increased by 40%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Heavy Attack Cosmos Rupture increases the Fusion DMG Bonus of all team members by 20% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Resonance Skill DMG Bonus is increased by 35%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "During Resonance Liberation Cosmos Rave, Encore gains 1 stack(s) of \"Lost Lamb\" every time she deals damage, each stack increasing her ATK by 5% for 10s, stacking up to 5 time(s)."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill → Enhanced Resonance Skill → Resonance Liberation → Resonance Skill → Basic Attack*4 → Resonance Skill → Basic Attack*4 → Resonance Skill → Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

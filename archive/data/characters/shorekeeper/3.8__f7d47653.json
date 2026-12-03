@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "shorekeeper",
+  "entity_type": "character",
+  "names": {
+    "en": "Shorekeeper"
+  },
+  "summary": {
+    "en": "Shorekeeper is a 5-star Spectro Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-01",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1505 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-01",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1505",
+      "retrieved_at": "2026-12-01",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1505 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1505",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — The Shorekeeper — Version 1.3",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.3."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/890adae97f3ec5f380008a743cbbc563.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/890adae97f3ec5f380008a743cbbc563.png"
+  },
+  "skills": [
+    {
+      "id": "shorekeeper-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Origin Calculus"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Spectro DMG. Each hit generates 1 Collapsed Core.\n\nHeavy Attack\n\nHold the Normal Attack Button to enter Unbound Form, which consumes STA continuously. While in this form, Shorekeeper will:\n\n- Generate a segment of Deductive Data every second;\n\n- Automatically collect nearby plant collectibles.\n\nUsing up all STA or actions such as casting Basic Attack will end the Unbound Form and deal Spectro DMG to the target. Each accumulated segment of Deductive Data will convert into a segment of Empirical Data and generate a Collapsed Core.\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack. Each hit generates 1 Collapsed Core. Quickly Press the Normal Attack Button after the Plunging Attack to perform Basic Attack Stage 2.\n\nDodge Counter\n\nPress the Normal Attack Button after a successful Dodge to attack a target, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "shorekeeper-skill-1",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Chaos Theory"
+      },
+      "description": {
+        "en": "Restore HP for all nearby party members and summon 5 Dim Star Butterflies, which automatically track and attack a target, dealing Spectro DMG. Follow up with Basic Attack in time to start the Basic Attack cycle from Stage 2.\n\nCan be performed in mid-air."
+      }
+    },
+    {
+      "id": "shorekeeper-skill-5",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Astral Chord"
+      },
+      "description": {
+        "en": "Flare Star Butterfly\n\nHitting a target with a Normal Attack generates a Collapsed Core, which transforms into a Flare Star Butterfly after 6s. Flare Star Butterflies automatically track and attack a target, dealing Spectro DMG. If there are already 5 Collapsed Cores, Shorekeeper's next Basic Attack hit will instantly convert a Collapsed Core into a Flare Star Butterfly.\n\nIllation\n\nWhen Shorekeeper has 5 segments of Empirical Data, casting Heavy Attack will consume all segments to pull in nearby targets, dealing Spectro DMG. Meanwhile, all generated Collapsed Cores will instantly transform into Flare Star Butterflies.\n\nTransmutation\n\nWhen Shorekeeper has 5 segments of Empirical Data, casting Mid-air Attack will consume all segments to deal Spectro DMG. Meanwhile, all generated Collapsed Cores will instantly transform into Flare Star Butterflies. Quickly press the Normal Attack Button afterward to perform Basic Attack Stage 2.\n\nEmpirical Data\n\nShorekeeper can hold up to 5 segments of Empirical Data.\n\n- Obtain 1 segment of Empirical Data when Basic Attack Stage 1, 2, or 4 hits a target.\n\n- Obtain 2 segments of Empirical Data when Basic Attack Stage 3 hits a target.\n\n- Obtain 1 segment of Empirical Data when Mid-air Attack hits a target.\n\n- Obtain 1 segment of Empirical Data when Dodge Counter hits a target."
+      }
+    },
+    {
+      "id": "shorekeeper-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "End Loop"
+      },
+      "description": {
+        "en": "Outer Stellarealm\n\nGenerate the Outer Stellarealm to restore HP for all party members within its effective range continuously. This effect can be triggered once every 3s.\n\nInner Stellarealm\n\nWhen a party member uses Intro Skill within the Outer Stellarealm, it evolves into the Inner Stellarealm. Within the effective range of the Inner Stellarealm, for every 0.2% of Shorekeeper's Energy Regen, all party members gain a 0.01% increase of Crit. Rate, up to 12.5%. \n\nInner Stellarealm has all the effects of the Outer Stellarealm.\n\nSupernal Stellarealm\n\nWhen a party member uses Intro Skill within the Inner Stellarealm, it evolves into the Supernal Stellarealm. Within the effective range of the Supernal Stellarealm, for every 0.1% of Shorekeeper's Energy Regen, all party members gain a 0.01% increase of Crit. DMG, up to 25%. \n\nSupernal Stellarealm has all the effects of the Inner Stellarealm."
+      }
+    },
+    {
+      "id": "shorekeeper-skill-3",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Proof of Existence"
+      },
+      "description": {
+        "en": "Enlightenment\n\nShorekeeper appears to restore HP for all nearby party members and summon 5 Dim Star Butterflies, which automatically track and attack a target, dealing Spectro DMG. This is considered Resonance Skill DMG.\n\nDiscernment\n\nWhen a Supernal Stellarealm is generated, Shorekeeper's first Intro Skill triggered in its duration will be replaced with Intro Skill Discernment. Casting Discernment ends the current Stellarealm, restores HP for all nearby party members, and deals Spectro DMG to the targets. This attack is guaranteed to be a Critical Hit dealing Resonance Liberation DMG. The Intro Skill Discernment can only be triggered once each time a Supernal Stellarealm is generated."
+      }
+    },
+    {
+      "id": "shorekeeper-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Life Entwined"
+      }
+    },
+    {
+      "id": "shorekeeper-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Self Gravitation"
+      }
+    },
+    {
+      "id": "shorekeeper-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Binary Butterfly"
+      }
+    },
+    {
+      "id": "shorekeeper-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 11800,
+    "atk": 320,
+    "def": 1250
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The Stellarealms generated by Resonance Liberation End Loop gain the following enhancements:\n\n- The effective range of the healing and buffs is extended by 150%\n\n- The duration is extended by 10s.\n\n- Casting Intro Skill Discernment no longer ends the existing Stellarealm."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The Outer Stellarealm now increases the ATK of all nearby party members by 40%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Casting Resonance Liberation End Loop grants Shorekeeper 20 Concerto Energy. This effect can be triggered once every 25s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Gain 70% additional Healing Bonus when casting Resonance Skill Chaos Theory."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Extend the ranges of the pulling effect of Basic Attack Stage 3 by 50% and Illation by 30%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Increase the DMG Multiplier of Intro Skill Discernment by 42%. Casting Intro Skill Discernment increases Shorekeeper's Crit. DMG by 500%."
+      }
+    }
+  ],
+  "introduced_in": "1.3",
+  "combat_combo": {
+    "en": "Basic Combo：Basic Attack*5 → Heavy Attack → Resonance Skill → Echo Skill → Basic Attack*5 → Heavy Attack → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

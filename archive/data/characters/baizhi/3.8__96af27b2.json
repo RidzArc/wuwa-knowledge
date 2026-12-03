@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "baizhi",
+  "entity_type": "character",
+  "names": {
+    "en": "Baizhi"
+  },
+  "summary": {
+    "en": "Baizhi is a 4-star Glacio Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-01",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1103 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-01",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1103",
+      "retrieved_at": "2026-12-01",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1103 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1103",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Baizhi — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 4,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/a47bcae3046ffd93badb14bfa62ca24c.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/a47bcae3046ffd93badb14bfa62ca24c.png"
+  },
+  "skills": [
+    {
+      "id": "baizhi-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Destined Promise"
+      },
+      "description": {
+        "en": "Basic Attack\n\nBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\n\nBaizhi continuously consumes STA to command You'tan to attack enemies, dealing Glacio DMG. During Heavy Attack, Baizhi can command You'tan to move.\n\nMid-air Attack\n\nBaizhi consumes STA and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "baizhi-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Emergency Plan"
+      },
+      "description": {
+        "en": "Baizhi calls You'tan to attack the target, dealing Glacio DMG while immediately healing all characters on nearby teams."
+      }
+    },
+    {
+      "id": "baizhi-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Cycle of Life"
+      },
+      "description": {
+        "en": "You'tan\n\nA Remnant Creature that answers to Baizhi's mind and desires while sharing all her stats. You'tan goes back to Baizhi when Baizhi dodges.\n\nConcentration\n\nBaizhi consumes all \"Concentration\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously heal all Resonators on nearby teams. Each 1 \"Concentration\" consumed provides 1 healing. The healing happens every 2s.\n\nWhen Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy.\n\nWhen Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.\n\nForte Gauge: Concentration\n\nBaizhi can hold up to 4 \"Concentration\".\n\nBaizhi obtains 1 \"Concentration\" for every Basic Attack on hit."
+      }
+    },
+    {
+      "id": "baizhi-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Momentary Union"
+      },
+      "description": {
+        "en": "Baizhi summons You'tan to heal all characters on nearby teams, generating 4 stacks of Remnant Entities.\n\nRemnant Entities\n\nRemnant Entities follow the active team members. 1 stack(s) of Remnant Entities are automatically consumed to perform Coordinated Attacks every 2.5s, dealing Glacio DMG on hit while healing all characters of the team when the active character is within the range."
+      }
+    },
+    {
+      "id": "baizhi-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Overflowing Frost"
+      },
+      "description": {
+        "en": "Baizhi calls You'tan to perform 1 plunging attack, dealing Glacio DMG while healing all characters on a nearby team."
+      }
+    },
+    {
+      "id": "baizhi-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Harmonic Range"
+      }
+    },
+    {
+      "id": "baizhi-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Stimulus Feedback"
+      }
+    },
+    {
+      "id": "baizhi-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Rejuvinating Flow"
+      }
+    },
+    {
+      "id": "baizhi-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonance Skill Emergency Plan additionally restores 2.5 Resonance Energy for every 1 \"Concentration\" consumed."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Resonance Skill Emergency Plan increases Baizhi's Glacio DMG Bonus by 15% and her Healing by 15% if she has 4 \"Concentration\". These effects last for 12s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Intro Skill Overflowing Frost increases Baizhi's Max HP by 12% for 10s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Upon casting Resonance Liberation Momentary Union, Resonance Liberation Remnant Entities gains the following enhancements:\n\n\n\n-Remnant Entities can be performed 2 more time(s);\n\n\n\n-Healing multiplier of Remnant Entities is increased by 20%;\n\n\n\n-Remnant Entities deals additional Glacio DMG equal to 1.20% of Baizhi's Max HP."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "If a team member is knocked out when Baizhi is alive on the team, immediately revive them and restore 100% of their Max HP. This effect can be triggered once every 10 minute(s)."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "When Euphonia is picked up, increase the Glacio DMG Bonus of all characters nearby by 12% for 20s."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Basic Attack*4 → Resonance Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
