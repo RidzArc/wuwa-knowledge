@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "jianxin",
+  "entity_type": "character",
+  "names": {
+    "en": "Jianxin"
+  },
+  "summary": {
+    "en": "Jianxin is a 5-star Aero Gauntlets Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-03",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1405 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-03",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1405",
+      "retrieved_at": "2026-12-03",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1405 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1405",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Jianxin — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/3d636a5e0efcac1ba60a70c3a238ba6d.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/3d636a5e0efcac1ba60a70c3a238ba6d.png"
+  },
+  "skills": [
+    {
+      "id": "jianxin-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Fengyiquan"
+      },
+      "description": {
+        "en": "Basic Attack\n\nJianxin performs up to 4 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\n\nJianxin consumes STA to attack the target, dealing Aero DMG.\n\nMid-air Attack\n\nJianxin consumes STA to plunge and unleash a powerful kick, dealing Aero DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "jianxin-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Calming Air"
+      },
+      "description": {
+        "en": "Hold Resonance Skill to enter Parry Stance.\n\nChi Counter\n\nWhen Jianxin is attacked in the Parry Stance, she does not take damage and immediately performs Chi Counter, dealing Aero DMG.\n\nChi Parry\n\nRelease the Resonance Skill button during Parry Stance to interrupt Parry Stance and perform Chi Parry, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "jianxin-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Primordial Chi Spiral"
+      },
+      "description": {
+        "en": "Heavy Attack: Primordial Chi Spiral\n\nWhen \"Chi\" reaches max stacks, hold Basic Attack to cast Primordial Chi Spiral and start Zhoutian Progress.\n\nZhoutian Progress\n\nJianxin's resistance to interruption is increased, and her the damage taken is reduced by 50%:\n\nJianxin continuously consumes \"Chi\" and casts Chi Strike to attack targets nearby, dealing Aero DMG.\n\nAs Zhoutian Progress accumulates, Jianxin reaches different Zhoutian and gains effects accordingly.\n\n-Before Minor Zhoutian: Gain Zhoutian Progress 1 shield. When Zhoutian Progress is interrupted, cast Pushing Punch to attack the target, dealing Aero DMG.\n\n-Minor Zhoutian: Gain Zhoutian Progress 2 shield and cast Shock to attack the target, dealing Aero DMG. When Zhoutian Progress is interrupted, cast Yielding Pull to attack the target, dealing Aero DMG.\n\n-Major Zhoutian - Inner: Gain Zhoutian Progress 3 shield and cast Shock to attack the target, dealing Aero DMG. When Zhoutian Progress is interrupted, cast Yielding Pull to attack the target, dealing Aero DMG.\n\n-Major Zhoutian - Outer: Gain Zhoutian Progress 3 shield and cast Shock to attack the target, dealing Aero DMG.\n\n-When Basic Attack button is released, interrupt Zhoutian Progress and lose all \"Chi\";\n\n-When all \"Chi\" is consumed, end Zhoutian Progress.\n\nWhen Zhoutian Progress ends, regain a shield according to the Zhoutian Progress reached;\n\nAs the shield provided by Heavy Attack: Primordial Chi Spiral persists, the active character is healed once every 6s.\n\nChi\n\nJianxin can hold up to 120 Chi.\n\nChi is obtained when Normal Attack Fengyiquan hits the target.\n\nChi is obtained when the Resonance Skill Calming Air is cast.\n\nChi is obtained when the Resonance Skills Chi Counter or Chi Parry hits the target.\n\nChi is obtained when the Intro Skill Essence of Tao hits the target."
+      }
+    },
+    {
+      "id": "jianxin-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Purification Force Field"
+      },
+      "description": {
+        "en": "Create a strong wind field, continuously pulling targets within the wind field to the center and dealing Aero DMG. When the wind field disappears, it will trigger an explosion to deal Aero DMG to all targets within the range again."
+      }
+    },
+    {
+      "id": "jianxin-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Essence of Tao"
+      },
+      "description": {
+        "en": "Pull in targets within the range, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "jianxin-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Formless Release"
+      }
+    },
+    {
+      "id": "jianxin-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Reflection"
+      }
+    },
+    {
+      "id": "jianxin-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Transcendence"
+      }
+    },
+    {
+      "id": "jianxin-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Gauntlets"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "After casting Intro Skill Essence of Tao, Jianxin gains 100% extra \"Chi\" from Basic Attacks for 10s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Resonance Skill Calming Air can be used 1 more time."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "After staying in the Parry Stance of Resonance Skill Calming Air for 2.5s, Resonance Skill Chi Counter becomes immediately available."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When performing Forte Circuit Heavy Attack: Primordial Chi Spiral, Jianxin's Resonance Liberation Purification Force Field DMG is increased by 80% for 14s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The range of Resonance Liberation Purification Force Field is increased by 33%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "During Forte Circuit Heavy Attack: Primordial Qi Spiral, if Jianxin performs Pushing Punch, enhanced Resonance Skill Special Chi Counter can be used 1 time(s) in 5s. Special Chi Counter: Deals Aero DMG equal to 556.67% of Jianxin's ATK, considered as Heavy Attack DMG. Obtain a Zhoutian Progress 4 Shield (Benefits from Inherent Skill Reflection's bonus effect.)"
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill → Basic Attack*4 → Resonance Liberation → Hold - Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

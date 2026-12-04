@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "aemeath",
+  "entity_type": "character",
+  "names": {
+    "en": "Aemeath"
+  },
+  "summary": {
+    "en": "Aemeath is a 5-star Fusion Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-03",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1210 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-03",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1210",
+      "retrieved_at": "2026-12-03",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1210 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1210",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Aemeath — Version 3.1",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.1."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/5a3397804e89114246e0a908c1a754b1.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/5a3397804e89114246e0a908c1a754b1.png"
+  },
+  "skills": [
+    {
+      "id": "aemeath-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Infinity Calibration"
+      },
+      "description": {
+        "en": "Basic Attack - Aemeath\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack - Aemeath\nHold Normal Attack to charge the attack by consuming STA, release to cast Heavy Attack - Aemeath: Charged I, dealing Fusion DMG.\nHold Normal Attack longer to cast Heavy Attack - Aemeath: Charged II, dealing higher Fusion DMG.\nWhen in \"Instant Response\", Heavy Attack - Aemeath: Charged II charges more quickly. Casting Heavy Attack - Aemeath: Charged II, Heavy Attack - Mech: Charged II, or Resonance Liberation Heavenfall Edict: Finale ends \"Instant Response\".\nThis Skill DMG is considered Resonance Liberation DMG.\nNormal Attack shortly after casting Heavy Attack - Aemeath: Charged I to cast Basic Attack - Aemeath Stage 2.\nNormal Attack shortly after casting Heavy Attack - Aemeath: Charged II to cast Basic Attack - Aemeath Stage 3.\n\nMid-air Attack - Aemeath\nConsume STA to perform a Plunging Attack, dealing Fusion DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Aemeath Stage 2.\n\nDodge Counter - Aemeath\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Aemeath Stage 4."
+      }
+    },
+    {
+      "id": "aemeath-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Shared Voyage"
+      },
+      "description": {
+        "en": "Form Switch\nAemeath can switch forms between herself and her Mech. The Mech inherits Aemeath's Stats and unlocks new moves.\nAemeath automatically casts Basic Attack - Stage 1 upon casting Form Switch.\nWhile in the Mech form, Aemeath casts Mid-air Attack automatically upon casting Form Switch in mid-air.\n\nSync Strike: Armament Merge\nResonance Skill shortly after casting Basic Attack - Aemeath Stage 2, 3 & 4, Heavy Attack - Aemeath, or Dodge Counter - Aemeath to cast Sync Strike: Armament Merge, dealing Fusion DMG.\nSwitch into the Mech form after casting this skill. the Normal Attack button shortly after to cast Basic Attack - Mech Stage 2.\n\nSync Strike: Call of Dawn\nResonance Skill shortly after casting Basic Attack - Mech Stage 2, 3 & 4, Heavy Attack - Mech, or Dodge Counter - Mech to cast Sync Strike: Call of Dawn, dealing Fusion DMG.\nCan be cast in mid-air.\nSwitch into Aemeath after casting this skill. the Normal Attack button to cast Basic Attack - Aemeath Stage 2.\n\nBasic Attack - Mech\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\nCan be cast in mid-air close to the ground.\n\nHeavy Attack - Mech\nHold the Normal Attack button to charge by consuming STA, release to cast Heavy Attack - Mech: Charged I to attack the target, dealing Fusion DMG.\nHold the Normal Attack button longer to cast Heavy Attack - Mech: Charged II, dealing higher Fusion DMG.\nWhen in \"Instant Response\", Heavy Attack - Mech: Charged II charges more quickly. Casting Heavy Attack - Aemeath: Charged II, Heavy Attack - Mech: Charged II, or Resonance Liberation Heavenfall Edict: Finale ends \"Instant Response\".\nThis Skill DMG is considered Resonance Liberation DMG.\nCan be cast in mid-air close to the ground.\nNormal Attack shortly after casting Heavy Attack - Mech: Charged I to cast Basic Attack - Mech Stage 2.\nNormal Attack shortly after casting Heavy Attack - Mech: Charged II to cast Basic Attack - Mech Stage 3.\n\nMid-air Attack - Mech\nConsume STA to perform Plunging Attack, dealing Fusion DMG.\nthe Normal Attack button shortly after casting this skill to cast Basic Attack - Mech Stage 2.\n\nDodge Counter - Mech\nthe Normal Attack button shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nthe Normal Attack button shortly after casting this skill to cast Basic Attack - Mech Stage 4.\nCan be cast in mid-air close to the ground"
+      }
+    },
+    {
+      "id": "aemeath-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "To Sculpt the Silence"
+      },
+      "description": {
+        "en": "Seraphic Duo\nWhen casting Basic Attack - Aemeath Stage 4 or Basic Attack - Mech Stage 4, enter Seraphic Duo for 5s. \n\nResonance Skill - Seraphic Duet: Overture\nWhen Aemeath is in Seraphic Duo and the \"Synchronization Rate\" is no less than 100 points, Resonance Skill to cast Resonance Skill Seraphic Duet: Overture at the cost of 100 points of \"Synchronization Rate\", dealing Fusion DMG, considered Resonance Liberation DMG.\nCan be cast in mid-air close to the ground.\nSwitch into the Mech form after casting this skill and exit Seraphic Duo. Normal Attack within a certain period of time to cast Basic Attack - Mech Stage 2.\n\nResonance Skill - Seraphic Duet: Encore\nIn the Mech form, when in Seraphic Duo and the \"Synchronization Rate\" is no less than 100 points, Resonance Skill to cast Resonance Skill Seraphic Duet: Encore at the cost of 100 points of \"Synchronization Rate\", dealing Fusion DMG, considered Resonance Liberation DMG.\nCan be cast in mid-air close to the ground.\nSwitch back to Aemeath and exit the Seraphic Duo state. Normal Attack shortly afterward to cast Basic Attack - Aemeath Stage 2.\n\nResonance Mode\n- In Resonance Mode - Tune Rupture, when Resonators in the team respond to \"Tune Rupture - Interfered\", inflict 10 of \"Rupturous Trail\" on the target for 30s, stacking up to 30 times.\n\n- In Resonance Mode - Fusion Burst, when Resonators in the team inflict \"Fusion Burst\", inflict 1 of \"Fusion Trail\" for 30s, stacking up to 30 times.\nWhile in combat, when the \"Fusion Burst\" on targets near the active Resonator reaches 0 stacks, inflict 1 stack of \"Fusion Burst\". If the targets have more than 5 stacks of \"Fusion Burst\", trigger \"Fusion Burst\" based on their max stack limit and remove all of their stacks.\n\nIn Resonance Mode - Tune Rupture/Resonance Mode - Fusion Burst, inflict \"Tune Rupture - Shifting\"/\"Fusion Burst\" when the following skills deal damage. The same skill can only trigger this effect on the same target once every 3s:\nBasic Attack - Aemeath Stage 3 & 4, Basic Attack - Mech Stage 3 & 4, Resonance Skill Sync Strike: Armament Merge, Resonance Skill Sync Strike: Call of Dawn, Intro Skill Songs Across the Universe, and Intro Skill Debut of Meteoric Radiance.\n\nResonance Skill \"Seraphic Duet\" gains the following enhancements based on Aemeath's Resonance Mode:\n- When in Resonance Mode - Tune Rupture, Resonance Skill \"Seraphic Duet\" removes \"Rupturous Trail\" stacks on nearby targets and additionally deals 5 instances of Tune Rupture DMG, each time to a random target within range. For each stack of \"Rupturous Trail\" removed from a target, the DMG Multiplier of the additional instances of Tune Rupture DMG triggered by \"Seraphic Duet\" against the target is increased by 4%. This effect lasts for 1s. The target's Off-Tune Level does not affect the triggering of these instances of Tune Rupture DMG.\n- When in Resonance Mode - Fusion Burst, Resonance Skill \"Seraphic Duet\" removes the \"Fusion Trail\" stacks on targets if they are inflicted with \"Fusion Trail\", and trigger the \"Fusion Burst\" on the target based on its max stack limit without removing its stacks. Each stack of \"Fusion Trail\" removed from the target increases the DMG Multiplier of \"Fusion Burst\" on the main target by 10%.\n\nWhen in Stardust Resonance, Resonance Skill \"Seraphic Duet\" gains the following enhancements based on Aemeath's Resonance Mode:\n- In Resonance Mode - Tune Rupture, casting Resonance Skill \"Seraphic Duet\" additionally deal 10 instances of Tune Rupture DMG.\n- In Resonance Mode - Fusion Burst, the DMG Multiplier of \"Fusion Burst\" triggered by Resonance Skill \"Seraphic Duet\" on the main target is additionally increased by 200%. The DMG Multiplier increase effect is stackable with that provided by \"Fusion Trail\".\n\nTune Rupture Response - Starburst\nActive in Resonance Mode - Tune Rupture. Deal Fusion DMG to targets within range that are affected by \"Tune Rupture - Interfered\", considered Tune Rupture DMG.\n\nStarflux Thrust\nWhen in the Mech form and \"Starflux\" is more than 200, use the Utility button to cast Starflux Thrust and soar in the air by continuously consuming \"Starflux\".\n\nSynchronization Rate\nSynchronization Rate is capped at 200 points.\n- Dealing damage with Basic Attack - Aemeath, Mid-air Attack - Aemeath, Dodge Counter - Aemeath, Basic Attack - Mech, Mid-air Attack - Mech, Dodge Counter - Mech, Resonance Skill Sync Strike: Armament Merge, and Resonance Skill Sync Strike: Call of Dawn recovers Synchronization Rate.\n- Casting Intro Skill Songs Across the Universe and Debut of Meteoric Radiance recovers 40 points of Synchronization Rate.\n- Casting Resonance Liberation Heavenfall Edict: Overdrive recovers 30 points of Synchronization Rate.\n- When in \"Instant Response\" and \"Heavenfall Edict: Unbound\" at the same time, casting Heavy Attack - Aemeath Charged II or Heavy Attack - Mech Charged II recovers 200 points of Synchronization Rate.\n\nResonance Rate\nResonance Rate is capped at 4 points.\n- Casting Resonance Skill \"Seraphic Duet\" recovers 1 point of Resonance Rate.\n- Casting Resonance Liberation Heavenfall Edict: Overdrive recovers 1 point of Resonance Rate.\n- When in Starlume Acceleration, casting Resonance Liberation Heavenfall Edict: Overdrive additionally recovers 1 point of Resonance Rate.\n\nStarflux\nStarflux is capped at 600 points.\nStarflux recovers naturally over time."
+      }
+    },
+    {
+      "id": "aemeath-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Towards the Daybreak"
+      },
+      "description": {
+        "en": "Heavenfall Edict - Overdrive\nDeal Fusion DMG. Switch into Mech form after casting this skill.\nCan be cast in mid-air close to the ground.\nCasting this skill grants the following effects:\n- Enter \"Stardust Resonance\" for 30s.\n- Enter \"Heavenfall Edict: Unbound\" for 60s.\nNormal Attack shortly after casting this skill to cast Basic Attack - Mech Stage 2.\nResonance Skill to perform Resonance Skill Form Switch shortly after casting this skill to cast Basic Attack - Aemeath Stage 2.\nThe next \"Seraphic Duet\" cast within 30s after casting this skill doesn't consume \"Rupturous Trail\"/\"Fusion Trail\".\n\nStardust Resonance\nEnhance the effect of Resonance Skill \"Seraphic Duet\".\nThis effect ends after the 2th time \"Seraphic Duet\" is cast.\n\nHeavenfall Edict - Unbound\nHeavenfall Edict - Overdrive is replaced with Heavenfall Edict - Finale.\nWhen in Heavenfall Edict - Unbound and \"Resonance Rate\" reaches the limit, enter \"Instant Response\". \"Instant Response\" is removed when the Heavenfall Edict - Unbound state ends.\n\nHeavenfall Edict - Finale\nResonance Skill or Resonance Liberation to cast Heavenfall Edict: Finale when the following conditions are met:\n- Be in the \"Heavenfall Edict: Unbound\" state.\n- \"Synchronization Rate\" reaches the limit.\n- \"Resonance Rate\" reaches the limit.\nCasting this skill depletes all \"Synchronization Rate\" and \"Resonance Rate\", dealing Fusion DMG and ends the \"Heavenfall Edict: Unbound\" state.\nSwitch back to Aemeath after casting this skill.\nCan be cast in mid-air close to the ground."
+      }
+    },
+    {
+      "id": "aemeath-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Overture of Departure"
+      },
+      "description": {
+        "en": "Songs Across the Universe\nDeal Fusion DMG.\nCasting this skill enters \"Starlume Acceleration\" for 15s.\nNormal Attack shortly after casting this skill to cast Basic Attack - Aemeath Stage 3.\nResonance Skill and cast Resonance Skill Form Switch shortly after casting this skill to cast Basic Attack - Mech Stage 3 automatically.\n\nDebut of Meteoric Radiance\nIn the Mech form, Songs Across the Universe is replaced by Debut of Meteoric Radiance.\nDeal Fusion DMG.\nCasting this skill grants \"Starlume Acceleration\" for 15s.\nNormal Attack shortly after casting this skill to cast Basic Attack - Mech Stage 3.\nResonance Skill and cast Resonance Skill Form Switch shortly after casting this skill to cast Basic Attack - Aemeath Stage 3 automatically.\n\nStarlume Acceleration\nIn Starlume Acceleration, casting Resonance Liberation Heavenfall Edict: Overdrive addtionally restores \"Resonance Rate\".\nCasting Resonance Liberation Heavenfall Edict: Overdrive ends Starlume Acceleration."
+      }
+    },
+    {
+      "id": "aemeath-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Before All Sounds"
+      }
+    },
+    {
+      "id": "aemeath-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Between the Stars"
+      }
+    },
+    {
+      "id": "aemeath-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Silent Protection"
+      }
+    },
+    {
+      "id": "aemeath-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Unlanded Melody"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "In \"Instant Response\", Heavy Attack - Aemeath and Heavy Attack - Mech gain 300% Crit. DMG increase and continuously pull in nearby target while charging.\n\nWhen Aemeath remains in a state that meets all of the following conditions for over 4s, she enters Instant Response - Brilliance:\n- Out of combat;\n- Not performing Heavy Attack - Aemeath, Heavy Attack - Mech, or Resonance Liberation Heavenfall Edict: Finale.\nInstant Response: Brilliance inherits all effects of \"Instant Response\" and remains active even when out of the duration of Heavenfall Edict: Unbound. \nWhen in Instant Response - Brilliance and not in Heavenfall Edict: Unbound, casting Heavy Attack - Aemeath Charged II or Heavy Attack - Mech Charged II grants 100 points of \"Synchronization Rate\".\n\nIn Resonance Mode - Tune Rupture or Resonance Mode - Fusion Burst, when Aemeath defeats a target affected by \"Rupturous Trail\"/\"Fusion Trail\", she enters Sealed Trail - Tune Rupture/Sealed Trail - Fusion Burst for 10s.\nWhile in Sealed Trail - Tune Rupture or Sealed Trail - Fusion Burst, Aemeath records the highest stack count of \"Rupturous Trail\"/\"Fusion Trail\" among the targets defeated.\nHer next skill that directly damages the target immediately inflicts the targets with the recorded stacks of \"Rupturous Trail\"/\"Fusion Trail\", up to the current max limit of \"Rupturous Trail\"/\"Fusion Trail\". This ends Sealed Trail - Tune Rupture/Sealed Trail - Fusion Burst and Aemeath cannot enter Sealed Trail - Tune Rupture or Sealed Trail - Fusion Burst for 1s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill Seraphic Duet: Overture is increased by 100%.\nThe DMG Multiplier of Resonance Skill Seraphic Duet: Encore is increased by 100%.\n\nWhile in Resonance Mode - Tune Rupture, when the additional instances Tune Rupture DMG triggered by Resonance Skill \"Seraphic Duet\" hit the same target, the DMG Multiplier of the Tune Rupture DMG triggered by Resonance Skill \"Seraphic Duet\" against this target is increased by 20% for 1s, stacking up to 5 times.\n\nWhile in Resonance Mode - Fusion Burst, gain the following effects:\n- In the \"Stardust Resonance\" state, the DMG Multiplier of \"Fusion Burst\" triggered by Resonance Skill \"Seraphic Duet\" is further increased to 400% against the main target of the \"Fusion Burst\".\n- \"Fusion Trail\" now additionally increases the DMG Multiplier of \"Fusion Trail\" triggered by Resonance Skill \"Seraphic Duet\". Each stack of \"Fusion Trail\" removed now provides a 15% DMG Multiplier increase to \"Fusion Burst\" on the main target.\n- In combat state, when a target near the active Resonator in the team is defeated, immediately trigger \"Fusion Burst\" based on the target's current stack limit of \"Fusion Burst\"."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Resonance Liberation Heavenfall Edict: Finale's DMG Multiplier is increased by 100%.\nResonance Liberation Heavenfall Edict: Overdrive's DMG Multiplier is increased by 40%.\n\nIn \"Instant Response\", Aemeath now inflicts \"Tune Rupture - Shifting\" or \"Fusion Burst\" on nearby targets while casting Heavy Attack - Aemeath or Heavy Attack - Mech, based on her current Resonance Mode.\n\nInherent Skill Between the Stars is replaced with the following effects:\n\n- In Resonance Mode - Tune Rupture, when Resonators in the team inflict \"Tune Rupture - Shifting\" or deal Tune Rupture DMG, Aemeath's Crit. DMG is increased by 60%, and Resonance Liberation Heavenfall Edict: Finale DMG is now Amplified by 25%.\nResonators joining the team or switching Resonance Mode resets this effect.\n\n- In Resonance Mode - Fusion Burst, when Resonators in the team inflict \"Fusion Burst\", Aemeath's Crit. DMG is increased by 60%, and Resonance Liberation Heavenfall Edict: Finale DMG is now Amplified by 25%.\nResonators joining the team or switching Resonance Mode resets this effect."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When casting Intro Skill Songs Across the Universe, Intro Skill Debut of Meteoric Radiance, Resonance Skill \"Sync Strike\" and Resonance Skill \"Seraphic Duet\", Resonators in the team gain 20% All-Attribute DMG Bonus for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When Aemeath defeats a target directly with her skills, \"Starflux\" is reset to 100%.\n\nWhen taking fatal damage, Aemeath is knocked out and turns into 2D Digital Ghost for 5s.\nIn the 2D Digital Ghost state, Aemeath grants Resonators in the team a Shield equal to 360% of her ATK for 5s. As she exits from the 2D Digital Ghost state, she revives and recovers 100% of her Max HP and 30 points of Resonance Energy. This effect can be triggered once every 10 min.\nWhen Aemeath revives, she exits the 2D Digital Ghost state and removes the Shield provided."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Targets take 40% more Resonance Liberation DMG from Aemeath.\n\nWhen in Resonance Mode - Tune Rupture, Aemeath's Tune Rupture DMG can critically hit, with a fixed Crit. Rate of 80%, and fixed Crit. DMG of 275%.\n\nWhen in Resonance Mode - Fusion Burst and in combat state, Fusion Burst DMG triggered on targets near the active Resonator in the team can critically hit, with a fixed Crit. Rate of 80%, and fixed Crit. DMG of 275%.\n\nThe stacks of \"Rupturous Trail\" and \"Fusion Trail\" inflicted on the target through Forte Circuit To Sculpt the Silence is doubled.\n\nIn Resonance Mode - Tune Rupture/Resonance Mode - Fusion Burst and in combat, the max stack limit of \"Rupturous Trail\"/\"Fusion Trail\" on the targets near the active Resonator in the team is increased to 60. While casting Resonance Skill \"Seraphic Duet\", inflict 10 stacks of \"Rupturous Trail\"/\"Fusion Trail\" on targets within range for 30s."
+      }
+    }
+  ],
+  "introduced_in": "3.1",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill→Echo Skill→Basic Attack*2→Resonance Skill→Resonance Liberation→Basic Attack*3→Resonance Skill→Basic Attack*3→Resonance Skill→Heavy Attack→Resonance Liberation/Resonance Skill→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
