@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "calcharo",
+  "entity_type": "character",
+  "names": {
+    "en": "Calcharo"
+  },
+  "summary": {
+    "en": "Calcharo is a 5-star Electro Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1301 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-04",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1301",
+      "retrieved_at": "2026-12-04",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1301 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1301",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Calcharo — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/26174bff9a90260842db44a840da1525.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/26174bff9a90260842db44a840da1525.png"
+  },
+  "skills": [
+    {
+      "id": "calcharo-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Gnawing Fangs"
+      },
+      "description": {
+        "en": "Basic Attack\n\nCalcharo performs up to 4 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack\n\nConsumes STA to attack the target, dealing Electro DMG.\n\nMid-air Attack\n\nConsumes STA to perform a Mid-Air Plunging Attack, dealing Electro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "calcharo-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Extermination Order"
+      },
+      "description": {
+        "en": "Calcharo performs up to 3 consecutive attacks, dealing Electro DMG.\n\nIf Calcharo is switched off field, or if Resonance Skill Extermination Order is not activated again in a while, this skill will enter Cooldown.\n\nResonance Skill Extermination Order does not interrupt Calcharo's Basic Attack cycle."
+      }
+    },
+    {
+      "id": "calcharo-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Hunting Mission"
+      },
+      "description": {
+        "en": "Heavy Attack: \"Mercy\"\n\nWhen Calcharo has 3 \"Cruelty\", his Heavy Attack is replaced with Heavy Attack \"Mercy.\"\n\nWhen casting Heavy Attack \"Mercy\", Calcharo consumes 3 \"Cruelty\" to deal Electro DMG, considered as Heavy Attack DMG, and recovers Resonance Energy and Concerto Energy.\n\n\"Cruelty\"\n\nCalcharo can hold up to 3 \"Cruelty.\"\n\nIn Resonance Liberation Deathblade Gear state, \"Cruelty\" cannot be acquired.\n\nWhen Resonance Skill Extermination Order hits the target, gain 1 \"Cruelty.\"\n\nHeavy Attack: \"Death Messenger\"\n\nWhen Calcharo has 5 \"Killing Intent\", his Basic Attack is replaced with Heavy Attack \"Death Messenger.\"\n\nWhen casting Heavy Attack \"Death Messenger,\" Calcharo consumes 5 \"Killing Intent\" to deal Electro DMG, considered as Resonance Liberation DMG, and recovers Resonance Energy and Concerto Energy.\n\n\"Killing Intent\"\n\nIn Resonance Liberation Deathblade Gear state, Calcharo's Forte Gauge is replaced with \"Killing Intent\", stacking up to 5.\n\nWhen Basic Attack Hounds Roar hits the target, Calcharo gains 1 \"Killing Intent.\""
+      }
+    },
+    {
+      "id": "calcharo-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Phantom Etching"
+      },
+      "description": {
+        "en": "Calcharo attacks the target, dealing Electro DMG and enters Deathblade Gear state. After Deathblade Gear state ends, Calcharo's next Intro Skill is replaced with Intro Skill \"Necessary Means\", which deals Electro DMG, considered as Intro Skill DMG.\n\nDeathblade Gear\n\n-Basic Attack is replaced with Basic Attack Hounds Roar.\n\n-Heavy Attack deals increased DMG, considered as Resonance Liberation DMG.\n\n-Dodge Counter deals increased DMG, considered as Resonance Liberation DMG.\n\nBasic Attack: Hounds Roar\n\nCalcharo performs up to 5 consecutive attacks, dealing Electro DMG, considered as Basic Attack DMG."
+      }
+    },
+    {
+      "id": "calcharo-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Wanted Outlaw"
+      },
+      "description": {
+        "en": "Attack the target, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "calcharo-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Bloodshed Awaken"
+      }
+    },
+    {
+      "id": "calcharo-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Revenant Rush"
+      }
+    },
+    {
+      "id": "calcharo-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Shadowy Raid"
+      }
+    },
+    {
+      "id": "calcharo-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "When Resonance Skill Extermination Order hits a target, it additionally recovers 10 Resonance Energy. This can be triggered once every 20s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "After Calcharo casts Intro Skill Wanted Criminal or Intro Skill \"Necessary Means\", his Resonance Skill DMG Bonus is increased by 30% for 15s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "During the Resonance Liberation Deathblade Gear state, Calcharo's Electro DMG Bonus is increased by 25%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "After casting Outro Skill Shadowy Raid, Electro DMG Bonus of all team members is increased by 20% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Intro Skill Wanted Criminal and Intro Skill \"Necessary Means\" deal 50% more DMG."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "When casting Resonance Liberation \"Death Messenger\", Calcharo will summon 2 Phantoms to perform Coordinated Attacks. Each Phantom deals Electro DMG equal to 100.00% of Calcharo's ATK, which is considered Resonance Liberation DMG."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Heavy Attack → Basic Attack*4 → Resonance Skill → Basic Attack → Heavy Attack → Basic Attack*4 → Dodge → Basic Attack → Heavy Attack"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

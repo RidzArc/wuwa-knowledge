@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "jingran",
+  "entity_type": "character",
+  "names": {
+    "en": "Jingran"
+  },
+  "summary": {
+    "en": "Jingran is a 5-star Fusion Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1212 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-04",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1212",
+      "retrieved_at": "2026-12-04",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1212 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1212",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Jingran — Version 3.6",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.6."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/a424a39132444fd097ba1a57f3588a2a/7ba64e1c268d88cf24c5e6e63f7449a3.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/3b3c0d664435a2fa97373594dd68ba01/7ba64e1c268d88cf24c5e6e63f7449a3.png"
+  },
+  "skills": [
+    {
+      "id": "jingran-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Edge of Life and Death"
+      },
+      "description": {
+        "en": "Basic Attack - Drink Soul\nWhile in the Yin Vessel state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Drink Soul Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Drink Soul Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nBasic Attack - Devil's Bane\nWhile in the Yang Font state, perform up to 4 consecutive attacks, dealing Fusion DMG.\nCasting Basic Attack - Devil's Bane Stage 3 restores 50 of Qi, dealing Heavy Attack DMG.\nCasting Basic Attack - Devil's Bane Stage 4 restores 50 of Qi, dealing Heavy Attack DMG.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack in the air, dealing Fusion DMG.\nWhile in the Yin Vessel state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2.\n\nDodge Counter - Nether Dive\nWhile in the Yin Vessel state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Nether Dive restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 4.\n\nDodge Counter - Light Watch\nWhile in the Yang Font state, Normal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCasting Dodge Counter - Light Watch restores 100 of Qi, dealing Heavy Attack DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 4.\n\nShadow Step\nWhile in combat and on the ground, Dodge with directional input to cast Shadow Step, dealing fix amount of Fusion DMG, considered Basic Attack DMG. This instance of damage is not affect by any DMG Bonus effects. Successful Dodge may be triggered within a certain time into the action of this skill.\nWhile in the Yin Vessel state, Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
+      }
+    },
+    {
+      "id": "jingran-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Malevolent Encounter"
+      },
+      "description": {
+        "en": "Resonance Skill - Encroaching Yin\nWhile in the Yin Vessel state, Resonance Skill - Encroaching Yin is available, which deals Fusion DMG.\nResonance Skill - Encroaching Yin can be cast in mid-air.\n\nResonance Skill - Scorching Yang\nWhile in the Yang Font state, Resonance Skill - Scorching Yang is available, which deals Fusion DMG.\nResonance Skill - Scorching Yang can be cast in mid-air.\n\nCleanse of Impurity\nCasting Resonance Skill - Encroaching Yin or Resonance Skill - Scorching Yang grants Cleanse of Impurity for 4s or until one of the following conditions is met:\n- Switching to another Resonator.\n- Switching to the Yin Vessel or Yang Font state.\n- Casting Resonance Skill - Netherworld Traverse or Resonance Skill - Afterlife's Guide.\n\nResonance Skill - Netherworld Traverse\nWhile in the Yin Vessel state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Netherworld Traverse, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Netherworld Traverse, restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\n\nResonance Skill - Afterlife's Guide\nWhile in the Yang Font state with Cleanse of Impurity, or hold Normal Attack in mid-air to cast Resonance Skill - Afterlife's Guide, dealing Fusion DMG, considered Heavy Attack DMG.\nCasting Resonance Skill - Afterlife's Guide restores 100 of Qi.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2."
+      }
+    },
+    {
+      "id": "jingran-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Upstream Along Santu"
+      },
+      "description": {
+        "en": "Qi Modulation\nJingran switches between the Yin Vessel and Yang Font states by casting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander. Jingran is in the Yang Font state by default.\n\nHeavy Attack - Soul Raid\nWhen Jingran holds 300 points of Qi while in the Yin Vessel state, hold Normal Attack to consume 300 of Qi to cast Heavy Attack - Soul Raid, dealing Fusion DMG.\nAfter casting Heavy Attack - Soul Raid, Jingran switches to the Yang Font state.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2.\n\nHeavy Attack - Stardome Meander\nWhen Jingran holds 300 points of Qi while in the Yang Font state, hold Normal Attack to consume 300 of Qi to cast Heavy Attack - Stardome Meander, dealing Fusion DMG.\nAfter casting Heavy Attack - Stardome Meander, Jingran switches to the Yin Vessel state.\nor hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nHeavy Attack - Stardome Meander can be cast in mid-air.\n\nQi\nMax 300 points.\n- Casting Basic Attack - Drink Soul Stage 3, Basic Attack - Drink Soul Stage 4, Basic Attack - Devil's Bane Stage 3, or Basic Attack - Devil's Bane Stage 4 restores 50 of Qi.\n- Casting Dodge Counter - Nether Dive, Dodge Counter - Light Watch, Resonance Skill - Netherworld Traverse, Resonance Skill - Afterlife's Guide, or Intro Skill - Question the Tombs restores 100 of Qi.\n- Casting Resonance Liberation - Burial of Thousand Souls or casting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander with Wayfarer's Mark restores 200 of Qi.\n\nFire of Life\nMax 100 points.\n- Casting Resonance Liberation - Burial of Thousand Souls grants 100 of Fire of Life.\n- All Fire of Life is cleared when Yinghuo ends.\nWhile in Yinghuo, if Fire of Life is not at 0 , casting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander consumes 25 of Fire of Life, and the DMG Multiplier of this Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander is increased based on Jingran's Max HP: The DMG Multiplier of this Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander is increased for every 1000 of Jingran's Max HP over 25000. Up to 25000 points of Jingran's Max HP count towards this effect.\n\nNether to Light\n- Jingran's DEF is fixed at 0.\n- Jingran gains Incoming Healing Bonus based on Max HP: For every 1000 of Max HP, Jingran receives 6.2% Incoming Healing Bonus, up to 310%.\n- Jingran gains Fusion DMG Bonus based on Max HP: For every 1000 of Max HP, Jingran receives 1.5% Fusion DMG Bonus, up to 75%.\n\nYang Changes, Yin Unites\nJingran gains additional ATK based on Max HP: For every 1000 of Max HP, Jingran gains 36 additional ATK, up to 1800."
+      }
+    },
+    {
+      "id": "jingran-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Burial of Thousand Souls"
+      },
+      "description": {
+        "en": "Resonance Liberation - Burial of Thousand Souls can be cast in mid-air close to the ground.\nAttack the target, dealing Fusion DMG, considered Heavy Attack DMG, and granting 100 of Fire of Life.\nGain the following effects after casting this skill:\n- If Jingran's current HP is above 50% of the Max HP, reduce his current HP to 50% of the Max HP.\n- Gain 200 of Qi.\n- Gain 3 of Wayfarer's Mark.\n- Enter the Yinghuo state for 15s.\n\nWayfarer's Mark\nMax 3 stacks.\nCasting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander restores 200 of Qi and reduces 1 of Wayfarer's Mark. This effect lasts for 15s.\n\nYinghuo\n- Dealing damage with Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander summons Chimei Wangliang to attack the targets, which deals Fusion DMG, considered Heavy Attack DMG. This effect can be triggered once per Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander.\n- All Fire of Life will be removed as Yinghuo ends."
+      }
+    },
+    {
+      "id": "jingran-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Question the Tombs"
+      },
+      "description": {
+        "en": "Attack the target, dealing Fusion DMG. Consume and convert all Ghost Shroud to equal stacks of Fortune in Disguise.\nCasting Question the Tombs restores 100 of Qi.\nWhile in the Yin Vessel state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Drink Soul Stage 2.\nWhile in the Yang Font state, or hold Normal Attack shortly after casting this skill to cast Basic Attack - Devil's Bane Stage 2.\n\nFortune in Disguise\nMax 50 stacks. Each stack of Fortune in Disguise grants additional Fusion DMG Bonus based on Jingran's Max HP: For every 1000 points of Max HP, Jingran gains 0.05% additional Fusion DMG Bonus for 15s, up to 2.5% for each stack of Fortune in Disguise.\nSwitching to another Resonator ends the effect.\n\nGhost Shroud\n- Max 50 points.\n- When Jingran gains a Shield, he gains 1 of Ghost Shroud. This effect can be triggered once every 0.5s."
+      }
+    },
+    {
+      "id": "jingran-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Hark the Dust"
+      }
+    },
+    {
+      "id": "jingran-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Trace the Vestige"
+      }
+    },
+    {
+      "id": "jingran-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Rising Fortune and Ebbing Evil"
+      }
+    },
+    {
+      "id": "jingran-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The DMG Multipliers of Resonance Skill - Encroaching Yin, Resonance Skill - Netherworld Traverse, Resonance Skill - Scorching Yang, and Resonance Skill - Afterlife's Guide are increased by 80%.\nResonance Skill - Encroaching Yin, Resonance Skill - Netherworld Traverse, Resonance Skill - Scorching Yang, and Resonance Skill - Afterlife's Guide are now immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multipliers of Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander are increased by 46%. While in the Yinghuo state, the DMG Multiplier increase effect via Fire of Life on Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander is increased by 46%.\n\nUpon entering combat, Jingran gains the following effects, triggered once every 4s:\n- Gains 300 of Qi.\n- Gains Netherworld's Boon.\n\nNetherworld's Boon\nCasting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander restores 25% of Max Resonance Energy and grants Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander 180% DMG Amplification for 4s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "When Jingran casts Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander, gain 5 of Ghost Shroud.\n\nWhen Jingran casts Resonance Liberation - Burial of Thousand Souls,Yang Changes, Yin Unites is replaced by Yin-Yang Everflow for 15s.\n\nYin-Yang Everflow\nJingran gains additional ATK based on Max HP: For every 1000 of Jingran's Max HP, gain 50 additional ATK, up to 2500."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When a Resonator in the team gains a Shield, all Resonators in the team gain 20% All-Attribute DMG Bonus for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When Jingran takes a fatal blow, he will not fall and will instead gain a Shield equal to 50% of Max HP for 15s. This effect can be triggered once every 10 min. This Shield will not be passed on to the incoming Resonator."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Targets take 40% more Heavy Attack DMG from Jingran.\n\nThe DMG Multiplier of Chimei Wangliang is increased by 80%.\n\nUpon entering the Yinghuo state, Jingran gains the Parade of Thousand Souls effect for 15s. During this effect, if Jingran is the active Resonator in the team, upon dealing damage, Jingran summons Chimei Wangliang to attack the targets, dealing Fusion DMG, considered Heavy Attack DMG.\n\nChimei Wangliang can be summoned this way at an interval of 1s for up to 8 times. Parade of Thousand Souls ends and the available summon charges of Chimei Wangliang reset when either of the following conditions is met:\n- Cast Resonance Liberation - Burial of Thousand Souls.\n- Yinghuo ends or is removed."
+      }
+    }
+  ],
+  "introduced_in": "3.6",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Hold - Heavy Attack →  Resonance Skill → Hold - Heavy Attack →  Resonance Skill →  Hold - Heavy Attack → Basic Attack*3 →  Hold - Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

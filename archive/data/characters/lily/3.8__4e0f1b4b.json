@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "id": "lily",
+  "entity_type": "character",
+  "names": {
+    "en": "Lily"
+  },
+  "summary": {
+    "en": "Lily is a 5-star Spectro Pistols Resonator in Wuthering Waves, focused on support, healing, and team DMG amplification."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1512 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-04",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1512",
+      "retrieved_at": "2026-12-04",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1512 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1512",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Lily — Version 3.8",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.8."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "support",
+    "healer"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/f4caba75be8651a57a49a7ee3595a906/6cc2275c788f35471d114c4b72dfdf4f.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/3e3c82c93e14f46cfe5d8084026d2dfb/6cc2275c788f35471d114c4b72dfdf4f.png"
+  },
+  "skills": [
+    {
+      "id": "lily-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Mend and Cleanse"
+      },
+      "description": {
+        "en": "Basic Attack\nrepeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Spectro DMG.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\nNormal Attack shortly after a successful Dodge to attack the target, dealing Spectro DMG. Normal Attack shortly after casting this skill to cast Basic Attack Stage 4."
+      }
+    },
+    {
+      "id": "lily-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Dream Blend"
+      },
+      "description": {
+        "en": "Resonance Skill - Nightmare Blend\nLily starts with Heavy Attack - Woven Fairytale by default. When Heavy Attack - Woven Fairytale is active, Resonance Skill to deal Spectro DMG to nearby targets, then switch to Heavy Attack - Woven Phantasm.\nThis skill shares a Cooldown with Resonance Skill - Reverie Blend.\n\nResonance Skill - Reverie Blend\nWhen Heavy Attack - Woven Phantasm is active, Resonance Skill to deal Spectro DMG to nearby targets, then switch to Heavy Attack - Woven Fairytale.\nThis skill shares a Cooldown with Resonance Skill - Nightmare Blend."
+      }
+    },
+    {
+      "id": "lily-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Dreamland of Flowers"
+      },
+      "description": {
+        "en": "Dream Perfume\nCan hold up to 300 points.\nBasic Attack, Mid-air Attack, and Dodge Counter restore Dream Perfume when dealing damage.\nCasting Resonance Skill - Reverie Blend or Resonance Skill - Nightmare Blend restores 130 points of Dream Perfume.\nCasting Intro Skill - Eternal Bloom restores 130 points of Dream Perfume.\n\nDreambell Chime\nCan hold up to 300 points.\nCan be gained continuously during Heavy Attack - Woven Fairytale and Heavy Attack - Woven Phantasm. Any unconsumed Dreambell Chime will be converted into an equal amount of Dream Perfume.\n\nHeavy Attack - Woven Fairytale\nWhen Dream Perfume is full, hold Normal Attack to cast Heavy Attack - Woven Fairytale, consuming all Dream Perfume to grant 1 stack of Dream Shelter. During the skill, Lily pulls in nearby targets and continuously deals Spectro DMG to them. She also heals all Resonators in the team every second for 2s.\nCasting Heavy Attack - Woven Fairytale grants Lily Wish of Praying Dream.\nSwitching to another Resonator during Heavy Attack - Woven Fairytale ends the skill immediately.\nLily continuously gains Dreambell Chime and Concerto Energy (up to 30 points) during the skill.\nWhen Dreambell Chime reaches 300 points, or hold Normal Attack to end the skill immediately and cast Heavy Attack - Fairytale's Finale. Heavy Attack - Fairytale's Finale is automatically cast at the end of Heavy Attack - Woven Fairytale. Casting Heavy Attack - Fairytale's Finale consumes all Dreambell Chime.\n\nHeavy Attack - Fairytale's Finale\nAttack targets within range, dealing Spectro DMG.\nFor every 1% of Lily's Energy Regen exceeding 100%, this skill gains 0.5% Crit. Rate, up to 80%, and 1% Crit. DMG, up to 160%.\nLily gains Sillage for 6s while casting this skill. Casting Outro Skill consumes Sillage and grants Silvered Dream to Resonators in the team. This effect can be triggered once every 20s.\nLily cannot be switched out while casting this skill.\n\nHeavy Attack - Woven Phantasm\nWhen Dream Perfume is full, hold Normal Attack to cast Heavy Attack - Woven Phantasm, consuming all Dream Perfume to grant 1 stack of Dream Shelter. During the skill, Lily pulls in nearby targets and continuously deals Spectro DMG to them. She also heals all Resonators in the team every second for 2s.\nCasting Heavy Attack - Woven Phantasm grants Lily Wish of Praying Dream.\nSwitching to another Resonator during Heavy Attack - Woven Phantasm ends the skill immediately.\nLily continuously gains Dreambell Chime and Concerto Energy (up to 30 points) during the skill.\nWhen Dreambell Chime reaches 300 points, or hold Normal Attack to end the skill immediately and cast Heavy Attack - Phantasm's End. Heavy Attack - Phantasm's End is automatically cast at the end of Heavy Attack - Woven Phantasm. Casting Heavy Attack - Phantasm's End consumes all Dreambell Chime.\n\nHeavy Attack - Phantasm's End\nAttack targets within range, dealing Spectro DMG.\nFor every 1% of Lily's Energy Regen exceeding 100%, this skill gains 0.5% Crit. Rate, up to 80%, and 1% Crit. DMG, up to 160%.\nLily gains Sillage for 6s while casting this skill. Casting Outro Skill consumes Sillage and grants Silvered Dream to Resonators in the team. This effect can be triggered once every 20s.\nLily cannot be switched out while casting this skill.\n\nSilvered Dream\nLasts for 30s.\nWhen the Resonator with this effect is the active Resonator and can trigger Unison Response, each stack of Unison Boon on the team increases their ATK by 0.1% for every 1% of Lily's Energy Regen exceeding 190%, up to 7%, counting up to 4 stacks of Unison Boon.\nThe active Resonator's Echo Skill DMG gains more Crit. Rate and Crit. DMG. For every 0.7% of Lily's Energy Regen exceeding 190%, the Crit. Rate of Echo Skill DMG is increased by 0.1%, up to 10%, and the Crit. DMG of Echo Skill DMG is increased by 0.2%, up to 20%.\nAll Resonators in the team gain increased resistance to interruption.\n\nDream Shelter\nCasting Heavy Attack - Woven Fairytale or Heavy Attack - Woven Phantasm grants 1 stack of Dream Shelter, stacking up to 1 time. Dream Shelter is removed when Heavy Attack - Fairytale's Finale or Heavy Attack - Phantasm's End ends, or when Heavy Attack - Woven Fairytale or Heavy Attack - Woven Phantasm is interrupted. Receiving damage from an enemy target consumes 1 stack of Dream Shelter to grant Lily immunity to interruption and reduce the DMG taken by 60% for 1s. This effect can be triggered once per second.\n\nWish of Praying Dream\nCan be gained once every 25s.\nWhen Lily has Wish of Praying Dream, the current Heavy Attack - Woven Fairytale or Heavy Attack - Woven Phantasm consumes Wish of Praying Dream to increase the skill's healing by 400%."
+      }
+    },
+    {
+      "id": "lily-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Into the Dream Cradle"
+      },
+      "description": {
+        "en": "Casting this skill sends Lily into Slumberland and grants her Cradle Lullaby.\nCasting this skill also grants Lily a Shield equal to 100% of her Max HP for 4s. This Shield will not be passed on to the incoming Resonator.\nCan be cast in mid-air close to the ground.\n\nSlumberland\nLasts for 50s. When Lily is in Slumberland, she heals the nearby active Resonator every 3s. During Slumberland, use directional input to command Dreambind to attack, dealing Spectro DMG to nearby targets. Dreambind pulls in targets within a certain range every 5s while attacking, and stops attacking 10s after movement stops. Resonance Liberation again during Slumberland to end it early.\nWhen Lily is in Slumberland and a Resonator in the team other than Lily casts Intro Skill, targets within a certain range are pulled in. This effect can be triggered once every 10s. Lily is immune to interruption during Slumberland and takes 50% less DMG.\nSwitching to another Resonator during Slumberland keeps Lily on the field but stops the attacks of Dreambind. Lily leaves the field when Slumberland ends, or earlier if she gets too far from the active Resonator. Casting Intro Skill - Eternal Bloom also ends Slumberland immediately.\n\nCradle Lullaby\nLasts for 25s. While this effect is active, each Intro Skill cast by a Resonator in the team other than Lily grants 1 stack of Dream Aroma. Cradle Lullaby is removed when Lily is the incoming Resonator.\n\nDream Aroma\nStacks up to 4 times. Each stack increases the ATK of all Resonators in the team by 0.1% for every 1% of Lily's Energy Regen exceeding 190%, up to 7%. This effect is removed when Lily is the incoming Resonator or when Cradle Lullaby ends."
+      }
+    },
+    {
+      "id": "lily-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Blooming Dream"
+      },
+      "description": {
+        "en": "First Bloom\nAttack the target, dealing Spectro DMG. Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.\n\nEternal Bloom\nAfter casting Resonance Liberation - Into the Dream Cradle, Lily's next Intro Skill First Bloom is replaced with Eternal Bloom. When cast, it attacks the target, dealing Spectro DMG.\nFor every 1% of Lily's Energy Regen exceeding 100%, this skill gains 0.5% Crit. Rate, up to 80%, and 1% Crit. DMG, up to 160%.\nCasting this skill grants Deep Dream Fragrance for 8s. Casting Heavy Attack - Woven Fairytale or Heavy Attack - Woven Phantasm consumes Deep Dream Fragrance to additionally grant 100 points of Dreambell Chime.\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 3."
+      }
+    },
+    {
+      "id": "lily-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Woven Scent"
+      }
+    },
+    {
+      "id": "lily-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Flowers for You"
+      }
+    },
+    {
+      "id": "lily-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Blooming Fragrance"
+      }
+    },
+    {
+      "id": "lily-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Pistols"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Increases Spectro DMG Bonus by 20% while in Dreamland state."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Coordinated attacks trigger 1 additional instance of Spectro DMG."
+      }
+    }
+  ],
+  "introduced_in": "3.8",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack*2 → Enhanced Heavy Attack → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    },
+    "/role_tags": {
+      "fact_class": "official",
+      "source_ids": [
+        "kuro-official-patch-notes"
+      ],
+      "note": "Corrected from stale main-dps tag; Patch 3.8 official highlights describe Lily as support/healer focused on traction and DMG amplification."
+    }
+  }
+}

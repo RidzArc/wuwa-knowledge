@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "rebecca",
+  "entity_type": "character",
+  "names": {
+    "en": "Rebecca"
+  },
+  "summary": {
+    "en": "Rebecca is a 5-star Electro Pistols Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1308 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-04",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1308",
+      "retrieved_at": "2026-12-04",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1308 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1308",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Rebecca — Version 3.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.4."
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/55b3b96fcdfc9942bff4bf963ce2bf96/12f4a3c1249a4d44190e7757b314ac53.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/46a2036c6e6e5a89133570f18abe6d7f/12f4a3c1249a4d44190e7757b314ac53.png"
+  },
+  "skills": [
+    {
+      "id": "rebecca-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Mix-'n'-Match"
+      },
+      "description": {
+        "en": "Basic Attack - Huntress\nPerform up to 3 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack - Huntress\nHold Normal Attack to continuously fire at enemies at the cost of STA, dealing Electro DMG, considered Basic Attack DMG.\n- Hold and then release Normal Attack while Rebecca is not casting Tactical Dodge - Huntress to cast Heavy Attack - Eat Lead!: Huntress\n\nHeavy Attack - Eat Lead!: Huntress\nDeal Electro DMG.\n\nComin' in Hot! - Huntress\nSomersault in mid-air and land.\nKeep holding Normal Attack after casting this skill to follow up with Heavy Attack - Huntress without consuming STA.\n\nMid-air Plunging Attack - Huntress\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\nDodge Counter - Huntress\nPress Normal Attack shortly after a successful Dodge to strike the target, dealing Electro DMG.\n\nTactical Dodge - Huntress\nPress Dodge to attack the target while dodging, dealing Electro DMG.\nCan be cast during the following actions (while on the ground):\n- Performing Basic Attack - Huntress.\n- Performing Heavy Attack - Huntress.\n- Performing Heavy Attack - Eat Lead!: Huntress\n- Casting Comin' in Hot! - Huntress.\n- Casting Tactical Dodge - Huntress.\n- Casting Resonance Skill.\n- Casting Intro Skill.\nAdditional Electro DMG is dealt upon a successful Dodge during Tactical Dodge - Huntress.\nKeep holding Normal Attack after casting this skill to follow up with Heavy Attack - Huntress without consuming STA.\n\nBasic Attack - Guts\nPerform up to 3 consecutive attacks, dealing Electro DMG.\nCasting Tactical Dodge - Guts does not reset Basic Attack - Huntress's attack cycle within a certain time.\n\nHeavy Attack - Guts\nConsume STA and attack the target, dealing Electro DMG.\n\nMid-air Plunging Attack - Guts\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\nDodge Counter - Guts\nPress Normal Attack shortly after a successful Dodge to strike the target, dealing Electro DMG.\n\nTactical Dodge - Guts\nPress Dodge and attack the target while dodging, dealing Electro DMG.\nCan be cast during the following actions (while on the ground):\n- Performing Basic Attack - Guts.\n- Casting Tactical Dodge - Guts.\n- Casting Resonance Skill.\n- Casting Intro Skill.\nAdditional Electro DMG is dealt upon a successful Dodge during Tactical Dodge - Guts."
+      }
+    },
+    {
+      "id": "rebecca-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Tactical Tweaks"
+      },
+      "description": {
+        "en": "Resonance Skill - It's Big Boomin' Time!\nResonance Skill when in the Huntress mode to close the distance and spray lead at enemies, then switch to the Guts mode to blast the target, dealing Electro DMG.\n\nResonance Skill - Come 'n' Get Me!\nResonance Skill when in the Guts mode to spray lead at the enemy, then use recoil from shooting the ground to close the distance and switch to Huntress mode to continue the barrage, dealing Electro DMG.\nor hold Normal Attack when close to the ground shortly after casting this skill to follow up with Comin' in Hot! - Huntress."
+      }
+    },
+    {
+      "id": "rebecca-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Gloves Are Comin' Off!"
+      },
+      "description": {
+        "en": "Switch Gears!\nUpon casting Resonance Skill or Intro Skill, Rebecca can freely switch between the Huntress and Guts modes.\n- The Huntress mode increases Rebecca's Crit. DMG by 30%.\n- The Guts mode allows Rebecca to ignore 15% of the target's DEF.\nBy default, Rebecca starts in the Huntress mode.\n\nHack - Shifting\nRebecca inflicts Hack - Shifting upon dealing damage to the targets through the following skills. The same skill can trigger this effect once every 3s:\nIntro Skill - Yo, It's Big Boomin' Time!, Intro Skill - Hey, Leadhead, Come 'n' Get Me!, Heavy Attack - Rat-tat-tat!: Huntress, Heavy Attack - Bang-bang-bang!: Guts, and Resonance Liberation - BOOM! Fireworks!.\n\nHack Response - Meltdown\nDeal Electro DMG to all targets affected by Hack - Interfered within the range, considered Hack DMG.\n\nHeavy Attack - Rat-tat-tat!: Huntress\nAt 120 points of Fervor, Heavy Attack - Huntress is replaced with Heavy Attack - Rat-tat-tat!: Huntress. Hold Normal Attack to cast Heavy Attack - Rat-tat-tat!: Huntress, which consumes all Fervor to pull in nearby targets and deal Electro DMG, considered Basic Attack DMG.\nDuring Heavy Attack - Huntress, if Fervor is at 120 points and Rebecca is not in the action of Tactical Dodge - Huntress, release Normal Attack to cast Heavy Attack - Rat-tat-tat!: Huntress.\n\nHeavy Attack - Bang-bang-bang!: Guts\nAt 120 points of Fervor, Heavy Attack - Guts is replaced with Heavy Attack - Bang-bang-bang!: Guts. Hold Normal Attack to cast Heavy Attack - Bang-bang-bang!: Guts, which consumes all Fervor to pull in nearby targets and deal Electro DMG, considered Basic Attack DMG.\n\nFervor\nRebecca can hold up to 120 points of Fervor.\nNormal Attacks restore Fervor upon damaging the target.\nResonance Skill restores Fervor upon damaging the target.\nWhen A Girl Gets What She Wants! is gained by casting Intro Skill - Yo, It's Big Boomin' Time! or Intro Skill - Hey, Leadhead, Come 'n' Get Me!, Rebecca restores 50 of Fervor.\n\nHot Hand\nRebecca can hold up to 120 points of Hot Hand.\nRegenerates over time at a rate of 10 per second.\nCasting Heavy Attack - Rat-tat-tat!: Huntress or Heavy Attack - Bang-bang-bang!: Guts restores 40 .\n\nA Girl Gets What She Wants!\nAt 120 points of Hot Hand, casting Intro Skill - Yo, It's Big Boomin' Time!, Intro Skill - Hey, Leadhead, Come 'n' Get Me!, Resonance Skill - It's Big Boomin' Time!, or Resonance Skill - Come 'n' Get Me! grants the following effects for 12s:\nRebecca simultaneously gains the Stat Bonuses of both the Huntress and Guts modes, regardless of which mode she's currently in.\nHot Hand cannot be restored during this period and is consumed by 10 per second."
+      }
+    },
+    {
+      "id": "rebecca-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Party 'til Dawn!"
+      },
+      "description": {
+        "en": "Switching to Mk. 31 HMG mode generates a field of Stagnation for 9.5s, in which:\nRebecca fires the Mk. 31 HMG automatically, dealing Electro DMG, considered Basic Attack DMG, while accumulating Overload. or hold Normal Attack or Resonance Liberation at intervals after Rebecca starts firing to enhance her Mk. 31 HMG's firepower and accumulate Overload faster. This effect can be triggered up to 2 times.\n- The machine gun will only auto-lock onto the enemy closest to the crosshair in the aim down sight.\n- Rebecca is immobile when firing the Mk. 31 HMG and gains 50% DMG Reduction and Immunity to Interrruption.\n\nOverload\nRebecca can hold up to 90 points of Overload.\nHitting targets with the standard firepower Mk. 31 HMG grants 2 points.\nHitting targets with the enhanced firepower Mk. 31 HMG grants 4 points.\nHitting targets with the twice-enhanced firepower Mk. 31 HMG grants 6 points.\n\nBOOM! Fireworks!\nAfter Mk. 31 HMG mode ends or when Overload is maxed, BOOM! Fireworks! is automatically cast, dealing Electro DMG. Casting BOOM! Fireworks! ends Mk. 31 HMG.\n- Hold Resonance Liberation while in Mk. 31 HMG mode to immediatly cast BOOM! Fireworks!.\n- Leaving the Mk. 31 HMG mode removes all Overload."
+      }
+    },
+    {
+      "id": "rebecca-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "My Turn!"
+      },
+      "description": {
+        "en": "Yo, It's Big Boomin' Time!\nWhen in the Huntress mode, upon casting Intro Skill, Rebecca approaches the enemy and sprays lead with Huntress, then switches to the Guts mode to blast the target, dealing Electro DMG.\n\nHey, Leadhead, Come 'n' Get Me!\nWhen in the Guts mode, upon casting Intro Skill, Rebecca approaches the enemy using the recoil of Guts from shooting the ground and switches to the Huntress mode to spray lead at the enemy, dealing Electro DMG.\nPress or hold Normal Attack when close to the ground shortly after casting this skill to follow up with Comin' in Hot! - Huntress."
+      }
+    },
+    {
+      "id": "rebecca-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Tag, You're It!"
+      }
+    },
+    {
+      "id": "rebecca-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Left an Opening!"
+      }
+    },
+    {
+      "id": "rebecca-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Preem Choom"
+      }
+    },
+    {
+      "id": "rebecca-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Hack - Meltdown"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The DMG Multipliers of the following skills are increased by 50%: \n- Basic Attack - Huntress, Heavy Attack - Huntress, Tactical Dodge - Huntress, and Dodge Counter - Huntress\n- Basic Attack - Guts, Tactical Dodge - Guts, Dodge Counter - Guts.\nWhen A Girl Gets What She Wants! is triggered, Rebecca gains 3 additional of Street Smarts for 12s. Upon performing Tactical Dodge - Huntress or Tactical Dodge - Guts, if Rebecca has sufficient Street Smarts stacks, 1 will be consumed to restore 20 STA.\nResonance Liberation BOOM! Fireworks! is immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Casting Intro Skill - Yo, It's Big Boomin' Time!, Intro Skill - Hey, Leadhead, Come 'n' Get Me!, or Resonance Liberation - Party 'til Dawn! grants 20% All-Attribute DMG Bonus for all Resonators in the team for 30s.\nWhen Resonators in the team inflict Hack - Shifting, they gain 15% All DMG Amplification for 30s.\nHot Hand regenerates twice as fast when Rebecca is out of combat."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Rebecca's Resonance Liberation - Party 'til Dawn!, and Resonance Liberation - BOOM! Fireworks! gain 60% DMG Multiplier increase.\nRebecca's Resonance Liberation - Party 'til Dawn! gains 30% more explosion range.\nCasting Intro Skill - Yo, It's Big Boomin' Time! or Intro Skill - Hey, Leadhead, Come 'n' Get Me! grants 120 points of Hot Hand."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Rebecca gains an additional 60% Stat Bonus increase from the A Girl Gets What She Wants! effect."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Rebecca gains 20% Basic Attack DMG Bonus for 8s when she inflicts Hack - Shifting."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Rebecca's Basic Attack DMG Bonus from every source is increased by 40%.\nDuring Heavy Attack - Rat-tat-tat!: Huntress or Heavy Attack - Bang-bang-bang!: Guts, Rebecca deals an additional instance of Electro DMG equal to 900% of her ATK, considered Basic Attack DMG.\nRebecca recovers an additional 20 points of Hot Hand when she is casting Heavy Attack - Rat-tat-tat!: Huntress or Heavy Attack - Bang-bang-bang!: Guts.\nWhen Rebecca takes a fatal blow, she does not fall to the damage and instead restores fixed 2077 HP for 5 times immediately. This effect is triggered once every 10 min.\nWhen Rebecca stays out of combat for more than 4s, she restores 120 of Fervor. This effect is triggered once every 4s."
+      }
+    }
+  ],
+  "introduced_in": "3.4",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Basic Attack*5/Hold - Basic Attack → Heavy Attack → Enhanced Heavy Attack → Resonance Liberation → Basic Attack*2 → Enhanced Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

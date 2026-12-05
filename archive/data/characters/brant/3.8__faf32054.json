@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "brant",
+  "entity_type": "character",
+  "names": {
+    "en": "Brant"
+  },
+  "summary": {
+    "en": "Brant is a 5-star Fusion Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-04",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1206 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-04",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1206",
+      "retrieved_at": "2026-12-04",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1206 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1206",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Brant — Version 2.1",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.1."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/12af3a43a139b880f2f538677170f066.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/12af3a43a139b880f2f538677170f066.png"
+  },
+  "skills": [
+    {
+      "id": "brant-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Captain's Rhapsody"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Rhapsodic Riff\n\nConsume STA to attack the target, dealing Fusion DMG.\n\n- After performing Basic Attack Stage 2 or Stage 4, hold Normal Attack to perform Heavy Attack - Rhapsodic Riff.\n\n- After performing Mid-air Attack Stage 4, Normal Attack to perform Heavy Attack - Rhapsodic Riff.\n\nMid-air Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nNormal Attack following Mid-air Attack Stage 1 or Stage 2 to swing to the target with Grapple. Brant will attack the target if he reaches them with the swing. Release while in action to flip backward after the attack hits; or hold Normal Attack to attack the target continuously and flip backward after the finishing move. Brant flips backward automatically after Mid-air Attack Stage 3. Normal Attack after each flip to perform the next stage of Mid-air Attack. Flip resets Mid-air Dodge attempts.\n\n- If Brant fails to reach the target with the Grapple swing of Mid-air Attack Stage 1, he instead performs a slash forward, dealing Fusion DMG.\n\n- If Brant reaches the target with the Grapple swing of Mid-air Attack Stage 1 or Stage 2 but the attack fails to hit the target, he will drop down after a temporary suspension in mid-air.\n\nDodge Counter\n\nNormal Attack right after a successful Dodge to attack the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "brant-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Anchors Aweigh!"
+      },
+      "description": {
+        "en": "Brant launches himself into the air and blasts all targets in an area, dealing Fusion DMG. While in mid-air, if Bravo is not full, Resonance Skill Anchors Aweigh! is replaced with Plunging Attack.\n\nPlunging Attack\n\nPlunge at the target at the cost of STA, dealing Fusion DMG, which is considered Basic Attack DMG.\n\n- If Brant fails to reach the target with the Grapple swing of Mid-air Attack Stage 1, he instead performs a slash forward. Afterward, Normal Attack to perform Plunging Attack.\n\n- If Brant reaches the target with the Grapple swing of Mid-air Attack Stage 1 or Stage 2 but the attack fails to hit the target, Normal Attack to perform Plunging Attack during the suspension."
+      }
+    },
+    {
+      "id": "brant-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Ocean Odyssey"
+      },
+      "description": {
+        "en": "Theatrical Moment\n\nBrant gains additional ATK based on his Energy Regen: For every 1% of his Energy Regen over 150%, Brant gains additional 12 points of ATK, up to 1560.\n\nWaves of Acclaims\n\nHeal all nearby Resonators in the team when Bravo reaches 25, 50, 75, and 100.\n\nReturned from Ashes\n\nWhen Bravo is full, replace Resonance Skill Anchor Aweigh! with Returned from Ashes.\n\nConsume all Bravo to perform Returned from Ashes, dealing Fusion DMG, considered Basic Attack DMG, and generate a shield for all nearby Resonators in the team. Casting this skill when in Aflame ends this state after Returned from Ashes ends.\n\n- The shield cannot be transferred when the Resonator on the field is switched off.\n\nBravo\n\nBrant can hold up to 100 Bravo.\n\n- Obtain Bravo when Normal Attacks hit the target.\n\n- Obtain Bravo when Intro Skill hits the target.\n\n- Obtain Bravo when Resonance Skill hits the target."
+      }
+    },
+    {
+      "id": "brant-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "To the Horizon"
+      },
+      "description": {
+        "en": "Deal Fusion DMG to targets within the range and heal all nearby Resonators in the team before entering the Aflame state.\n\nCan be cast in mid-air.\n\nAflame\n\nThe efficiency of gaining Bravo is increased by 100% when Normal Attack or Resonance Skill Anchors Aweigh! hits the target. Meanwhile, Forte Circuit Theatrical Moment is replaced by \"My\" Moment.\n\n\"My\" Moment\n\nBrant gains additional ATK based on his Energy Regen: For every 1% of his Energy Regen over 150%, Brant gains additional 20 points of ATK, up to 2600."
+      }
+    },
+    {
+      "id": "brant-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Applaud for Me!"
+      },
+      "description": {
+        "en": "Attack the target, dealing Fusion DMG, and gain Interlude Applause effect.\n\nInterlude Applause\n\nThe next Mid-air Attack begins at Stage 2. This effect ends when Brant lands early or is switched out."
+      }
+    },
+    {
+      "id": "brant-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Voyager's Blaze"
+      }
+    },
+    {
+      "id": "brant-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Trial by Fire and Tide"
+      }
+    },
+    {
+      "id": "brant-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "The Course is Set!"
+      }
+    },
+    {
+      "id": "brant-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Returned from Ashes temporarily causes nearby targets to stagnate while casting. The stagnation effect is removed when Brant is switched off the field.\n\nAfter casting Intro Skill Applaud for Me! or each flip following Mid-air Attack, Brant's DMG dealt is increased by 20% for 5s, stacking up to 3 times."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Casting Mid-air Attack and Returned from Ashes increases Brant's Crit. Rate by 30%. \n\nBrant's Outro Skill The Course is Set! gains a new enhancement:\n\nWhen Resonance Skill cast by the incoming Resonator (or nearby Resonators who activate Brant's Outro Skill) hits a target within 20s after Brant's Outro Skill, Brant blasts the hit target, dealing Fusion DMG equal to 440% of Brant's ATK (considered Basic Attack DMG). This explosion can be triggered 1 {Cus:Sap,S=time P=times SapTag=3} per second, up to 2 explosions in total.\n\n- This effect remains active when Brant is switched off the field."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Returned from Ashes is increased by 42%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The Shield obtained from Returned from Ashes is increased by 20%. Casting Returned from Ashes restores HP for all nearby Resonators in the team (6.60 HP for every 1% Energy Regen)."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Dealing Basic Attack DMG gives Brant 15% Basic Attack DMG Bonus for 10s."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Mid-air Attack's DMG Multiplier is increased by 30%. Casting Returned from Ashes causes a secondary blast, dealing Fusion DMG equal to 30% of the DMG dealt by Returned from Ashes, considered Basic Attack DMG."
+      }
+    }
+  ],
+  "introduced_in": "2.1",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Hold - Basic Attack → Resonance Skill → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
