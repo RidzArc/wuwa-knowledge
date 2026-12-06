@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "chixia",
+  "entity_type": "character",
+  "names": {
+    "en": "Chixia"
+  },
+  "summary": {
+    "en": "Chixia is a 4-star Fusion Pistols Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-05",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1202 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-05",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1202",
+      "retrieved_at": "2026-12-05",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1202 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1202",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Chixia — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 4,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/e05a962eda74b62db0f8ada80845e1c4.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/e05a962eda74b62db0f8ada80845e1c4.png"
+  },
+  "skills": [
+    {
+      "id": "chixia-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "POW POW"
+      },
+      "description": {
+        "en": "Basic Attack\n\nChixia fires up to 4 consecutive shots, dealing Fusion DMG.\n\nHeavy Attack\n\nChixia enters the aiming state for a more powerful shot.\n\nThe aimed shot fired after charging finishes deals Fusion DMG.\n\nMid-air Attack\n\nChixia consumes STA to perform consecutive shots at the target in mid-air, dealing Fusion DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "chixia-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Whizzing Fight Spirit"
+      },
+      "description": {
+        "en": "Chixia unleashes a flurry of shots, dealing Fusion DMG.\n\nWhizzing Fight Spirit has 2 initial charges."
+      }
+    },
+    {
+      "id": "chixia-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Heroic Bullets"
+      },
+      "description": {
+        "en": "Resonance Skill: DAKA DAKA!\n\nHold Resonance Skill Whizzing Fight Spirit to enter DAKA DAKA!. In this state:\n\n- Chixia continuously consumes \"Thermobaric Bullets\" to attack the target, dealing Fusion DMG, considered as Resonance Skill DMG.\n\n- Tap Basic Attack to cast Basic Attack 4, dealing Fusion DMG, considered as Basic Attack DMG. Then she exits the \"DAKA DAKA!\" state.\n\n- If 30 \"Thermobaric Bullets\" have been fired when Basic Attack is activated, Chixia will cast Resonance Skill Boom Boom and exit \"DAKA DAKA!\" state.\n\n- Chixia exits the \"DAKA DAKA!\" state when all \"Thermobaric Bullets\" are consumed.\n\nResonance Skill: Boom Boom\n\nDeal Fusion DMG, considered as Resonance Skill DMG.\n\nThermobaric Bullets\n\nChixia can hold up to 60 \"Thermobaric Bullets\".\n\nInherent Skill Scorching Magazine increases Max \"Thermobaric Bullets\" by 10.\n\nChixia obtains \"Thermobaric Bullets\" for every Normal Attack POW POW on hit.\n\nChixia obtains \"Thermobaric Bullets\" upon casting Intro Skill Grand Entrance and Resonance Skill Whizzing Fight Spirit."
+      }
+    },
+    {
+      "id": "chixia-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Blazing Flames"
+      },
+      "description": {
+        "en": "Chixia fires up fast shots at nearby enemies, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "chixia-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Grand Entrance"
+      },
+      "description": {
+        "en": "Chixia makes a heroic entrance and fires rapidly with her dual pistols at the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "chixia-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Scorching Magazine"
+      }
+    },
+    {
+      "id": "chixia-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Numbingly Spicy!"
+      }
+    },
+    {
+      "id": "chixia-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Leaping Flames"
+      }
+    },
+    {
+      "id": "chixia-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Pistols"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonance Skill Boom Boom hits will always be Critical Hits."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "During Resonance Liberation Blazing Flames, for every 1 target defeated, Chixia recovers 5 Resonance Energy, up to 20 each time."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Resonance Liberation Blazing Flames deals 40% more DMG to targets whose HP is below 50%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Resonance Liberation Blazing Flames grants 60 \"Thermobaric Bullets\" and immediately resets the Cooldown of Resonance Skill Whizzing Fight Spirit."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When the Inherent Skill Numbingly Spicy! reaches max stacks, ATK is additionally increased by 30%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Resonance Skill Boom Boom increases the Basic Attack DMG Bonus of all team members by 25% for 15s."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill → Hold - Resonance Skill → Basic Attack → Basic Attack*8 → Hold - Resonance Skill → Basic Attack → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

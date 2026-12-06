@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-spectro",
+  "entity_type": "character",
+  "names": {
+    "en": "Rover: Spectro"
+  },
+  "summary": {
+    "en": "Rover: Spectro is a Resonator in Wuthering Waves, available from Version 1.0."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-05",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1502 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-05",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1502",
+      "retrieved_at": "2026-12-05",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — 'Rover at a glance' (rarity, elements, weapon) and 'Rover's elements by version' table: Spectro (launch roster, Version 1.0)",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies identity (5-star Spectro/Sword) and introduced_in = 1.0 for Rover: Spectro. Spectro and Havoc are launch elements (first named in Kuro's 1.1 notes); Aero was added in 2.2 and Electro in 3.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "sword",
+  "role_tags": [],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/ebc1ec3a5f3ce13058390564e0513cd3.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/ebc1ec3a5f3ce13058390564e0513cd3.png"
+  },
+  "skills": [
+    {
+      "id": "rover-spectro-skill-1",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Vibration Manifestation"
+      },
+      "description": {
+        "en": "Basic Attack\n\nRover performs up to 4 consecutive attacks, dealing Spectro DMG.\n\nHeavy Attack\n\nRover consumes STA to attack the target, dealing Spectro DMG.\n\nHeavy Attack: Resonance\n\nAfter Basic Attack 3 or Heavy Attack, press the Basic Attack button at the right time to perform Heavy Attack Resonance, dealing Spectro DMG.\n\nHeavy Attack: Aftertune\n\nAfter Heavy Attack Resonance or Dodge Counter hits a target, press the Basic Attack button to perform Heavy Attack Aftertune, dealing Spectro DMG.\n\nMid-air Attack\n\nRover consumes STA to perform a Mid-Air Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "rover-spectro-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Resonating Slashes"
+      },
+      "description": {
+        "en": "Rover launches an attack forward, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "rover-spectro-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "World in a Grain of Sand"
+      },
+      "description": {
+        "en": "Resonance Skill: Resonating Spin\n\nIf \"Diminutive Sound\" exceeds 50 when Resonance Skill is used, Rover consumes 50 \"Diminutive Sound\" to cast Resonating Spin, dealing Spectro DMG, considered as Resonance Skill DMG.\n\nBasic Attack: Resonating Echoes\n\nAfter Resonance Skill Resonating Spin ends, Rover performs Resonating Echoes upon using Basic Attack button.\n\nLaunch attacks forward, dealing Spectro DMG, considered as Resonance Skill DMG.\n\nDiminutive Sound\n\nRover can hold up to 100 \"Diminutive Sounds\".\n\nRover obtains \"Diminutive Sound\" for every Normal Attack Vibration Manifestation on hit.\n\nRover obtains \"Diminutive Sound\" for every Heavy Attack Aftertune on hit.\n\nRover obtains \"Diminutive Sound\" upon casting Intro Skill Waveshock."
+      }
+    },
+    {
+      "id": "rover-spectro-skill-4",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Echoing Orchestra"
+      },
+      "description": {
+        "en": "Rover converges Spectro energy to assail the target area, detonating it after a short delay and dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "rover-spectro-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Waveshock"
+      },
+      "description": {
+        "en": "Rover attacks the target, dealing Spectro DMG."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Enhanced Resonance Skill → Basic Attack*2 → Echo Skill → Resonance Liberation → Heavy Attack → Enhanced Resonance Skill → Basic Attack*2 → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's Rover detail page (compiled from Kuro patch notes and Convene notices). Spectro/Havoc are launch elements; Aero (2.2) and Electro (3.5) were explicitly added later."
+    }
+  }
+}
