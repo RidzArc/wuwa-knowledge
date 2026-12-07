@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "sanhua",
+  "entity_type": "character",
+  "names": {
+    "en": "Sanhua"
+  },
+  "summary": {
+    "en": "Sanhua is a 4-star Glacio Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1102 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-06",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1102",
+      "retrieved_at": "2026-12-06",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1102 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1102",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Sanhua — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 4,
+  "element": "glacio",
+  "weapon_type": "sword",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/016f91853740e75f2548041f7b86db3b.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/016f91853740e75f2548041f7b86db3b.png"
+  },
+  "skills": [
+    {
+      "id": "sanhua-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Frigid Light"
+      },
+      "description": {
+        "en": "Basic Attack\n\nSanhua performs up to 5 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\n\nSanhua consumes STA to launch attacks, dealing Glacio DMG.\n\nMid-air Attack\n\nSanhua consumes STA to perform a Mid-Air Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "sanhua-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Eternal Frost"
+      },
+      "description": {
+        "en": "Sanhua sends an air blade to create 1 \"Ice Prism\" on the ground, dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "sanhua-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Clarity of Mind"
+      },
+      "description": {
+        "en": "Heavy Attack: Detonate\n\nWhen holding Basic Attack, a cursor moves back and forth on the Forte Gauge. Release Basic Attack while cursor falls in the \"Frostbite\" area, to perform Heavy Attack Detonate, dealing Glacio DMG considered as Heavy Attack DMG.\n\nIce Burst\n\nSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio DMG. Ice Burst deals Resonance Skill DMG.\n\nFrostbite Area\n\nThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.\n\nSanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack 5.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.\n\nSanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.\n\nUpon casting Heavy Attack Detonate, all \"Clarity\" is removed."
+      }
+    },
+    {
+      "id": "sanhua-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Glacial Gaze"
+      },
+      "description": {
+        "en": "Sanhua deals Glacio DMG and creates 1 \"Glacier\"."
+      }
+    },
+    {
+      "id": "sanhua-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Freezing Thorns"
+      },
+      "description": {
+        "en": "Sanhua swings her blade downward and creates 1 \"Ice Thorn\", dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "sanhua-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Condensation"
+      }
+    },
+    {
+      "id": "sanhua-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Avalanche"
+      }
+    },
+    {
+      "id": "sanhua-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Silversnow"
+      }
+    },
+    {
+      "id": "sanhua-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Basic Attack V increases Sanhua's Crit. Rate by 15% for 10s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Heavy Attack Detonate STA cost is reduced by 10. When Sanhua casts Resonance Skill Eternal Frost, her resistance to interruption is enhanced for 10s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Sanhua's damage dealt is increased by 35% against targets with HP below 70%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Resonance Liberation Glacial Gaze restores 10 Resonance Energy. \n\n\nDMG of the next Heavy Attack Detonate within 5s is increased by 120%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Crit. DMG of Forte Circuit Ice Burst is increased by 100%. Ice Creations (Ice Thorn, Ice Prism, and Glacier) will explode even if they are not detonated."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "After an Ice Prism or a Glacier is detonated, all team members' ATK is increased by 10% for 20s, stacking up to 2 times."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Basic Attack*2 → Resonance Skill → Hold - Basic Attack (Charge) → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

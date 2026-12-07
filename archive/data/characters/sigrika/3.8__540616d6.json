@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "sigrika",
+  "entity_type": "character",
+  "names": {
+    "en": "Sigrika"
+  },
+  "summary": {
+    "en": "Sigrika is a 5-star Aero Pistols Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1412 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-06",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1412",
+      "retrieved_at": "2026-12-06",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1412 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1412",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Sigrika — Version 3.2",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.2."
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/a3b0035d8d82501df8c7f8fd5591fb39.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/a3b0035d8d82501df8c7f8fd5591fb39.png"
+  },
+  "skills": [
+    {
+      "id": "sigrika-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "One, Two, Three"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Aero DMG.\nEnter the Decipher state for 5s after casting Basic Attack Stage 4. This effect ends early if Sigrika is switched off the field.\nWhen Sigrika has at least 50 of Full Stop, her Basic Attack cycle starts from Stage 2.\n\nBasic Attack - Elucidated\nWhile in the Decipher state, Normal Attack on the ground to cast Basic Attack - Elucidated, dealing Aero DMG (considered Echo Skill DMG).\nLeave the Decipher state upon casting this skill.\n\nHeavy Attack\nConsume STA to attack the target, dealing Aero DMG.\nNormal Attack shortly after casting Heavy Attack to cast Basic Attack Stage 2.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Aero DMG.\nNormal Attack shortly after casting Plunging Attack to cast Basic Attack Stage 2.\n\nDodge Counter\nNormal Attack shortly after a successful Dodge on the ground to attack the target, dealing Aero DMG.\nNormal Attack shortly after casting Dodge Counter to cast Basic Attack Stage 4.\n\nDodge Counter - Decipher\nWhile in the Decipher state, Normal Attack shortly after a successful Dodge on the ground to cast Dodge Counter - Decipher to attack the target, dealing Aero DMG (considered Echo Skill DMG).\nLeave the Decipher state upon casting this skill.\n\nMid-air Dodge Counter\nNormal Attack shortly after a successful Dodge in mid-air to attack the target, dealing Aero DMG.\nNormal Attack shortly after casting Mid-air Dodge Counter to cast Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "sigrika-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Royan Close Quarters Combat"
+      },
+      "description": {
+        "en": "BOOMY BOOM!\nAttack the target, dealing Aero DMG.\nNormal Attack shortly after casting BOOMY BOOM! to cast Basic Attack Stage 3.\n\nBIG BOOMY BOOM!\nWhile in the Decipher state, Resonance Skill on the ground to cast BIG BOOMY BOOM!, dealing Aero DMG (considered Echo Skill DMG).\nLeave the Decipher state upon casting this skill.\n\nSoliskin to the Aid\nWhile in the Decipher state, with at least 50 of Full Stop, Resonance Skill on the ground to cast Soliskin to the Aid, dealing Aero DMG (considered Echo Skill DMG).\nLeave the Decipher state upon casting this skill."
+      }
+    },
+    {
+      "id": "sigrika-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Within Infinity's Embrace"
+      },
+      "description": {
+        "en": "Heavy Attack - Schemata of Runes\nHold Normal Attack to consume two Rune and cast Heavy Attack - Schemata of Runes, dealing Aero DMG. Based on the types of the Rune consumed, Sigrika gains the following effects:\n- When consuming Rune: Trust and Rune: Answer, this skill gains the effect of Runic Outburst.\n- When consuming two Runes: Trust, this skill gains the effect of Runic Chain Whip.\n- When consuming two Runes: Answer, this skill gains the effect of Runic Soliskin.\nWhen consuming Rune, if Sigrika holds at least 30 of Soliskin Vitality, consume 30 to increase the DMG Multipliers of the current Runic Outburst, Runic Chain Whip, and Runic Soliskin by 50%. Obtain a stack of Innate Gift?.\nWhen consuming Rune, if Soliskin Vitality is lower than 30 , consume all Soliskin Vitality. Every 10 of Soliskin Vitality consumed grants the current Runic Outburst, Runic Chain Whip, and Runic Soliskin 15% DMG Amplification.\nHeavy Attack - Schemata of Runes deals Echo Skill DMG.\n\nRunic Outburst\nDeal Aero DMG (considered Echo Skill DMG).\n\nRunic Chain Whip\nStagnate nearby targets and deal Aero DMG (considered Echo Skill DMG).\n\nRunic Soliskin\nPull in nearby targets and deal Aero DMG (considered Echo Skill DMG).\n\nForte Circuit - Learn My True Name\nWhen Full Stop reaches 100 , if Forte Circuit - Learn My True Name is not on Cooldown, Resonance Skill to cast Resonance Skill - BOOMY BOOM! or Resonance Skill - Soliskin to the Aid. Hold Resonance Skill to consume all Full Stop to cast Forte Circuit - Learn My True Name, dealing Aero DMG (considered Echo Skill DMG).\n\nInnate Gift?\nSigrika can hold up to 2 of Innate Gift?. Each stack grants Runic Outburst, Runic Chain Whip, Runic Soliskin and Forte Circuit - Learn My True Name 30% DMG Amplification.\nThis effect ends after Sigrika casts Forte Circuit - Learn My True Name or is switched off the field.\n\nRune\nSigrika holds up to 4 . Without Full Stop, Sigrika can only hold up to 2 . When Sigrika gains a new Rune at max capacity, the existing Runes shift one slot to the left, removing the leftmost Rune. With at least 50 of Full Stop, Sigrika can hold 2 additional .\nHitting a target directly with Basic Attack - Elucidated or Dodge Counter - Decipher in the duration of the moves grants one Rune: Trust.\nHitting a target directly with Resonance Skill - BIG BOOMY BOOM! or Resonance Skill - Soliskin to the Aid in the duration of the moves grants one Rune: Answer.\n\nFull Stop\nAfter casting Heavy Attack - Schemata of Runes, gain 50 of Full Stop, up to 100 points.\n\nSoliskin Vitality\nWhen any nearby Resonators in the team cast Echo Skill, Sigrika gains 10 of Soliskin Vitality, up to 60 . Echoes with the same name can only trigger this effect once. Casting Outro Skill - In This Very Moment resets the record of Echo triggering this effect."
+      }
+    },
+    {
+      "id": "sigrika-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Where Trust Leads Me!"
+      },
+      "description": {
+        "en": "Deal Aero DMG (considered Echo Skill DMG). Gain Divergent for 20s.\n\nDivergent\nThe next time Sigrika obtains a Rune, she additionally obtains a Rune of the opposite type and removes Divergent.\nWhen Sigrika holds Divergent and Convergent at the same time, Convergent takes priority.\nWhen Sigrika holds 100 of Full Stop, Divergent doesn't take effect."
+      }
+    },
+    {
+      "id": "sigrika-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Solsworn Etymology"
+      },
+      "description": {
+        "en": "Deal Aero DMG.\nNormal Attack shortly after casting Intro Skill to cast Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "sigrika-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "True Names Invoked"
+      }
+    },
+    {
+      "id": "sigrika-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "True Names Aligned"
+      }
+    },
+    {
+      "id": "sigrika-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "In This Very Moment"
+      }
+    },
+    {
+      "id": "sigrika-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Gauntlets"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The DMG Multipliers of Basic Attack - Elucidated, Dodge Counter - Decipher, Resonance Skill - BIG BOOMY BOOM!, and Resonance Skill - Soliskin to the Aid are increased by 70%.\nSigrika becomes immune to interruptions while casting Basic Attack - Elucidated, Resonance Skill - BIG BOOMY BOOM!, and Resonance Skill - Soliskin to the Aid.\nEncapsulated now stacks up to 3 times. After casting Outro Skill In This Very Moment, Sigrika obtains 1 additional ."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multiplier of Forte Circuit - Learn My True Name is increased by 120%. \nWhen not in combat for over 4s, Sigrika gains Divergent. This effect is active for up to 1 every 4s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Innate Gift? now stacks up to 4 times and is no longer removed after Sigrika casts Forte Circuit - Learn My True Name or is switched off the field.\nWhen not in combat, all Innate Gift? stacks are removed every 30s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When a Resonator in the team casts Echo Skill, all Resonators in the team gain an 20% ATK increase for 20s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation Where Trust Leads Me! is increased by 30%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Targets take 30% more DMG from Sigrika.\nInnate Gift? gains following effects:\n- Each stack additionally grants Runic Outburst, Runic Chain Whip, Runic Soliskin, and Forte Circuit - Learn My True Name 15% DMG Amplification, up to 60%.\n- Each stack causes Runic Outburst, Runic Chain Whip, Runic Soliskin, and Forte Circuit - Learn My True Name to ignore 7.5% of the target's DEF when dealing damage, up to 30%."
+      }
+    }
+  ],
+  "introduced_in": "3.2",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack*3 → Basic Attack/Resonance Skill→ Echo Skill → Enhanced Heavy Attack → Resonance Liberation → Basic Attack*3 → Basic Attack / Resonance Skill → Enhanced Heavy Attack→ Enhanced Resonance Skill→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

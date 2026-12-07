@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "augusta",
+  "entity_type": "character",
+  "names": {
+    "en": "Augusta"
+  },
+  "summary": {
+    "en": "Augusta is a 5-star Electro Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1306 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-06",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1306",
+      "retrieved_at": "2026-12-06",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1306 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1306",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Augusta — Version 2.6",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.6."
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/359c1bbf33fa9be011924f70565f913c.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/359c1bbf33fa9be011924f70565f913c.png"
+  },
+  "skills": [
+    {
+      "id": "augusta-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Hunter's Path"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack - Steelclash\n\nConsume STA to attack the target, dealing Electro DMG. Normal Attack shortly after performing Heavy Attack to perform Basic Attack Stage 2.\n\nMid-air Attack\n\nConsume STA to perform Mid-air Attack, dealing Electro DMG.\n\nDodge Counter\n\nNormal Attack after a successful Dodge to attack the target, dealing Electro DMG.\n\nMid-air Dodge Counter\n\nNormal Attack after a successful Mid-air Dodge to perform Plunging Attack at the cost of STA, dealing Electro DMG.\n\nHeavy Attack - Thunderoar: Backstep\n\nWhen \"Prowess\" is full, Heavy Attack - Steelclash is replaced with Heavy Attack - Thunderoar: Backstep, dealing Electro DMG and consuming all Prowess.\n\n- While in action, release or Normal Attack again within a certain period to perform Heavy Attack - Thunderoar: Spinslash.\n\n- Heavy Attack - Thunderoar: Spinslash is available if Augusta remains on the ground for a certain period after this skill is interrupted.\n\nHeavy Attack - Thunderoar: Spinslash\n\nAugusta whirls and lashes out with her Broadblade, dealing Electro DMG.\n\nHeavy Attack - Thunderoar: Uppercut\n\nJump when \"Prowess\" is full to perform Heavy Attack - Thunderoar: Uppercut, dealing Electro DMG and consuming all Prowess.\n\nIf Prowess is full when casting Resonance Skill - Warrior's Blade, Resonance Skill or Jump to perform Heavy Attack - Thunderoar: Uppercut, dealing Electro DMG and consuming all Prowess.\n\nIf Prowess is full when casting Heavy Attack: Steelclash or Dodge Counter – Heavy Attack: Steelclash, release Normal Attack after a certain period or Normal Attack or Jump again to perform Heavy Attack - Thunderoar: Uppercut, dealing, Electro DMG and consuming all Prowess.\n\nDodge Counter - Heavy Attack: Steelclash\n\nWhen \"Prowess\" is full, Dodge Counter is replaced with Dodge Counter - Heavy Attack: Steelclash, dealing Electro DMG, considered as Heavy Attack DMG.\n\nDodge Counter - Thunderoar: Backstep\n\nWhen \"Ascendancy\" is full, Normal Attack following a successful Dodge on the ground to cast Dodge Counter - Thunderoar: Backstep in place of Dodge Counter and Dodge Counter - Heavy Attack: Steelclash, dealing Electro DMG, considered as Heavy Attack DMG.\n\n- Release or Normal Attack again within a certain period into the action to perform Heavy Attack - Thunderoar: Spinslash.\n\n- Heavy Attack - Thunderoar: Spinslash is available if Augusta remains on the ground for a certain period after this skill is interrupted.\n\nProwess\n\nAugusta can hold up to 100 points of Prowess.\n\n- Prowess is obtained when Basic Attack, Heavy Attack: Steelclash, Mid-air Attack, Mid-air Dodge Counter, Resonance Skill - Warrior's Blade, Dodge Counter, or Dodge Counter - Heavy Attack: Steelclash deals damage.\n\n- Prowess is fully restored when casting Intro Skill - Stride of Goldenflare."
+      }
+    },
+    {
+      "id": "augusta-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Warrior's Blade"
+      },
+      "description": {
+        "en": "Augusta leaps and slams down her Broadblade, dealing Electro DMG."
+      }
+    },
+    {
+      "id": "augusta-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Call Me By the Sun"
+      },
+      "description": {
+        "en": "Resonance Skill - Undying Sunlight: Strike\n\nWhen \"Ascendancy\" is full, Resonance Skill - Warrior's Blade is replaced with Resonance Skill - Undying Sunlight: Strike, dealing Electro DMG.\n\n- Normal Attack or Resonance Skill during the action to cast Resonance Skill - Undying Sunlight: Leap.\n\n- Resonance Skill - Undying Sunlight: Strike can be re-cast shortly after being interrupted.\n\n- Resonance Skill - Undying Sunlight: Leap can be cast some time again after being interrupted.\n\n- Can be cast mid-air.\n\nResonance Skill - Undying Sunlight: Leap\n\nDeal Electro DMG.\n\n- Normal Attack or Resonance Skill during the action to cast Resonance Skill - Undying Sunlight: Plunge.\n\n- Resonance Skill - Undying Sunlight: Leap can be re-cast shortly after being interrupted.\n\n- Resonance Skill - Undying Sunlight: Plunge can be cast some time again after being interrupted.\n\n- Can only be cast mid-air.\n\nResonance Skill - Undying Sunlight: Plunge\n\nConsume all \"Ascendancy\" to cast this skill, dealing Electro DMG, considered as Heavy Attack DMG.\n\n- Casting this skill grants 1 stack of \"Majesty\".\n\n- Can only be cast mid-air.\n\nDodge Counter - Undying Sunlight: Strike\n\nWhen \"Ascendancy\" is full, Resonance Skill after a successful ground Dodge or Normal Attack or Resonance Skill after successful Mid-air Dodge to cast Dodge Counter - Undying Sunlight: Strike, dealing Electro DMG, considered as Resonance Skill DMG.\n\n- Normal Attack or Resonance Skill during the action to cast Resonance Skill - Undying Sunlight: Leap.\n\n- Resonance Skill - Undying Sunlight: Leap can be cast again some time after being interrupted.\n\nAscendancy\n\nAugusta can hold up to 100 points of Ascendancy.\n\n- Ascendancy is obtained when Normal Attacks deal damage.\n\n- Casting Intro Skill - Stride of Goldenflare restores 20% Ascendancy.\n\n- Casting Resonance Skill - Warrior's Blade restores 10% Ascendancy.\n\n- Casting Resonance Liberation - Sword of Eternal Oath restores 40% Ascendancy."
+      }
+    },
+    {
+      "id": "augusta-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Sunward Conquest"
+      },
+      "description": {
+        "en": "Resonance Liberation - Sword of Eternal Oath\n\nand release Resonance Liberation to cast this skill. Augusta will sweep her Broadblade forward, dealing Electro DMG, considered as Heavy Attack DMG.\n\nResonance Liberation - Sublime is the Sun\n\nWhen \"Majesty\" reaches 2 stacks, hold Resonance Liberation to cast Resonance Liberation - Sublime is the Sun. Casting Resonance Liberation - Sublime is the Sun costs no Resonance Energy but 2 stacks of Majesty instead.\n\n- When casting Resonance Liberation - Sublime is the Sun, Augusta generates the \"Ruler's Realm\" and enters the \"Sworn Allegiance\" state for 7s. Within this duration, time is temporarily stopped, and Resonator switching is disabled. Only Sublime is the Sun - Sunborne, Sublime is the Sun - Everbright Protector, and Dodge can be performed in the Sworn Allegiance state. Mid-air Attack is available while airborne.\n\n- In the Sworn Allegiance state, or hold Normal Attack to cast Sublime is the Sun - Sunborne. Augusta can walk on water without consuming STA in this state.\n\n- Performing environmental, gameplay, or other interactions ends Sworn Allegiance without triggering Sublime is the Sun - Everbright Protector.\n\nSublime is the Sun - Sunborne\n\nDeal Electro DMG, considered as Heavy Attack DMG. After casting Sublime is the Sun - Sunborne 9 times, Normal Attack or Resonance Liberation to perform Sublime is the Sun - Everbright Protector.\n\nSublime is the Sun - Everbright Protector\n\nDeal Electro DMG, considered as Heavy Attack DMG. Casting Sublime is the Sun - Everbright Protector ends the \"Sworn Allegiance\" state and consumes all stacks of \"Crown of Wills\" later. All other Resonators in the team will be made to leave the field.\n\n- When Sworn Allegiance ends, Sublime is the Sun - Everbright Protector is automatically cast.\n\n- During Sworn Allegiance, hold Resonance Liberation to cast Sublime is the Sun - Everbright Protector early.\n\nRuler's Realm\n\n- Ruler's Realm lasts for 30s.\n\n- When Resonators in the team cast Intro Skill within Ruler's Realm, they gain a shield equal to 650 + 5% of Augusta's Max HP for 10s. This effect is unstackable. This Shield will not be passed on to the incoming Resonator.\n\nMajesty\n\nAugusta can hold up to 2 stacks of Majesty.\n\n- 1 stack of Majesty is obtained when casting Resonance Skill - Undying Sunlight: Plunge.\n\n- 1 stack of Majesty is obtained when other Resonators in the team cast Outro Skill under the effect of Augusta's Outro Skill - Battlesong of the Unyielding."
+      }
+    },
+    {
+      "id": "augusta-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Stride of Goldenflare"
+      },
+      "description": {
+        "en": "Deal Electro DMG."
+      }
+    },
+    {
+      "id": "augusta-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Glory's Favor"
+      }
+    },
+    {
+      "id": "augusta-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Blazing Valor"
+      }
+    },
+    {
+      "id": "augusta-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Battlesong of the Unyielding"
+      }
+    },
+    {
+      "id": "augusta-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "- Each stack of \"Crown of Wills\" additionally increases Augusta's Crit. DMG by 15%. \n\n- The max stack of Crown of Wills is increased to 2.\n\n- Casting Intro Skill - Stride of Goldenflare now grants 1 of Crown of Wills. \n\n- Resonance Skill - Undying Sunlight: Strike, Resonance Skill - Undying Sunlight: Leap, and Resonance Skill - Undying Sunlight: Plunge are now immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "- \"Crown of Wills\" provides additional effects: Each stack increases Augusta's Crit. Rate by 20%.\n\n- For every 1% of Crit. Rate over 100%, Augusta gains 2% Crit. DMG increase, up to 100%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The following skills have their DMG Multiplier increased by 25%: \n\n- Heavy Attack - Thunderoar: Backstep, Dodge Counter - Thunderoar: Backstep, Heavy Attack - Thunderoar: Spinslash, Heavy Attack - Thunderoar: Uppercut.\n\n- Resonance Skill - Undying Sunlight: Plunge.\n\n- Resonance Liberation - Sublime is the Sun: Sunborne, Resonance Liberation - Sublime is the Sun: Everbright Protector."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Intro Skill - Stride of Goldenflare increases the ATK of all Resonators in the team by 20% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The Shield provided by Inherent Skill - Glory's Favor is increased by 50%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "- Augusta can now hold up to 4 stacks of \"Crown of Wills\". \n\n- For every 1% of Crit. Rate over 150%, Augusta gains 2% Crit. DMG increase, up to 50%.\n\n- When Augusta performs Heavy Attack - Thunderoar: Spinslash or Heavy Attack - Thunderoar: Uppercut, she obtains 2 of Crown of Wills. Augusta can only obtain 2 of Crown of Wills every 1s via Engraved in Radiant Light. \n\n- While casting Heavy Attack - Thunderoar: Spinslash or Heavy Attack - Thunderoar: Uppercut, Thunder Rage is triggered at the spot, dealing two instances of Electro DMG, with each instance equal to 100% of Augusta's ATK, considered as Heavy Attack DMG."
+      }
+    }
+  ],
+  "introduced_in": "2.6",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Heavy Attack → Resonance Skill → Heavy Attack → Resonance Liberation → Resonance Skill*3 → Hold - Resonance Skill → Basic Attack*7 → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

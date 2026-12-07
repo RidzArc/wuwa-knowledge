@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "iuno",
+  "entity_type": "character",
+  "names": {
+    "en": "Iuno"
+  },
+  "summary": {
+    "en": "Iuno is a 5-star Aero Gauntlets Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1410 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-06",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1410",
+      "retrieved_at": "2026-12-06",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1410 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1410",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Iuno — Version 2.6",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.6."
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/0b8b32ec96d68a517072c0d83846be60.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/0b8b32ec96d68a517072c0d83846be60.png"
+  },
+  "skills": [
+    {
+      "id": "iuno-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Moon Steps"
+      },
+      "description": {
+        "en": "Moonring - Basic Attack\n\nPerform up to 3 consecutive attacks with the Moonring, dealing Aero DMG.\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack, dealing Aero DMG.\n\nMoonring - Dodge Counter\n\nNormal Attack shortly after a successful Dodge to attack the target with Moonring, dealing Aero DMG. Normal Attack again shortly after performing this skill to cast Moonring - Basic Attack Stage 3.\n\nMoonbow - Basic Attack\n\nEnter \"Lunar Cycle\" - New Moon by casting Heavy Attack - Flux: Moonring. When in this state, Iuno will attack with Moonbow.\n\nPerform up to 3 consecutive attacks with the Moonbow, dealing Aero DMG, considered as Resonance Liberation DMG.\n\nCan be cast in mid-air.\n\nMoonbow - Dodge Counter\n\nWhen in Lunar Cycle - New Moon, Normal Attack shortly after a successful Dodge to attack the target with Moonbow, dealing Aero DMG, considered as Resonance Liberation DMG.\n\nWhen in Lunar Cycle - New Moon, Normal Attack again shortly after performing this skill to cast Moonbow - Basic Attack Stage 3.\n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "iuno-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Foresight Fugue"
+      },
+      "description": {
+        "en": "Pulse of Origins\n\nDash forward, dealing Aero DMG.\n\nClosing Refrain\n\nWhen not in \"Lunar Cycle\", casting Moonring - Basic Attack Stage 3, Intro Skill, or Pulse of Origins replaces Iuno's Resonance Skill with Closing Refrain for 5s.\n\nCasting Closing Refrain unleashes a flurry of strikes, dealing Aero DMG, and activates the Lunar Cycle.\n\nUnfinished Refrain\n\nWhen in Lunar Cycle - Half Moon, Iuno's Resonance Skill is replaced with Unfinished Refrain.\n\nCasting Unfinished Refrain unleashes a flurry of strikes, dealing Aero DMG.\n\nUnfinished Refrain shares the same Cooldown as Closing Refrain.\n\nArc Beyond the Edge\n\nWhen Iuno is in Lunar Cycle - New Moon, her Resonance Skill is replaced with Arc Beyond the Edge, which has 2 initial charges.\n\nCasting Arc Beyond the Edge causes Iuno to shift position and deal Aero DMG, considered as Resonance Liberation DMG.\n\n- Directional input can be used to extend the travel distance. If Iuno is hit or launched into mid-air, casting Arc Beyond the Edge immediately makes her recover from the attack.\n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "iuno-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Ebb and Flow"
+      },
+      "description": {
+        "en": "Lunar Cycle\n\nIuno can activate the Lunar Cycle by casting Resonance Skill - Closing Refrain or Resonance Liberation.\n\nLunar Cycle has two states: Half Moon and New Moon. By default, Iuno enters the Half Moon state when activating Lunar Cycle and can switch between the two states by casting Heavy Attack - Flux.\n\nWhen in Lunar Cycle:\n\n- Iuno's Jump is replaced with Heavy Attack - Flux. STA won't recover when Iuno is in mid-air. \n\n- Iuno's movement becomes Meandering, which consumes STA continuously in mid-air to move in a unique manner.\n\n- Performing environmental interactions, using Utilities, or holding Jump will end the Lunar Cycle.\n\nLunar Cycle - Half Moon\n\nIuno attacks using the Moonring, restoring \"Sentience\" on hit.\n\nShe can use Flux - Moonbow to deal Aero DMG (considered as Resonance Liberation DMG) and switch to Lunar Cycle - New Moon.\n\nHeavy Attack - Flux: Moonbow can be cast in mid-air.\n\nLunar Cycle - New Moon\n\nIuno attacks using the Moonbow. While in this state, casting Moonbow - Basic Attack, Resonance Skill - Arc Beyond the Edge, or Moonbow - Dodge Counter consumes Sentience to increase the skill's DMG Multiplier, restore additional Concerto Energy, and heal nearby Resonators in the team.\n\nIuno can use Flux - Moonring to deal Aero DMG (considered as Resonance Liberation DMG) and switch to Lunar Cycle - Half Moon.\n\nHeavy Attack - Flux: Moonring can be cast in mid-air.\n\nHeavy Attack - Absolute Fullness\n\nWhen Iuno's Concerto Energy is full, her Heavy Attack is replaced with Absolute Fullness.\n\nCasting Absolute Fullness ends the Lunar Cycle, provides healing for nearby Resonators in the team, deals Aero DMG to nearby targets (considered as Resonance Liberation DMG), and conjures a Full Moon domain at her location. This effect can be triggered once every 25s.\n\nCan be cast in mid-air.\n\nFull Moon Domain\n\nResonators inside the domain periodically restore HP and STA.\n\nGaining a Shield inside the domain grants 1 stack of Blessing of the Wan Light. This effect can be triggered once every 0.5s.\n\nBlessing of the Wan Light\n\nThe receiving Resonator gains 4% all DMG Amplification for 10s, stacking up to 10 times. Gaining new stacks resets the duration. This effect ends early if the receiving Resonator is switched off the field.\n\nSentience\n\nIuno can hold up to 100 points of Sentience.\n\nCasting Intro Skill restores 40 points of Sentience.\n\nCasting Resonance Liberation restores 60 points of Sentience.\n\nCasting Closing Refrain or Unfinished Refrain restores 25 points of Sentience.\n\nWhen Iuno is in Lunar Cycle, Moonring - Basic Attack, Moonring - Dodge Counter, and Mid-air Attack restore Sentience on hit."
+      }
+    },
+    {
+      "id": "iuno-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Beneath Lunar Tides"
+      },
+      "description": {
+        "en": "Deal Aero DMG and activate the \"Lunar Cycle\" state.\n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "iuno-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Illuminated Manifestation"
+      },
+      "description": {
+        "en": "Deal Aero DMG."
+      }
+    },
+    {
+      "id": "iuno-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Waxing Ascent"
+      }
+    },
+    {
+      "id": "iuno-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Derivation"
+      }
+    },
+    {
+      "id": "iuno-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "From Gloom to Gleam"
+      }
+    },
+    {
+      "id": "iuno-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Gauntlets"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "When Iuno is in \"Lunar Cycle\", her ATK is increased by 40%.\n\nWhen Iuno is inside the Full Moon Domain, she additionally restores 1 Resonance Energy per second.\n\nResonance Skill - Arc Beyond the Edge and Heavy Attack - Absolute Fullness become immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Resonators in the team with 10 stacks of \"Blessing of the Wan Light\" gain an additional 40% all DMG Amplification."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "When Iuno is in \"Lunar Cycle\", DMG dealt by Moonbow - Basic Attack, Resonance Skill - Arc Beyond the Edge, and Moonbow - Dodge Counter is Amplified by 65%.\n\nWithin a certain period after performing Moonbow - Basic Attack or Moonbow - Dodge Counter, casting Resonance Skill - Arc Beyond the Edge does not reset the combo of Moonbow - Basic Attack."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Heavy Attack - Absolute Fullness grants a Shield equal to 160% of Iuno's ATK to all Resonators in the team for 30s, which cannot be passed on to the incoming Resonator."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Iuno gains 20% Resonance Liberation DMG Bonus."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The DMG Multiplier of Heavy Attack - Absolute Fullness is increased by 1600%. Upon casting this skill, Iuno re-enters \"Lunar Cycle\" - New Moon, gains 100 points of \"Sentience\", and resets all the cooldown of Resonance Skill - Arc Beyond the Edge."
+      }
+    }
+  ],
+  "introduced_in": "2.6",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Liberation → Echo Skill → Jump → Basic Attack*3 → Resonance Skill*2 → Enhanced Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

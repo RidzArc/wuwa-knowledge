@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "qingxiao",
+  "entity_type": "character",
+  "names": {
+    "en": "Qingxiao"
+  },
+  "summary": {
+    "en": "Qingxiao is a 5-star Aero Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-06",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1413 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-06",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1413",
+      "retrieved_at": "2026-12-06",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1413 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1413",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Qingxiao — Version 3.6",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.6."
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/ae6148e817054bbde62330258e9b6d86/2403117c01187d1932832b3a7069c255.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/01096f1f2c9f8e865a4054b6ec9d48e8/2403117c01187d1932832b3a7069c255.png"
+  },
+  "skills": [
+    {
+      "id": "qingxiao-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Strings to Steel"
+      },
+      "description": {
+        "en": "Basic Attack - Stringblade\nrepeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Aero DMG.\nBasic Attack - Stringblade Stage 1 and Basic Attack - Stringblade Stage 4 are in Sheathed Stance.\nBasic Attack - Stringblade Stage 2 and Basic Attack - Stringblade Stage 3 are in Drawn Stance.\n\nHeavy Attack - Stringblade\nWhen Qin Heart and Sword Cadence are full, Heavy Attack - Stringblade becomes available.\nHold Normal Attack to consume STA and cast this skill, dealing Aero DMG.\nCasting this skill consumes all Qin Heart and Sword Cadence and sends Qingxiao into the Ephemeral Transcendence state.\n\nMid-air Attack - Stringblade\nNormal Attack consecutively or hold it down to perform up to 3 consecutive attacks, dealing Aero DMG.\nThis skill is in Drawn Stance.\nAfter landing from Mid-air Attack - Stringblade Stage 3, or hold Normal Attack within a certain time to cast Basic Attack - Stringblade Stage 3.\nWhile in mid-air, Resonance Skill is replaced by Mid-air Attack - Stringblade Stage 3.\n\nPlunging Attack\nWhile in the state, Jump is replaced by Plunging Attack.\nConsume STA to perform a Plunging Attack, dealing Aero DMG.\nWhile out of the Ephemeral Transcendence state, Normal Attack within a certain time after casting this skill to cast Basic Attack - Stringblade Stage 3.\n\nDodge Counter - Stringblade\nNormal Attack within a certain time after a successful Dodge to attack the target, dealing Aero DMG.\nThis skill is in Drawn Stance.\nor hold Normal Attack within a certain time after casting this skill to cast Basic Attack - Stringblade Stage 4.\n\nSword Glide\nWhile in mid-air, Dodge is replaced by Sword Glide."
+      }
+    },
+    {
+      "id": "qingxiao-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Severing Note"
+      },
+      "description": {
+        "en": "Severing Note: Judgement\nDeal Aero DMG. During this skill, gain 45 of Qin Heart.\nWhile not in the Ephemeral Transcendence state, or hold Normal Attack within a certain time after casting this skill to cast Basic Attack - Stringblade Stage 4.\n\nSevering Note: Ascendant\nWhile casting Basic Attack - Stringblade Stage 2, Basic Attack - Stringblade Stage 3, or Dodge Counter - Stringblade, Resonance Skill is replaced by Severing Note: Ascendant.\nDeal Aero DMG.\nThis skill is in Drawn Stance."
+      }
+    },
+    {
+      "id": "qingxiao-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Formless Heart Sword"
+      },
+      "description": {
+        "en": "Ephemeral Transcendence\nWhile Qingxiao is in the Ephemeral Transcendence state, Basic Attack - Ephemeral Transcendence and Dodge Counter - Ephemeral Transcendence become available.\n\nBasic Attack - Ephemeral Transcendence\nrepeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Aero DMG.\nBefore Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence becomes available, this skill's DMG Multiplier is increased by 100%.\nCan be cast in mid-air.\n\nDodge Counter - Ephemeral Transcendence\nor hold Normal Attack within a certain time after a successful Dodge to attack the target, dealing Aero DMG.\nBefore Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence becomes available, this skill's DMG Multiplier is increased by 100%.\nCan be cast in mid-air.\n\nHeavy Attack - Heaven's Reckoning: Ephemeral Transcendence\nWhen Heart Sword Intent is full, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence becomes available. Hold Normal Attack to cast the skill, dealing Aero DMG.\nCasting this skill consumes all Heart Sword Intent and ends the Ephemeral Transcendence state.\n\nMindlock\nMindlock stacks up to 15 times.\nEach time a Resonator in the team inflicts Tune Strain - Interfered on a target, inflict 1 of Mindlock on the target.\nFor each stack of Mindlock on the target, DMG taken from Qingxiao's following skills is Amplified by 2%, with an additional 5% per stack for the first 7 .\n- Heavy Attack - Stringblade, Basic Attack - Ephemeral Transcendence, Dodge Counter - Ephemeral Transcendence, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence, Resonance Liberation - Billows Beneath Heaven.\n\nHeaven's Clarity\nUpon entering combat or casting Resonance Liberation Billows Beneath Heaven, gain Heaven's Clarity.\nWhen Sheathed Stance/Drawn Stance skills deal damage, the rates at which Qin Heart/Sword Cadence are obtained increase by 100%.\nWhen casting Heavy Attack - Stringblade, inflict 3 of Mindlock on nearby targets, and enhance the next Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence: its DMG Multiplier is increased by 100% and it builds additional Off-Tune Level on the target. Switching to another Resonator ends the Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence enhancement.\nCasting Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence removes Heaven's Clarity.\n\nSwordlight Ward\nCasting Intro Skill - Tonality Shift or Heavy Attack - Stringblade grants 1 of Swordlight Ward.\nSwordlight Ward stacks up to 1 . When taking DMG from an enemy's attack, 1 of Swordlight Ward can be consumed to grant immunity to interruption and reduce DMG taken by 60% for 1s. This effect can be triggered once per second.\n\nSword Flight\nWhile in the Sword Flight state, Qingxiao moves with a special animation.\nMoving in Sword Flight continuously consumes Flight Qi.\n- Casting the following skills sends Qingxiao into the Sword Flight state:\nSword Glide, Heavy Attack - Stringblade, Mid-air Attack - Stringblade Stage 1, Mid-air Attack - Stringblade Stage 2, Severing Note: Ascendant, Basic Attack - Ephemeral Transcendence, Dodge Counter - Ephemeral Transcendence, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence, and Intro Skill - Tonality Shift.\n- Exit the Sword Flight state by:\n1. Casting Mid-air Attack - Stringblade Stage 3 or Plunging Attack.\n2. Triggering certain environmental interactions or Utilities.\n3. Returning to the ground.\n4. Switching to another Resonator.\n5. Depleting all Flight Qi.\n\nSword Step\nWhile in the state, hold Jump to leap up and dash forward a short distance.\nSword Step can only be cast once during .\n\nQin Heart\nCan hold up to 100 points.\nDealing damage with Sheathed Stance skills grants Qin Heart.\nQin Heart cannot be gained while in the Ephemeral Transcendence state.\n\nSword Cadence\nCan hold up to 100 points.\nDealing damage with Drawn Stance skills grants Sword Cadence.\nSword Cadence cannot be gained while in the Ephemeral Transcendence state.\n\nHeart Sword Intent\nCan hold up to 100 points.\nDealing damage with Basic Attack - Ephemeral Transcendence or Dodge Counter - Ephemeral Transcendence grants Heart Sword Intent."
+      }
+    },
+    {
+      "id": "qingxiao-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Billows Beneath Heaven"
+      },
+      "description": {
+        "en": "Deal Aero DMG.\nCan be cast in mid-air close to the ground."
+      }
+    },
+    {
+      "id": "qingxiao-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Tonality Shift"
+      },
+      "description": {
+        "en": "Deal Aero DMG. Upon casting, gain 30 of Sword Cadence and gain Resonant Chime.\n\nResonant Chime\nCasting Resonance Skill - Severing Note: Judgement grants 30 of Qin Heart and removes Resonant Chime."
+      }
+    },
+    {
+      "id": "qingxiao-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Sea of Thought, World of Dust"
+      }
+    },
+    {
+      "id": "qingxiao-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "To Know, To Banish"
+      }
+    },
+    {
+      "id": "qingxiao-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Lingering Song"
+      }
+    },
+    {
+      "id": "qingxiao-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Draw and Sunder"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Crit. Rate is increased by 16%.\n\nThe max stack limit of Swordlight Ward is increased to 2. Casting Heavy Attack - Stringblade additionally grants 1 of Swordlight Ward.\n\nUpon entering combat, gain 25 of Exorcising Seal.\nAfter Basic Attack - Stringblade, Mid-air Attack - Stringblade, or Basic Attack - Ephemeral Transcendence deals damage, if Qingxiao has Exorcising Seal, remove Exorcising Seal and trigger Juque Perdition, dealing Aero DMG equal to 400% of Qingxiao's ATK, considered Basic Attack DMG. This effect can be triggered up to once per second. For each stack of Exorcising Seal removed, the target takes 4% more DMG from Juque Perdition for 1s.\nExorcising Seal stacks up to 25 times."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multiplier of Heavy Attack - Stringblade is increased by 40%.\n\nAfter entering combat, the max stack limit of Mindlock on nearby enemies is increased to 25.\nThe max stack limit of Gathered Mind from Inherent Skill - Sea of Thought, World of Dust is increased to 25.\n\nHeaven's Clarity is enhanced:\nCasting Heavy Attack - Stringblade now inflicts 6 of Mindlock on nearby targets."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The Crit. DMG of Resonance Liberation - Billows Beneath Heaven is increased by 100%.\n\nDuring Heavy Attack - Stringblade, gain World in Chorus stacks equal to the highest Mindlock stack count present among nearby enemies.\nWorld in Chorus: Each stack increases the DMG Multiplier of Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence by 3%. World in Chorus is removed after casting Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence.\n\nThe Gathered Mind effect of Inherent Skill - Sea of Thought, World of Dust now inflicts 2 of Tune Strain - Interfered."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "After a Resonator in the team inflicts Tune Strain - Shifting, their ATK is increased by 20% for 8s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Skill - Severing Note: Judgement is increased by 100%.\n\nWhile moving in , Flight Qi cost is reduced by 30%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Targets take 40% more DMG from Qingxiao's Heavy Attack - Stringblade, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence, Resonance Liberation - Billows Beneath Heaven, and Juque Perdition.\n\nDuring Heavy Attack - Stringblade, gain Exorcising Seal stacks equal to the highest Mindlock stack count present among nearby enemies.\n\nFor each stack of Mindlock on the target, the DMG of Juque Perdition taken by the target is Amplified by 2%. The first 7 additionally grant 5% DMG Amplification.\n\nWhen Inherent Skill - To Know, To Banish is unlocked, the DMG of Juque Perdition on targets with Mindlock is increased by 2% for each stack of Mindlock. The first 7 additionally grant 5% DMG increase.\n\nThe effect of Qingxiao's response to Tune Strain - Interfered is increased by 20%."
+      }
+    }
+  ],
+  "introduced_in": "3.6",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack*5 → Resonance Skill → Hold - Basic Attack → Enhanced Heavy Attack → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
