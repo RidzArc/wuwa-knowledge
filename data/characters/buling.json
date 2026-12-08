@@ -11,18 +11,18 @@
   "record_status": "verified",
   "fact_class": "official",
   "last_verified_version": "3.8",
-  "last_verified_at": "2026-12-07",
+  "last_verified_at": "2026-12-08",
   "sources": [
     {
       "source_id": "kuro-guide-server",
       "locator": "GET /role/info?roleGbId=1307 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
-      "retrieved_at": "2026-12-07",
+      "retrieved_at": "2026-12-08",
       "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
     },
     {
       "source_id": "kuro-guide-res-cdn",
       "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1307",
-      "retrieved_at": "2026-12-07",
+      "retrieved_at": "2026-12-08",
       "note": "Artwork URLs only; images are not rehosted."
     },
     {

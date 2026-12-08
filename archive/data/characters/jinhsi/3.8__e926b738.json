@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "id": "jinhsi",
+  "entity_type": "character",
+  "names": {
+    "en": "Jinhsi"
+  },
+  "summary": {
+    "en": "Jinhsi is a 5-star Spectro Broadblade Resonator introduced in Version 1.1. As the Magistrate of Jinzhou, she is a main damage dealer whose kit centers on the Incarnation state and an Incandescence-empowered Resonance Skill nuke."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1304 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-07",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1304",
+      "retrieved_at": "2026-12-07",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1304 — Jinhsi identity, base stats, skill names, in-game skill descriptions, artwork references",
+      "retrieved_at": "2026-11-23",
+      "note": "Primary source for identity, skills, artwork and combat combo."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait PNGs referenced by the guide server record for roleGbId 1304",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URL host only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-official-patch-notes",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/996",
+      "locator": "Version 1.1: Thaw of Eons Patch Notes — 'New Resonators: 5-Star Resonator: Jinhsi (Spectro/Broadblade)'",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.1."
+    },
+    {
+      "source_id": "prydwen-wuwa",
+      "url": "https://www.prydwen.gg/wuthering-waves/characters/jinhsi",
+      "locator": "Profile > Stats (Lv.90), Resonance Chain (S1-S6)",
+      "retrieved_at": "2026-11-23",
+      "note": "Cross-check only; level-90 stats and sequence descriptions are community-transcribed."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/f0f853fc28b06aab285db5ab274bec52.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/f0f853fc28b06aab285db5ab274bec52.png"
+  },
+  "skills": [
+    {
+      "id": "jinhsi-normal-attack",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Slash of Breaking Dawn"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive strikes, dealing Spectro DMG.\n\nHeavy Attack\n\nPerform a charged attack at the cost of STA, dealing Spectro DMG.\n\nMid-air Attack\n\nPerform a Plunging Attack while in mid-air at the cost of STA, dealing Spectro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to counterattack, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "jinhsi-resonance-skill",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Trailing Lights of Eons"
+      },
+      "description": {
+        "en": "Dash forward and perform consecutive strikes that inflict Spectro DMG.\n\nOverflowing Radiance\n\nAfter Jinhsi uses Basic Attack 4 or, while not in Incarnation, Intro Skill Loong's Halo, an alternative Resonance Skill Overflowing Radiance is available within 5s.\n\nResonance Skill Overflowing Radiance inflicts Spectro DMG and sends Jinhsi into Incarnation.\n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "jinhsi-forte-circuit",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Luminal Synthesis"
+      },
+      "description": {
+        "en": "Incarnation\n\nWhile in Incarnation:\n\n- Alternative Basic Attack \"Incarnation - Basic Attack\" becomes available. Perform up to 4 consecutive strikes, dealing Spectro DMG considered as Resonance Skill DMG. The basic attack cycle of this will not be reset. Can be cast in mid-air.\n\n- Alternative Resonance Skill \"Crescent Divinity\" becomes available. Deal Spectro DMG. Can be cast in mid-air.\n\n- Alternative Heavy Attack \"Incarnation - Heavy Attack\" becomes available. Attack the target in mid-air at the cost of Stamina, dealing Spectro DMG.\n\n- Alternative Dodge \"Incarnation - Dodge\" is available while in mid-air. Can be cast multiple times at the cost of Stamina.\n\n- Alternative Dodge Counter \"Incarnation - Dodge Counter\" becomes available. Deal Spectro DMG.\n\nCan be cast in mid-air.\n\nResonance Skill - Illuminous Epiphany\n\nAfter Stage 4 of Incarnation - Basic Attack, Incarnation terminates and Jinhsi gains Ordination Glow. \n\nCan be cast in mid-air.\n\nWhile Ordination Glow lasts:\n\n- Basic Attack is replaced with Heavy Attack \"Incarnation - Heavy Attack\". Attack the target in mid-air at the cost of Stamina, dealing Spectro DMG.\n\n- Resonance Skill is replaced with Resonance Skill \"Illuminous Epiphany\". Send out Solar Flare that detonates as Stella Glamor, dealing Spectro DMG after a short delay. Consume up to 50 Incandescence, with each point of Incandescence granting bonus DMG Multiplier percentage to Stella Glamor.\n\nCan be cast in mid-air.\n\n- After casting Resonance Skill Illuminous Epiphany, Jinhsi gains Unison. This can be triggered once every 25s.\n\nUnison\n\nWhile Jinhsi has Unison, switching to other Resonators will remove Jinhsi's Unison to trigger Jinhsi's Outro Skill and the incoming Resonator's Intro Skill. Unison will be consumed in priority in place of Concerto Energy when Concerto Energy is full.\n\nIncandescence\n\nJinhsi can hold up to 50 Incandescence.\n\nWhen Jinhsi is in the party, all nearby Resonators in the party gain Eras in Unity.\n\nEras in Unity provides 2 independent effects:\n\nJinhsi gains 1 Incandescence anytime Resonators in the party inflict Attribute DMG. This effect may be triggered by damage of the same Attribute for up to 1 time(s) every 3s. Additionally, Jinhsi gains 2 Incandescence when Resonators in the party damage the enemy with Coordinated Attacks. This effect may be triggered by Coordinated Attacks of the same Attribute for up to 1 time(s) every 3s."
+      }
+    },
+    {
+      "id": "jinhsi-resonance-liberation",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Purge of Light"
+      },
+      "description": {
+        "en": "Unleash the power of invocation to deal Spectro DMG.\n\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "jinhsi-intro-skill",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Loong's Halo"
+      },
+      "description": {
+        "en": "Attack the target, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "jinhsi-outro-skill",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Temporal Bender"
+      },
+      "description": {
+        "en": "Summoning the power homologous with the Sentinel, Jinhsi gains Incandescence from same-Attribute damage via Eras in Unity more effectively (once per 1s) for 20s."
+      }
+    },
+    {
+      "id": "jinhsi-inherent-skill-radiant-surge",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Radiant Surge"
+      },
+      "description": {
+        "en": "Jinhsi's Spectro DMG Bonus is increased by 20%."
+      }
+    },
+    {
+      "id": "jinhsi-inherent-skill-converged-flash",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Converged Flash"
+      },
+      "description": {
+        "en": "The DMG Multiplier of Intro Skill Loong's Halo is increased by 50%."
+      }
+    }
+  ],
+  "aliases": [
+    "Magistrate of Jinzhou",
+    "Sentinel's Appointed Resonator"
+  ],
+  "profile": {
+    "lore": {
+      "en": "Magistrate of Jinzhou and the Sentinel's Appointed Resonator, Jinhsi gently brightens the hopes of her people like rays of winter sunlight. She commits herself wholeheartedly to guiding Jinzhou toward a brilliant future."
+    }
+  },
+  "stats": {
+    "hp": 10825,
+    "atk": 413,
+    "def": 1259,
+    "max_energy": 125
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Casting Incarnation - Basic Attack or Crescent Divinity grants one stack of Herald of Revival (max 4, 6s). Illuminous Epiphany consumes all stacks, each increasing its damage by 20%."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Restores 50 Incandescence after being out of combat for more than 4s; triggerable once every 4s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Casting Intro Skill Loong's Halo grants a stack of Immortal's Descendancy, increasing ATK by 25% per stack (max 2, 20s)."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Purge of Light or Illuminous Epiphany grants all nearby team members 20% Attribute DMG Bonus for 20s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Increases the DMG Multiplier of Resonance Liberation Purge of Light by 120%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Increases the DMG Multiplier of Illuminous Epiphany by 45%, and the additional DMG Multiplier gained by consuming Incandescence by 45%."
+      }
+    }
+  ],
+  "introduced_in": "1.1",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill*2 → Basic Attack*3 → Echo Skill → Enhanced Resonance Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/stats": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "prydwen-wuwa"
+      ],
+      "note": "Level-90 stats with minor fortes included, transcribed by Prydwen. Official base-stat values require a dedicated verification pass."
+    },
+    "/sequence_nodes": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "prydwen-wuwa"
+      ],
+      "note": "Resonance Chain descriptions transcribed by the community guide; in-game text is the authoritative source."
+    }
+  }
+}

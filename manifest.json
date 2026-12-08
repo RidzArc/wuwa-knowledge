@@ -3,7 +3,7 @@
   "project": "wuwa-knowledge",
   "game": "Wuthering Waves",
   "tracked_game_version": "3.8",
-  "knowledge_updated": "2026-12-07",
+  "knowledge_updated": "2026-12-08",
   "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
     "total": 2990,
@@ -14864,8 +14864,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "3036f48a0f3a2a115235c9642b3ec628d1bfeda804cd37636d0a6a1dcbd2b4ca",
+      "last_verified_at": "2026-12-08",
+      "sha256": "ae32025e540ed7b4d70a73d0f499ddbe5eb9eb1c28844be1798788dc9dd8c578",
       "bytes": 7134
     },
     {
@@ -14877,8 +14877,8 @@
       "fact_class": "official",
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "70c86dbe014fa7969a60a73b4ca133c06a717069740d746346be68c1da8b92f3",
+      "last_verified_at": "2026-12-08",
+      "sha256": "50eb858816e3586cff3cb25a4871ed507f6f10ff18f0a68a7db7d959748c61ae",
       "bytes": 22259
     },
     {
@@ -14890,8 +14890,8 @@
       "fact_class": "official",
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "bc59f56599764e1df8f570d999d9294267aebd3a352c8f0b4632f42e166232dd",
+      "last_verified_at": "2026-12-08",
+      "sha256": "d37a68dcbe378b47f231c076a71eb986d7826a8b9253f6d9689b2d518321d6c6",
       "bytes": 14340
     },
     {
@@ -14903,8 +14903,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "1fdb36ff58616558b0413ee006ffa5ca5423be82e4f1df2c7bd06879f12093df",
+      "last_verified_at": "2026-12-08",
+      "sha256": "41a54c60c1fc69265cd4b884e359ed8f2e45ea3cb8dca59cdbeb761f895d45b0",
       "bytes": 7771
     },
     {
@@ -14916,8 +14916,8 @@
       "fact_class": "official",
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "39a0b05821f19535dfad1374aa75b195e3b5d3269704aa84ea430ec03082a2cf",
+      "last_verified_at": "2026-12-08",
+      "sha256": "2ff2448181d404c705366d57c9192a252853df4c922374e5ff66e6a01bdfd986",
       "bytes": 10153
     },
     {
@@ -14929,8 +14929,8 @@
       "fact_class": "official",
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "2a7f2f3c4470428b644cb00047e84d52a4ec983edfcc0a336217297c72e4b789",
+      "last_verified_at": "2026-12-08",
+      "sha256": "a846734a4509848fe0f41487ff08245bae278274e4134152102063cd3dac8542",
       "bytes": 9425
     },
     {
@@ -14942,8 +14942,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "8274bef3851022405c0d034a5c0db89f19d62613e2a1604a01bce4124e47d910",
+      "last_verified_at": "2026-12-08",
+      "sha256": "2189bb906e5fd3115ffcd8603bc60c4b2f185e6718dda5e9050b5d855a9e37e6",
       "bytes": 8239
     },
     {
@@ -14955,8 +14955,8 @@
       "fact_class": "official",
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "ab2d08543eb1b6846b740a91fa6c1b368be4902eed5c7057a347e04621a1d87d",
+      "last_verified_at": "2026-12-08",
+      "sha256": "ba17d1cefb09b4f104772ff24afc1239d482a86ba55dc0e198f078950263894a",
       "bytes": 10175
     },
     {
@@ -14968,8 +14968,8 @@
       "fact_class": "official",
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "1aa3648ebe2afee09389c3ebc8a98f2f36852ce5dbffc3dbba3854c43e89598d",
+      "last_verified_at": "2026-12-08",
+      "sha256": "e5455477a014d308a740414bc260082f091d09bf3ad09b46d61b1e56edc6198c",
       "bytes": 10989
     },
     {
@@ -14981,8 +14981,8 @@
       "fact_class": "official",
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "452eafac0fc538c7472d741b91fc5336a75d8efc76d98cd2e2772fb4cc82fa1f",
+      "last_verified_at": "2026-12-08",
+      "sha256": "bdc57aa82ea4e3139025794399fcd522dab0a6874c50facf5bd9176520b66194",
       "bytes": 10627
     },
     {
@@ -14994,8 +14994,8 @@
       "fact_class": "official",
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "2373a20a99805c06c68115d27f0990f25facccc648a000a8cb30ed0e6b05ffd3",
+      "last_verified_at": "2026-12-08",
+      "sha256": "fbc2859ae59074579f0e1b47bd3cf6cff896a62d40bb9b5bcc155b3f525b749d",
       "bytes": 16613
     },
     {
@@ -15007,8 +15007,8 @@
       "fact_class": "official",
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "34f4ce04d0c4b85940542ced0465a1140785f6cf997ce0da3315e73b159c66b7",
+      "last_verified_at": "2026-12-08",
+      "sha256": "aaf1f1c683e02798dd43b2e2bfb7b4fe8431993a9a66053e093603f1ad92652c",
       "bytes": 8465
     },
     {
@@ -15020,8 +15020,8 @@
       "fact_class": "official",
       "introduced_in": "2.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "4a7296b57421c7f4b7f66d7b879a75f73ac9e09c73c1be75637151edb3af8d4d",
+      "last_verified_at": "2026-12-08",
+      "sha256": "f7e7c1ea3bd173c1c851c1f0fc7f73c38169f3e9ac25c341f028510afca213c4",
       "bytes": 17198
     },
     {
@@ -15033,8 +15033,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "dd8753b4eb0dbc45c1f259317bb113d0677eb7855f416c7b5e6d04ef6a264af0",
+      "last_verified_at": "2026-12-08",
+      "sha256": "a2a6d440b387e66b1a854fe4b2d470dcfd1ae1835ecc23a3903841e6e9e6ed06",
       "bytes": 7379
     },
     {
@@ -15046,8 +15046,8 @@
       "fact_class": "official",
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "db719c70900e214c48389b324ed4fd2780670e2f1a762c83e7b43b6a6a47eefd",
+      "last_verified_at": "2026-12-08",
+      "sha256": "56a921fabedeb500170c04f6757d73a9924bd3e6de44c3244ffb3857f55b4e5d",
       "bytes": 9811
     },
     {
@@ -15059,8 +15059,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "86b07814470240d28c2d86d4ba401882ac949340a1e84a7ea009b6faf30f6ce1",
+      "last_verified_at": "2026-12-08",
+      "sha256": "8b96cafaa1d04dc6a1b7a7406629cba241972f123bb87339c3c8164f8fbdc44a",
       "bytes": 7827
     },
     {
@@ -15072,8 +15072,8 @@
       "fact_class": "official",
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "90392dae98ca4c4d30e2a0d65157bd85c2fa063a147c931ca0dfda3459b99724",
+      "last_verified_at": "2026-12-08",
+      "sha256": "5c9b22978b3ab95811ed1cc5b56263203d12ed0be2f6e5af2f29aa0ae311c26a",
       "bytes": 14901
     },
     {
@@ -15085,8 +15085,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "e86c06475d222b47ec4d79e1ab4b452bbc08d4bcc680827df9e2924de273de9c",
+      "last_verified_at": "2026-12-08",
+      "sha256": "68060d5c91e569cb9d3ed25e61743028b54a47cd9293f7b3bd340ea48670c3ca",
       "bytes": 8556
     },
     {
@@ -15098,8 +15098,8 @@
       "fact_class": "official",
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "fe093714fec97a0568d9779cc3c9e63bd56c2e98e186de8723a9a3ff90d70765",
+      "last_verified_at": "2026-12-08",
+      "sha256": "0ee76af1e8a628500886ade0c0b228488d1d3d6ee283f7bf7cf8ca8e1b7c3909",
       "bytes": 13896
     },
     {
@@ -15111,8 +15111,8 @@
       "fact_class": "official",
       "introduced_in": "3.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "f76bc8211d3b59e5f5e6d473821713ca3c0701bcc4e5c1513200254de622750f",
+      "last_verified_at": "2026-12-08",
+      "sha256": "d12eb1d4cf085c1fe1a78d05e0a13412c0aa5720ebc00afef22a1ccb5bbc4a86",
       "bytes": 18413
     },
     {
@@ -15124,8 +15124,8 @@
       "fact_class": "official",
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "c49dc7a3d6f02429826ea624550aff038ac840bf06079d826ae288c90a7ed03c",
+      "last_verified_at": "2026-12-08",
+      "sha256": "1bc60479f19479a3e42931c02c0364f6dc9e7dcd45d723f7b3c89177377d8d5b",
       "bytes": 25790
     },
     {
@@ -15137,8 +15137,8 @@
       "fact_class": "official",
       "introduced_in": "2.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "21e58649c4c1907901bfee72442f4f85bea4411f284ccc3f3ff507e69dd7323c",
+      "last_verified_at": "2026-12-08",
+      "sha256": "7609e15cf0a4bd26f06f26fdc3a427449acf87a2f4d9e13bec033b4a1ff37ea6",
       "bytes": 11082
     },
     {
@@ -15150,8 +15150,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "ce671dbfb3aba40e44b803c87f63637dcf18993786a8be7bcd9cf9823a68f078",
+      "last_verified_at": "2026-12-08",
+      "sha256": "8c69136ecf0b11827987e694e9e97c90798d9571488ef89bb04b8a70250ac4d4",
       "bytes": 8634
     },
     {
@@ -15163,8 +15163,8 @@
       "fact_class": "official",
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "bfe7ddc13d17367cda520ef03eba09bcf6c10f1ddba9aa4807903ab117783b6a",
+      "last_verified_at": "2026-12-08",
+      "sha256": "6f7ed25f89930fdf1ab6b18b687e84da49730c8a2500018b322d9eecb79d0269",
       "bytes": 15766
     },
     {
@@ -15176,8 +15176,8 @@
       "fact_class": "official",
       "introduced_in": "1.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "e926b73839850f4f7620117183c7ba8d5a8eeff7359bfb597b866113d9db14dd",
+      "last_verified_at": "2026-12-08",
+      "sha256": "e36f55d4bf5c091c68137e6157b539c96988ec4772bfd63a587ad0b82936cec8",
       "bytes": 10357
     },
     {
@@ -15189,8 +15189,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "8ee7ab4b692f978ca778793da8582c1361c09c42d1a0e194a33e53f2d81d0a39",
+      "last_verified_at": "2026-12-08",
+      "sha256": "033fc800307e66673301508d52db6a212d410fa381149adb8d7d8925cace82a2",
       "bytes": 8503
     },
     {
@@ -15202,8 +15202,8 @@
       "fact_class": "official",
       "introduced_in": "3.8",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "7779582f455c630ad41db1e7f1dc514ed0f111a2f0aacfdce37d473e2e6319ae",
+      "last_verified_at": "2026-12-08",
+      "sha256": "a9e9da17b6fcffc766ff6240458eb648437b9d3e9e0c41851c28855a8355db5e",
       "bytes": 13109
     },
     {
@@ -15215,8 +15215,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "552007e84bf079b8ecee19d48968862967e34fd9b4f01123fe38245095bf3419",
+      "last_verified_at": "2026-12-08",
+      "sha256": "b4593a0461478d3f7e70f6fe348d01b35bfcaed5c8b8567995095cb76d86d5a4",
       "bytes": 8595
     },
     {
@@ -15228,8 +15228,8 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "3035a02dc14d3c6d2dd2489728e46e69b2177bdf1d9ecad29f0b25137e8d3838",
+      "last_verified_at": "2026-12-08",
+      "sha256": "0bf878c642fc55569b76496d937a7324f6d49feabf37a23c34422e8ed1e01daf",
       "bytes": 13812
     },
     {
@@ -15241,8 +15241,8 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "a6c2143292ba670b021694c66af30111cae8c989ba9d74140f59cb5196cc0a4d",
+      "last_verified_at": "2026-12-08",
+      "sha256": "a94d55c94e8352cb6304f2707d9d344be3f5616730ae326da4a5ef26dcd75cfd",
       "bytes": 18869
     },
     {
@@ -15254,8 +15254,8 @@
       "fact_class": "official",
       "introduced_in": "1.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "29a13332380810679cc87e3a918e4faa13c32b25a645830899f7fc59c6c87040",
+      "last_verified_at": "2026-12-08",
+      "sha256": "61f0fd95e82d39c4e9f3c7bfd495ce7c11582b0ec0d871f0a039250f276305be",
       "bytes": 8734
     },
     {
@@ -15267,8 +15267,8 @@
       "fact_class": "official",
       "introduced_in": "2.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "0b7642db98f45a6c6ffd0e1013162f33343fd0462152b3d2a340a44cf784ca50",
+      "last_verified_at": "2026-12-08",
+      "sha256": "f5e8947516233c22c563a69f0e401818ae6f1d80734b0ab4fa018c6a524f3ffd",
       "bytes": 13424
     },
     {
@@ -15280,8 +15280,8 @@
       "fact_class": "official",
       "introduced_in": "3.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "76489278f82fdbbaa9d217805e6a1d01591b309b2b53cf3f658a4a8e2195acd4",
+      "last_verified_at": "2026-12-08",
+      "sha256": "b9ddf35ca613332908d29708c500dea445315a4385e37d983ffe16a643a77801",
       "bytes": 14898
     },
     {
@@ -15293,8 +15293,8 @@
       "fact_class": "official",
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "78034ce8ac8b17a0c9f374c162b7d348eee5b67697f0fef50ed4aba26c2e6b6a",
+      "last_verified_at": "2026-12-08",
+      "sha256": "934a99c7d85c5f11d5c3c627d3b201406986986dd7656f324f68e89497e7b965",
       "bytes": 15815
     },
     {
@@ -15306,8 +15306,8 @@
       "fact_class": "official",
       "introduced_in": "3.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "41ceaa175ef2ec9bad8f42f66db4a106cb02a10a9e6197826b4b7010b93f9861",
+      "last_verified_at": "2026-12-08",
+      "sha256": "e6f95dbcb9e43742da9f208bd920e0366accd486b0c21d904d143b0db1fc87df",
       "bytes": 13302
     },
     {
@@ -15319,8 +15319,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "f026c8ed9fb752dbb3baac7fdd222e6cd98c1c6d99fa8d4ec8889507652ebb93",
+      "last_verified_at": "2026-12-08",
+      "sha256": "94b05596ddb82660c58ed16b633e038d7cabbdc51cf45425eac3ebcc7db8f071",
       "bytes": 7498
     },
     {
@@ -15332,8 +15332,8 @@
       "fact_class": "official",
       "introduced_in": "2.1",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "7dad1e987e383f35cacf9bbba29dfb4345344a5f05a994f82a360b74c3c8ea72",
+      "last_verified_at": "2026-12-08",
+      "sha256": "d8b735ea54e51ffa47cfeaa3623225ae355ef7a041d8268e0ad6d16bda2bc21b",
       "bytes": 10220
     },
     {
@@ -15345,8 +15345,8 @@
       "fact_class": "official",
       "introduced_in": "2.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "e18c078c52794d4b0e17b4d2a1dbd51e30fd2566fb722e7fb613b6146e2d691f",
+      "last_verified_at": "2026-12-08",
+      "sha256": "d38d6e26be45ba79ce670545c1ac7291433d10be47f0c8cfde3eea00d034cc82",
       "bytes": 13496
     },
     {
@@ -15358,8 +15358,8 @@
       "fact_class": "official",
       "introduced_in": "3.6",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "c901876687f2d61973b374fac5c8bb9ebcef3a284c0bf7e6ab83da460fbc7e82",
+      "last_verified_at": "2026-12-08",
+      "sha256": "e740fde9528f542933b8366e446af793697160e5c06fd176edc92a22bf46d1d1",
       "bytes": 14297
     },
     {
@@ -15371,8 +15371,8 @@
       "fact_class": "official",
       "introduced_in": "2.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "2e095e62802cd868e4a45b721c76b080135f08b9a05c2f2ace109a7eb7c8f9cc",
+      "last_verified_at": "2026-12-08",
+      "sha256": "45041358c28fca33a8ea293ad42f760d5e7724da8a7931071e9fbfdeccd9d582",
       "bytes": 10609
     },
     {
@@ -15384,8 +15384,8 @@
       "fact_class": "official",
       "introduced_in": "3.4",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "eb8bfc404695121e23ebc46ce5e67fd4e19d607949f0041de711e8a3948579a4",
+      "last_verified_at": "2026-12-08",
+      "sha256": "312791c30c089c3ca5555a9bff8d01de725f6443deef0dadad3d6b4cb6318821",
       "bytes": 14554
     },
     {
@@ -15397,8 +15397,8 @@
       "fact_class": "official",
       "introduced_in": "2.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "e412d33c20114904272ce3742c68691e3c57157d955041cc44d954f571e08039",
+      "last_verified_at": "2026-12-08",
+      "sha256": "0997dec9177356f5cdfefcb217e204ca4294b8bef1cc3c902a4e70f5bf94058d",
       "bytes": 8510
     },
     {
@@ -15410,8 +15410,8 @@
       "fact_class": "official",
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "b2a4ebdb9ac563e1bf2e1472aae655a3f115cdea944b57cc5a2d90311c37d464",
+      "last_verified_at": "2026-12-08",
+      "sha256": "f959ec3c6e9d9a70eb3df97ec726f4dc77b4594aa50809307d2c6c0798e41f3e",
       "bytes": 8268
     },
     {
@@ -15423,8 +15423,8 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "82e89ed7bb512550744f58cb87614c07b14dc760176e302f6486e3d0c3ae5d18",
+      "last_verified_at": "2026-12-08",
+      "sha256": "5ff8a03b3699a689808e1c5eceacb33783ad9130010ed990ae179917ff7b2dda",
       "bytes": 10866
     },
     {
@@ -15436,8 +15436,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "e299e93f3fd1cc5c4241f060eff79c8a51cc6670f5f191ea044b873ad2c439fb",
+      "last_verified_at": "2026-12-08",
+      "sha256": "b6e47b617af47aabd6d575be9c452ec05417359634bb50f6735dc5bbb190e478",
       "bytes": 7443
     },
     {
@@ -15449,8 +15449,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "03029d223477c17b76194f4e184405ee91347c03fedad69074e851279cefbaf8",
+      "last_verified_at": "2026-12-08",
+      "sha256": "cab993bfbb4dbcc355d7892fc188205c6c27c6b5cc513dae65e8d6c5878a1bcd",
       "bytes": 5190
     },
     {
@@ -15462,8 +15462,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "79c84e58ea19a347d0c6f0cf66322801754254ea3d1528ea232e1c5d9e0d96da",
+      "last_verified_at": "2026-12-08",
+      "sha256": "a6383a2ee175136edb3acef6f1c2476b0925909ea5bd9c5b5b086a91742291ba",
       "bytes": 7131
     },
     {
@@ -15475,8 +15475,8 @@
       "fact_class": "official",
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "2cc5f0f223c7c025a69dec82d1bb8939042c5f3cc90fa39233d15829030392fb",
+      "last_verified_at": "2026-12-08",
+      "sha256": "705b8547bd454b423893cf46335f607b41cff6df350a96728447f1b9fe041463",
       "bytes": 9922
     },
     {
@@ -15488,8 +15488,8 @@
       "fact_class": "official",
       "introduced_in": "3.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "2ffec817b8ce0f853fd0aa12b2d18f76dd4393e3eb7bdce4e6e0d09f46fdab84",
+      "last_verified_at": "2026-12-08",
+      "sha256": "c089f583697a23cd81e3fd61f1358d1d75b25d2f95429c4bb3c3f4de14527871",
       "bytes": 11892
     },
     {
@@ -15501,8 +15501,8 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "18aed930d55054ab1781ba4f2803b8aee2e469d12a8d963f2c9e512f05f74f38",
+      "last_verified_at": "2026-12-08",
+      "sha256": "e91e3b876670a0bf921b69acdab402e5272c83f3174687fd869f64e8e8b99ce5",
       "bytes": 12398
     },
     {
@@ -15514,8 +15514,8 @@
       "fact_class": "official",
       "introduced_in": "3.7",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "9dea495fc5b0cfcb060e539a40893a4caf097c152772716a808eba7be2407600",
+      "last_verified_at": "2026-12-08",
+      "sha256": "391c6ea397d64d20ebcf0d719d0d20f4bc7b4a7f273fc767e481bb7cf08b107c",
       "bytes": 14420
     },
     {
@@ -15527,8 +15527,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "a6bd6cc7e46885e5e0167fb6fddda436811e9bdabe9e7d4f58970a59cb3701d7",
+      "last_verified_at": "2026-12-08",
+      "sha256": "3c75c9adc7d1352abe6f67a2d7731d1d1b9bb0dd64a125e73d1ee664d9d9e7e3",
       "bytes": 7687
     },
     {
@@ -15540,8 +15540,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "6fd0e1897c6b8dad0e4b2d46a9c0136c085e406125a0cd08377c104fcdde780a",
+      "last_verified_at": "2026-12-08",
+      "sha256": "7220ee672905edd4ac6061b923b77ed47a3f61398c6532a7f8bf398051759a70",
       "bytes": 8005
     },
     {
@@ -15553,8 +15553,8 @@
       "fact_class": "official",
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "f4c1ec05dc837d5cfddad07eb898141198c8d78c615da75a00f6d311efb9bd12",
+      "last_verified_at": "2026-12-08",
+      "sha256": "ed9f89090d1c4fb8126bebbebd8fa8e03a8ff1fa00df4a77b741ccccd7550dc4",
       "bytes": 8443
     },
     {
@@ -15566,8 +15566,8 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "af7fee9b1aed77ef24445e3ed55607296961515a1fed3fa01edf4cac05ad3bc8",
+      "last_verified_at": "2026-12-08",
+      "sha256": "2344675565aae559274c35cfaa81f7e04231b3b08522858dc0fc90a956a1460c",
       "bytes": 20319
     },
     {
@@ -15579,8 +15579,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "64d76e9231ca5bfd21dda8fa5e1426519da344f36ecb03351a077f675c88a691",
+      "last_verified_at": "2026-12-08",
+      "sha256": "d7556f88bc29c5e90c59041a1a9582ce853ada940e4c61dc903220a9932f7f9d",
       "bytes": 7050
     },
     {
@@ -15592,8 +15592,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "d62d5932baf833932af1d5b72e1d1ada23d5e6a875105dd2db907b0cba27e023",
+      "last_verified_at": "2026-12-08",
+      "sha256": "9535b9d583f8303f4e70d177898f088787edfae7e51b662a5f94309ec338404d",
       "bytes": 8294
     },
     {
@@ -15605,8 +15605,8 @@
       "fact_class": "official",
       "introduced_in": "1.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "64dc5e7d6f33a774819523bf114fa1dd8d296dfc1c313bc349e28f319a02512a",
+      "last_verified_at": "2026-12-08",
+      "sha256": "f27338fa3f9c008fd9989ae5f22308110e6d4442d6e9a7d83153a48f0f637db9",
       "bytes": 8881
     },
     {
@@ -15618,8 +15618,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "18abecd47df769a938a08027f956f0259eec954046585b2432a35e3b5b4b9405",
+      "last_verified_at": "2026-12-08",
+      "sha256": "3aa0d35b29340158d00c0d5ce4543e7788a9fe61d2ae3f7828bcaf83d998490f",
       "bytes": 8156
     },
     {
@@ -15631,8 +15631,8 @@
       "fact_class": "official",
       "introduced_in": "2.3",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "5fcf5a29457e227051456e7445e0af4dcca45fa29ad7f567ea21b74c21d3e58b",
+      "last_verified_at": "2026-12-08",
+      "sha256": "b56ca60b7f77b5068539d0a501ddcdb53069e473ad75612513fc984a9e7d9c2d",
       "bytes": 12331
     },
     {
@@ -15644,8 +15644,8 @@
       "fact_class": "official",
       "introduced_in": "1.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-07",
-      "sha256": "0d8632a9c9afaeb18259cb9fe2f20971d97d580f3ac6a747ba65818ec0b35a05",
+      "last_verified_at": "2026-12-08",
+      "sha256": "28badca1664132dadbbcfa08269f359b2414a83520b71088d8c65889002e6bd5",
       "bytes": 9460
     },
     {

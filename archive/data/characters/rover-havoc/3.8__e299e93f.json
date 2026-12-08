@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "rover-havoc",
+  "entity_type": "character",
+  "names": {
+    "en": "Rover: Havoc"
+  },
+  "summary": {
+    "en": "Rover: Havoc is a 5-star Havoc Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1604 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-07",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1604",
+      "retrieved_at": "2026-12-07",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1604 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1604",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/rover/",
+      "locator": "Rover detail — 'Rover's elements by version' table: Havoc (launch roster, Version 1.0)",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0 for Rover: Havoc. Spectro and Havoc are launch elements (first named in Kuro's 1.1 notes); Aero was added in 2.2 and Electro in 3.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/7352939906e901a783483aa9abfdc738.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/7352939906e901a783483aa9abfdc738.png"
+  },
+  "skills": [
+    {
+      "id": "rover-havoc-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Tuneslayer"
+      },
+      "description": {
+        "en": "Basic Attack\n\nRover-Havoc performs up to 5 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nRover-Havoc consumes STA to attack, dealing Havoc DMG.\n\nUse Basic Attack after casting Heavy Attack to cast Basic Attack 4.\n\nMid-air Attack\n\nRover-Havoc consumes STA to cast a Mid-Air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "rover-havoc-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Wingblade"
+      },
+      "description": {
+        "en": "Transform sound into feathers, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "rover-havoc-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Umbra Eclipse"
+      },
+      "description": {
+        "en": "Devastation\n\nWhen \"Umbra\" is full, hold Basic Attack to cast Devastation to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n\nDark Surge\n\nAfter casting Devastation, Rover enters the Dark Surge state. In this state:\n\n-Basic Attack is replaced with Enhanced Basic Attack, which performs up to 5 consecutive attacks, dealing Havoc DMG.\n\n-Heavy Attack is replaced with Enhanced Heavy Attack;\n\n-Use Basic Attack after casting Enhanced Heavy Attack to cast Heavy Attack Thwackblade to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n\n-Use Basic Attack after casting Heavy Attack Thwackblade to cast Enhanced Basic Attack 3 to attack the target, dealing Havoc DMG;\n\n-Resonance Skill Wingblade is replaced with Resonance Skill Lifetaker, transforming sounds into blades to attack the target, dealing Havoc DMG.\n\nUmbra\n\nRover can hold up to 100 points of Umbra.\n\nNormal Attack Tuneslayer recovers Umbra on hit.\n\nResonance Skill Wingblade recovers Umbra when cast.\n\nResonance Skill Lifetaker recovers Umbra when cast.\n\nIntro Skill Instant of Annihilation recovers Umbra when cast."
+      }
+    },
+    {
+      "id": "rover-havoc-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Deadening Abyss"
+      },
+      "description": {
+        "en": "Rover gathers resonating sounds to attack targets, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "rover-havoc-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Instant of Annihilation"
+      },
+      "description": {
+        "en": "Attack the target, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "rover-havoc-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Metamorph"
+      }
+    },
+    {
+      "id": "rover-havoc-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Bleak Crescendo"
+      }
+    },
+    {
+      "id": "rover-havoc-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Soundweaver"
+      }
+    },
+    {
+      "id": "rover-havoc-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonance Skill DMG Bonus is increased by 30%."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Reset Resonance Skill's Cooldown when Rover enters the Dark Surge state by casting Heavy Attack Devastation."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "In the Dark Surge state, Basic Attack 5 restores HP equal to 10% of total HP lost on hit."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Heavy Attack Devastation and Resonance Liberation Deadening Abyss reduces enemy's Havoc RES by 10% for 20s on hit."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "In the Dark Surge state, Basic Attack 5 deals an additional Havoc DMG equal to 50% of Basic Attack 5 DMG."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "In the Dark Surge state, Rover's Crit. Rate is increased by 25%."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill→Resonance Skill → Basic Attack*4 → Heavy Attack → Enhanced Basic Attack → Enhanced Resonance Skill → Resonance Liberation"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's Rover detail page (compiled from Kuro patch notes and Convene notices). Spectro/Havoc are launch elements; Aero (2.2) and Electro (3.5) were explicitly added later."
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "danjin",
+  "entity_type": "character",
+  "names": {
+    "en": "Danjin"
+  },
+  "summary": {
+    "en": "Danjin is a 4-star Havoc Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1602 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-07",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1602",
+      "retrieved_at": "2026-12-07",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1602 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1602",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Danjin — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 4,
+  "element": "havoc",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/5b341b6f1c5e1f43640081bed20ef61c.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/5b341b6f1c5e1f43640081bed20ef61c.png"
+  },
+  "skills": [
+    {
+      "id": "danjin-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Execution"
+      },
+      "description": {
+        "en": "Basic Attack\n\nDanjin performs up to 3 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nDanjin consumes STA to launch consecutive attacks, dealing Havoc DMG.\n\nMid-air Attack\n\nConsume STA to perform a Mid-air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to launch an attack, dealing Havoc DMG.\n\nDodge Counter: Ruby Shades\n\nAfter a successful Dodge Counter, Danjin can use Resonance Skill Crimson Fragment to perform Resonance Skill: Crimson Erosion."
+      }
+    },
+    {
+      "id": "danjin-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Crimson Fragment"
+      },
+      "description": {
+        "en": "When casting Crimson Fragment, each attack consumes 3% of Danjin's max HP. When Danjin's HP is less than 1%, this no longer consumes HP.\n\nCarmine Gleam\n\nDanjin attacks the target, dealing Havoc DMG.\n\nCrimson Erosion\n\nAfter Basic Attack 2, Dodge Counter or Intro Skill Vindication, use Resonance Skill to perform up to 2 consecutive strikes, dealing Havoc DMG.\n\nWhen Crimson Erosion 2 hits a target, apply Incinerating Will to it.\n\nIncinerating Will\n\nDanjin's damage dealt to targets marked with Incinerating Will is increased by 20%.\n\nSanguine Pulse\n\nUse Resonance Skill after Basic Attack 3 to perform up to 3 consecutive attacks, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "danjin-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Serene Vigil"
+      },
+      "description": {
+        "en": "Heavy Attack: Chaoscleave\n\nAfter accumulating 60 \"Ruby Blossom\", long press Basic Attack to consume all \"Ruby Blossom\" to cast Chaoscleave, dealing Havoc DMG, considered as Heavy Attack DMG, and healing Danjin.\n\nIf current \"Ruby Blossom\" reaches over 120, 120 \"Ruby Blossom\" is consumed instead to increase the DMG multiplier of Chaoscleave and Scatterbloom performed this time.\n\nHeavy Attack: Scatterbloom\n\nUse Basic Attack after Heavy Attack Chaoscleave to cast Scatterbloom to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n\nRuby Blossom\n\nDanjin can hold up to 120 Ruby Blossom.\n\nDanjin obtains \"Ruby Blossom\" when using Resonance Skill Crimson Fragment."
+      }
+    },
+    {
+      "id": "danjin-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Crimson Bloom"
+      },
+      "description": {
+        "en": "Danjin's anger intensifies as she frantically swings her dual blades, performing multiple rapid consecutive attacks, and 1 Scarlet Burst attack(s), dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "danjin-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Vindication"
+      },
+      "description": {
+        "en": "With unwavering determination, Danjin unleashes a strike, dealing Havoc DMG."
+      }
+    },
+    {
+      "id": "danjin-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Crimson Light"
+      }
+    },
+    {
+      "id": "danjin-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Overflow"
+      }
+    },
+    {
+      "id": "danjin-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Duality"
+      }
+    },
+    {
+      "id": "danjin-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her ATK is increased by 5% for 6s, stacking up to 6 times. Danjin loses 1 stacks of this effect each time she takes damage."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her damage dealt is increased by 20%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Resonance Liberation DMG Bonus is increased by 30%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When Danjin has more than 60 \"Ruby Blossom\", her Crit. Rate is increased by 15%.\n\nThis effect lasts until the end of Heavy Attack: Scatterbloom even after all \"Ruby Blossom\" is consumed when casting Heavy Attack: Chaoscleave."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Danjin's Havoc DMG Bonus is increased by 15%, and further increased by another 15% when her HP is lower than 60%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Heavy Attack Chaoscleave increases the ATK of all team members by 20% for 20s."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Resonance Skill*2 → Basic Attack*2 → Resonance Skill*2 → Basic Attack*3 → Resonance Skill*3 → Heavy Attack → Resonance Liberation"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
