@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "lucilla",
+  "entity_type": "character",
+  "names": {
+    "en": "Lucilla"
+  },
+  "summary": {
+    "en": "Lucilla is a 5-star Glacio Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1109 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1109",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1109 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1109",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Lucilla — Version 3.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.4."
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/5b6fdcf9c649468d04fdd5a5ec4d7675/77e6b7f90219f64bba05731581f5090f.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/63f36b9a6b6602c22ac8055fbaa367b6/77e6b7f90219f64bba05731581f5090f.png"
+  },
+  "skills": [
+    {
+      "id": "lucilla-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Snapshot"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Glacio DMG.\nWhile casting Basic Attack Stage 3, hold Normal Attack to deploy Focus Ring. A cursor will move around the Focus Ring. \n- Releasing the Normal Attack button when the cursor falls outside of Perfect Focus will trigger Basic Attack Stage 3 - Unremarkable, dealing Glacio DMG and restoring Trace.\n- Releasing the Normal Attack button when the cursor falls within Perfect Focus will trigger Basic Attack Stage 3 - Commendable, dealing increased Glacio DMG and restoring additional Trace.\nNormal Attack shortly after casting Basic Attack Stage 2 will trigger Basic Attack Stage 3 - Unremarkable instead of deploying Focus Ring.\nWhen Focus Ring is deployed, the Perfect Focus zone continues to fill the ring. Once Focus Ring is completely filled, it automatically collapses and triggers Basic Attack Stage 3 - Commendable.\nHold Normal Attack to cast Basic Attack Stage 1, 2, and 3 in sequence, and deploy Focus Ring during Basic Attack Stage 3.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Glacio DMG. Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nDodge Counter\nNormal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG. Shortly after performing this attack, Normal Attack to perform Basic Attack Stage 3."
+      }
+    },
+    {
+      "id": "lucilla-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Phantom Frame"
+      },
+      "description": {
+        "en": "Pull in nearby targets, dealing Glacio DMG.\nWhile casting this skill, hold Resonance Skill to deploy Focus Ring. A cursor will move around the Focus Ring.\n- Releasing the Resonance Skill button when the cursor falls outside of Perfect Focus will trigger Compensate, dealing Glacio DMG and restoring Trace.\n- Releasing the Resonance Skill button when the cursor falls within Perfect Focus will trigger Spotlight, dealing increased Glacio DMG and restoring additional Trace.\nIf Lucilla casts the skill on-field without holding Resonance Skill, she directly casts Compensate instead of deploying Focus Ring.\n\nCompensate\nAttack the target, dealing Glacio DMG and reducing the Cooldown of Lucilla's Resonance Skill by 8s.\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nSpotlight\nAttack the target, dealing Glacio DMG.\nWhile casting Spotlight, Lucilla additionally restores 20 of Concerto Energy, and inflicts 1 extra of Glacio Chafe onto the target if she is in Resonance Mode - Glacio Chafe.\nSpotlight is immune to interruptions. Switching to another Resonator while casting Spotlight ends the skill early.\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "lucilla-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Memory Palace"
+      },
+      "description": {
+        "en": "Déjà Vu\nWhile casting Resonance Liberation - Clear As Day, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, gain 4 of Film Roll for 30s, stacking up 4 times. All stacks are removed when the duration ends.\n- When in Resonance Mode - Echo, gain 1 of Zoom for 30s. Max 1 stack, which is removed when the duration ends.\nThe above effects end early when Lucilla switches Resonance Mode.\n\nFilm Roll\nWhen an active Resonator in the team other than Lucilla inflicts Glacio Chafe onto the target, Lucilla consumes 1 of Film Roll to inflict Glacio Chafe 2 on nearby targets. This effect can be triggered once every 0.5s.\n\nZoom\nEach stack of Zoom increases the Crit. DMG of the active Resonator's Echo Skill by 10%.\n\nOblivion\nDuring Basic Attack - Tracing Forms Stage 3, Lucilla consumes 1 Photo intermittently to perform Oblivion, dealing 1 instance of Glacio DMG:\n- When in Resonance Mode - Glacio Chafe, this instance of DMG is considered Basic Attack DMG. The skill inflicts 1 of Glacio Chafe on the target.\n- When in Resonance Mode - Echo, this instance of DMG is considered Echo Skill DMG. Each cast of Oblivion is considered as casting a different Echo Skill.\n\nQuick Glance\nAim to enter the camera mode. During this mode, Reverberations, environmental collectibles, and special collectibles within a certain range of Lucilla's shot will be marked. the shutter button to capture the moment, and the marked items will be gathered.\n\nTrace\nLucilla can hold up to 150 points of Trace.\nRestore 100 of Trace while casting Intro Skill - Clip It.\nRestore 50 of Trace while casting Resonance Skill - Spotlight.\nRestore 50 of Trace while casting Basic Attack Stage 3 - Commendable.\nRestore 25 of Trace while casting Resonance Skill - Compensate or Basic Attack Stage 3 - Unremarkable.\n\nPhotos\nLucilla can hold up to 3 Photos.\nEvery 50 of Trace restored generates 1 Photo."
+      }
+    },
+    {
+      "id": "lucilla-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Clear As Day"
+      },
+      "description": {
+        "en": "Lucilla's holds up to 0 Resonance Energy. Clear As Day consumes no Resonance Energy.\nClear As Day unlocks when Lucilla holds all 3 Photo.\n\nClear As Day\nDeal Glacio DMG and enter Reminiscence:\n- When in Resonance Mode - Glacio Chafe, the DMG dealt is considered Basic Attack DMG. Casting this skill grants Lucilla 30% Basic Attack DMG Bonus for 10s.\n- When in Resonance Mode - Echo, the DMG dealt is considered Echo Skill DMG. Casting this skill grants Lucilla 30% Echo Skill DMG Bonus for 10s.\nWhen in Reminiscence, Lucilla's resistance to interruption is increased, and she cannot cast Resonance Skill and Resonance Liberation. Her Basic Attack, Dodge Counter, Mid-air Attack, and Intro Skill - Clip It are replaced with Basic Attack - Tracing Forms, Dodge Counter - Reminiscence, Mid-air Attack - Reminiscence, and Intro Skill - Clip It: Hard Cut respectively.\nCan be performed in mid-air close to the ground.\n\nBasic Attack - Tracing Forms\nPerform up to 3 consecutive attacks, dealing Glacio DMG, considered Basic Attack DMG.\nHold Normal Attack to cast Basic Attack - Tracing Forms Stage 1, 2, & 3 consecutively.\nWhile casting Basic Attack - Tracing Forms Stage 3, consecutively or hold Normal Attack to continuously attack the target.\nWhile casting Basic Attack - Tracing Forms Stage 3, release the Normal Attack button or finish the whole Basic Attack - Tracing Forms Stage 3 to automatically perform Letting It Go.\n\nLetting It Go\nDeal Glacio DMG to targets within the range. When in Resonance Mode - Glacio Chafe/Resonance Mode - Echo, DMG dealt is considered Basic Attack DMG/Echo Skill DMG.\nLucilla is immune to interruption and damage during Letting It Go, and Resonator switching is disabled while casting.\nWhile casting Letting It Go, Lucilla additionally restores 20 points of Concerto Energy.\nCasting Letting It Go ends Reminiscence.\n\nMid-air Attack - Reminiscence\nConsume STA to perform Plunging Attack, dealing Glacio DMG, considered Basic Attack DMG. \nNormal Attack shortly after casting this skill to cast Basic Attack - Tracing Forms Stage 2.\n\nDodge Counter - Reminiscence\nNormal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG, considered Basic Attack DMG. \nNormal Attack shortly after casting this skill to perform Basic Attack - Tracing Forms Stage 3."
+      }
+    },
+    {
+      "id": "lucilla-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Clip It"
+      },
+      "description": {
+        "en": "Clip It\nAttack the target, dealing Glacio DMG and inflicting 1 of Glacio Chafe.\n\nClip It: Hard Cut\nWhen in Reminiscence, Intro Skill is replaced with Clip It: Hard Cut.\nAttack the target, dealing Glacio DMG and inflicting 1 of Glacio Chafe.\nNormal Attack shortly after casting this skill to cast Basic Attack - Tracing Forms Stage 3."
+      }
+    },
+    {
+      "id": "lucilla-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Slow Motion"
+      }
+    },
+    {
+      "id": "lucilla-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Remembrance"
+      }
+    },
+    {
+      "id": "lucilla-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Montage"
+      }
+    },
+    {
+      "id": "lucilla-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "While casting Resonance Skill - Phantom Frame to deploy Focus Ring, the first time landing the cursor within Perfect Focus will immediately expand Perfect Focus to fill up Focus Ring. \nLucilla's Crit. Rate increases by 20% for 10s when Resonance Skill - Spotlight is cast.\nLucilla is immune to interruptions while casting Resonance Skill - Phantom Frame and Basic Attack - Tracing Forms Stage 3."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "While casting Resonance Liberation - Clear As Day, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, Glacio Chafe DMG against targets within a certain range around the active Resonator is Amplified by 80%.\n- When in Resonance Mode - Echo, grant 40% Echo Skill DMG Bonus to Resonators in the team.\nThese enhancements last as long as Reminiscence is active and remain effective for 30s after Reminiscence ends.\nThese effects end when Lucilla switches Resonance Modes."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Letting It Go is increased by 100%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Oblivion pulls in nearby targets on hit. While casting Oblivion, Lucilla's ATK is increased by 10% for 6s, stacking up 3 times. All stacks are removed when the duration ends.\nWhile casting Basic Attack - Tracing Forms Stage 3, Lucilla takes 30% less DMG."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multiplier of Oblivion is increased by 50%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "When in Reminiscence, each time Lucilla consumes Photo, she gains 1 of Remembrance, stacking up to 3 times. Each stack of Remembrance increases Letting It Go's DMG dealt to the target by 200%, up to 600%. Casting Letting It Go removes all stacks of Remembrance.\nLucilla gains Longing if she has defeated a target while in Reminiscence: Upon ending Reminiscence while not in combat, consume Longing to restore 150 of Trace."
+      }
+    }
+  ],
+  "introduced_in": "3.4",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Hold - Resonance Skill → Resonance Liberation → Hold - Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

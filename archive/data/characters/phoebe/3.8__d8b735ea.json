@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "phoebe",
+  "entity_type": "character",
+  "names": {
+    "en": "Phoebe"
+  },
+  "summary": {
+    "en": "Phoebe is a 5-star Spectro Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1506 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1506",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1506 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1506",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Phoebe — Version 2.1",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.1."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/b18600fa14f98402ba75b5661494b3ee.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/b18600fa14f98402ba75b5661494b3ee.png"
+  },
+  "skills": [
+    {
+      "id": "phoebe-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "O Come Divine Light"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 3 consecutive attacks of Holy Light, dealing Spectro DMG.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Spectro DMG.\n\nMid-air Attack\n\nConsume STA to ride the staff and dive down from mid-air to attack the target, dealing Spectro DMG.\n\nMid-air Heavy Attack\n\nConsume STA to ride on the staff for a distance.\n\n- Can be re-cast after a Mid-Air Dodge or using Grapple.\n\nDodge Counter\n\nAfter a successful Dodge, quickly use Basic Attack to attack the target, dealing Spectro DMG.\n\n- When Phoebe is inside the Ring of Mirrors, Dodge Counter becomes Chamuel's Star: Dodge Counter."
+      }
+    },
+    {
+      "id": "phoebe-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "To Where Light Shines"
+      },
+      "description": {
+        "en": "Summon a Ring of Mirrors at the target location, making the target hit stagnate for 2s and dealing Spectro DMG. The stagnation effect can be applied to 12 targets max for each Ring of Mirrors. Using Resonance Skill again shortly after the summoning teleports Phoebe to the Ring of Mirrors' location, dealing Spectro DMG.\n\nUnable to teleport if Phoebe is too far from the Ring of Mirrors.\n\nRing of Mirrors\n\n- Ring of Mirrors lasts for 30s. When Phoebe summons a new Ring of Mirrors, the existing Ring of Mirrors disappears.\n\n- When Phoebe is outside of the Ring of Mirrors, a Basic Attack or Dodge Counter that hits the Ring of Mirrors will refract Holy Light, which deals Spectro DMG to targets inside the Ring of Mirrors and pulls the targets hit to the center of the ring. The DMG dealt is considered Basic Attack DMG. Can be triggered once every 0.5s.\n\n- When Phoebe is inside the Ring of Mirrors, Basic Attack becomes Basic Attack Chamuel's Star, which performs up to 3 consecutive attacks, dealing Spectro DMG, considered Basic Attack DMG."
+      }
+    },
+    {
+      "id": "phoebe-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Radiant Invocation"
+      },
+      "description": {
+        "en": "When Phoebe's Prayer is full, consume all Prayer to cast one of the following skills:\n\n- Hold Basic Attack to cast Heavy Attack Absolution Litany, dealing Spectro DMG and applying 1 of Spectro Frazzle to the targets hit. Phoebe enters Absolution status, which allows her to deal more DMG.\n\n- Hold Resonance Skill to cast Resonance Skill Utter Confession, dealing Spectro DMG and applying 1 of Spectro Frazzle to the targets hit. Phoebe enters Confession status, which allows her to better exploit Spectro Frazzle.\n\n- Absolution and Confession cannot coexist. Entering into one will end the other.\n\n- When Divine Voice is not exhausted, Phoebe is unable to cast Heavy Attack Absolution Litany and Resonance Skill Utter Confession.\n\n- When Divine Voice is exhausted, Phoebe will not exit the Absolution or Confession status.\n\nHeavy Attack: Starflash\n\nWhen Phoebe has Divine Voice, casting Basic Attack Stage 3 or Dodge Counter replaces the next Heavy Attack with Heavy Attack: Starflash, which deals Spectro DMG at the cost of 30 Divine Voice.\n\n- Absolution Enhancement: Reduce the cost of Divine Voice by 15. When the targets hit have Spectro Frazzle, the skill gains 256% DMG Amplification.\n\n- Confession Enhancement: Apply 5 of Spectro Frazzle to the targets hit.\n\nPrayer \n\nPhoebe can hold up to 120 Prayer.\n\nPhoebe automatically gains 5 Prayer every second.\n\nDivine Voice\n\nPhoebe can hold up to 60 Divine Voice.\n\nCasting Heavy Attack Absolution Litany or Resonance Skill Utter Confession restores 60 Divine Voice."
+      }
+    },
+    {
+      "id": "phoebe-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Dawn of Enlightenment"
+      },
+      "description": {
+        "en": "Phoebe concentrates the light in her hands into the Mirror of Enlightenment and smashes it, dealing Spectro DMG.\n\n- Absolution Enhancement: Increase DMG Multiplier by 255%.\n\n- Confession Enhancement: Apply 8 of Spectro Frazzle to targets hit."
+      }
+    },
+    {
+      "id": "phoebe-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Golden Grace"
+      },
+      "description": {
+        "en": "Knock back nearby targets and deal Spectro DMG."
+      }
+    },
+    {
+      "id": "phoebe-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Presence"
+      }
+    },
+    {
+      "id": "phoebe-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Revelation"
+      }
+    },
+    {
+      "id": "phoebe-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Attentive Heart"
+      }
+    },
+    {
+      "id": "phoebe-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "When in Absolution, Resonance Liberation Dawn of Enlightenment now increases DMG Multiplier by 480% instead of 255%. \n\nWhen in Confession, Resonance Liberation Dawn of Enlightenment increases DMG Multiplier by 90% and applies Spectro Frazzle to the targets with the maximum stack the targets can receive."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "When in Absolution, DMG dealt by Outro Skills to targets with Spectro Frazzle is Amplified by 120%.\n\nWhen in Confession, Silent Prayer grants 120% more DMG Amplification for Spectro Frazzle."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "When in Absolution, the DMG Multiplier of Heavy Attack Starflash is increased by 91%.\n\nWhen in Confession, the DMG Multiplier of Heavy Attack Starflash is increased by 249%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "When Basic Attack, Basic Attack Chamuel's Star, Dodge Counter, or Chamuel‘s Star: Dodge Counter hits, the target's Spectro RES is reduced by 10% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Casting Intro Skill Golden Grace increases Phoebe's Spectro DMG Bonus by 12% for 15s."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Targets entering the Ring of Mirrors are stagnated for an additional 2s. The stagnation effect affects all targets entering the Ring of Mirrors and can be applied to 12 targets max for each Ring of Mirrors. Each target will only be affected by this effect once.\n\nWhen in Absolution or Confession, summoning a Ring of Mirrors with Resonance Skill increases Phoebe's ATK by 10% for 20s, and triggers an extra Heavy Attack Starflash at the Ring of Mirrors' location. This Heavy Attack Starflash does not consume Divine Voice and is not considered as casting a Heavy Attack."
+      }
+    }
+  ],
+  "introduced_in": "2.1",
+  "combat_combo": {
+    "en": "Basic Combo：\nSupport Combo：Hold - Resonance Skill → Basic Attack*3 → Heavy Attack → Basic Attack*3 → Heavy Attack → Resonance Liberation → Echo Skill → Outro Skill\nDPS Combo：Hold - Basic Attack → Basic Attack*3 → Heavy Attack → Basic Attack*3 → Heavy Attack → Basic Attack*3 → Heavy Attack → Basic Attack*3 → Heavy Attack → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

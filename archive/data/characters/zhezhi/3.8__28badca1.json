@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "zhezhi",
+  "entity_type": "character",
+  "names": {
+    "en": "Zhezhi"
+  },
+  "summary": {
+    "en": "Zhezhi is a 5-star Glacio Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1105 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1105",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1105 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1105",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Zhezhi — Version 1.2",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.2."
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/c8f2296790674a0b95dd8b328a10f448.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/c8f2296790674a0b95dd8b328a10f448.png"
+  },
+  "skills": [
+    {
+      "id": "zhezhi-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Dimming Brush"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 3 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\n\nConsume STA to perform an attack, dealing Glacio DMG.\n\nHeavy Attack does not reset the Basic Attack cycle.\n\nMid-air Attack\n\nConsume STA to perform up to 2 consecutive attacks while in mid-air, dealing Glacio DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "zhezhi-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Manifestation"
+      },
+      "description": {
+        "en": "Deal Glacio DMG. If Afflatus is no less than 60, consume 60 Afflatus to summon Phantasmic Imprint - Left and Phantasmic Imprint - Right.\n\n-Press the button on the ground to summon the Phantasmic Imprints on the ground.\n\n-Hold the button on the ground or press the button in mid-air to summon the Phantasmic Imprints in mid-air."
+      }
+    },
+    {
+      "id": "zhezhi-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Ink and Wash"
+      },
+      "description": {
+        "en": "Phantasmic Imprint\n\nZhezhi may summon Phantasmic Imprints at the cost of Afflatus when casting Resonance Skill Manifestation or Heavy Attack Conjuration.\n\nUp to 1 of each of Phantasmic Imprint - Left, Phantasmic Imprint - Middle, and Phantasmic Imprint - Right can exist at the same time, each lasting for 15s.\n\nHeavy Attack - Conjuration\n\nThe 5 moves below consume STA to perform Conjuration to attack the target, dealing Glacio DMG.\n\n-Hold the Normal Attack button shortly after Basic Attack Stage 3.\n\n-Press the Normal Attack button shortly after casting Resonance Skill Manifestation.\n\n-Hold the Normal Attack button shortly after casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith.\n\n-Hold the Normal Attack button while in mid-air.\n\n-Hold the Normal Attack button after a successful Dodge.\n\nIf Zhezhi has at least 30 Afflatus when performing any of these, consume 30 Afflatus to summon a Phantasmic Imprint - Middle.\n\nResonance Skill - Stroke of Genius\n\nWhen a Phatasmic Imprint is nearby, the Resonance Skill is replaced with Stroke of Genius, which can be cast while in mid-air. When it is cast, Zhezhi will:\n\n-Move to the location of the Phatasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing Glacio DMG, considered as Basic Attack DMG. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.\n\n-Gain 1 stack of Painter's Delight, lasting for 8s and stacking up to 2 times.\n\nResonance Skill - Creation's Zenith\n\nWhen a Phantasmic Imprint is nearby and there are 2 stacks of Painter's Delight, Stroke of Genius is replaced with Creation's Zenith, which can be cast while in mid-air. When it is cast, Zhezhi will:\n\n-Lose all stacks of Painter's Delight\n\n-Move to the location of the Phantasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing greater Glacio DMG, considered as Basic Attack DMG, additionally increasing the Basic Attack DMG Bonus by 18% for 27s. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.\n\nAfflatus\n\nZhezhi can hold up to 90 Afflatus.\n\nNormal Attacks grant Afflatus on hit.\n\nCasting Intro Skill grants Afflatus."
+      }
+    },
+    {
+      "id": "zhezhi-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Living Canvas"
+      },
+      "description": {
+        "en": "Summon Inklit Spirits for assistance.\n\nCan be cast in mid-air.\n\nInklit Spirit\n\nWhen the active Resonator deals DMG, an Inklit Spirit will be summoned to perform a Coordinated Attack, dealing Glacio DMG, considered as Basic Attack DMG.\n\n-For 3s after dealing DMG, 1 Inklit Spirit is summoned per second. This effect can trigger once per second. Damage dealt by an Inklit Spirit does not trigger this effect.\n\n-Up to 1 Inklit Spirit can be summoned every second, and up to 21 in total.\n\n-This effect lasts for 30s, or until max Inklit Spirits are summoned."
+      }
+    },
+    {
+      "id": "zhezhi-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Radiant Ruin"
+      },
+      "description": {
+        "en": "Attack the target, dealing Glacio DMG."
+      }
+    },
+    {
+      "id": "zhezhi-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Calligrapher's Touch"
+      }
+    },
+    {
+      "id": "zhezhi-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Flourish"
+      }
+    },
+    {
+      "id": "zhezhi-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Carve and Draw"
+      }
+    },
+    {
+      "id": "zhezhi-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Casting Resonance Skill Creation's Zenith restores 15 Resonance Energy and increases Crit. Rate by 10% for 27s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Max Inklit Spirits summoned by Resonance Liberation Living Canvas increases by 6."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Casting Resonance Skill Manifestation, Resonance Skill Stroke of Genius, or Resonance Skill Creation's Zenith increases ATK by 15% for 27s, stacking up to 3 time(s)."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Resonance Liberation Living Canvas increases ATK of Resonators on the team 20% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "For every 3 Inklit Spirits summoned by Resonance Liberation Living Canvas, 1 extra Inklit Spirit is summoned to perform a Coordinated Attack, dealing DMG equal to 140% of Inklit Spirit's DMG, considered as Basic Attack DMG. This damage dealt will not further summon Inklit Spirit."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith summons an extra Ivory Herald to deal DMG equal to 120% of Resonance Skill Stroke of Genius's DMG, considered as Basic Attack DMG."
+      }
+    }
+  ],
+  "introduced_in": "1.2",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack*4 → Resonance Skill → Basic Attack → Resonance Skill*3 → Resonance Liberation → Echo Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

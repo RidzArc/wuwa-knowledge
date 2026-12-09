@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "denia",
+  "entity_type": "character",
+  "names": {
+    "en": "Denia"
+  },
+  "summary": {
+    "en": "Denia is a 5-star Fusion Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1211 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1211",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1211 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1211",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Denia — Version 3.3",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.3."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/7cd3a060b03a576b87151cadde4434f5.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/7cd3a060b03a576b87151cadde4434f5.png"
+  },
+  "skills": [
+    {
+      "id": "denia-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Dreamweaver's Banquet"
+      },
+      "description": {
+        "en": "Basic Attack - Stagecraft Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack - Breakdown Form\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nHeavy Attack - Stagecraft Form\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Breakdown Form\nConsume STA to pull in nearby targets, dealing Fusion DMG.\n\nMid-air Attack - Stagecraft Form\nConsume STA to perform Mid-air Plunging Attack, dealing Fusion DMG. \n\nMid-air Attack - Breakdown Form\nConsume STA to perform up to 4 consecutive attacks in mid-air, dealing Fusion DMG. \n\nMid-air Heavy Attack - Breakdown Form\nHold Normal Attack in the air to perform Mid-air Plunging Attack at the cost of STA, dealing Fusion DMG.\n\nDodge Counter - Stagecraft Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nNormal Attack shortly after casting this skill to perform Basic Attack - Stagecraft Form Stage 4.\n\nDodge Counter - Breakdown Form\nNormal Attack shortly after a successful Dodge to attack the target, dealing Fusion DMG.\nCan be cast in mid-air.\nNormal Attack shortly after casting this skill to perform Basic Attack - Breakdown Form Stage 4 or Mid-air Attack - Breakdown Form Stage 4."
+      }
+    },
+    {
+      "id": "denia-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Dummy Honey"
+      },
+      "description": {
+        "en": "Phantom Bubble - Stagecraft Form\nPull in nearby targets, dealing Fusion DMG.\n\nBeckon - Breakdown Form\nPull in nearby targets, dealing Fusion DMG.\nThis skill shares a Cooldown with Banish - Breakdown Form.\nCan be cast in mid-air.\n\nBanish - Breakdown Form\nWhile holding a Dark Core, replace Beckon - Breakdown Form with Banish - Breakdown Form.\nCast Banish - Breakdown Form Stage 1 to pull in nearby targets, dealing Fusion DMG. Normal Attack or Resonance Skill shortly after to cast Banish - Breakdown Form Stage 2.\nBanish - Breakdown Form Stage 2 consumes all Dark Core, dealing Fusion DMG. For each Dark Core consumed, the DMG Multiplier of the attack is increased by 150%.\nThe skill deals Resonance Liberation DMG.\nThis skill shares a Cooldown with Beckon - Breakdown Form.\nCan be cast in mid-air."
+      }
+    },
+    {
+      "id": "denia-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "\"Flawless\""
+      },
+      "description": {
+        "en": "Erosion Field\nAfter casting Resonance Liberation Final Act - Breakdown Form, generate an Erosion Field, lasting for 30s. Only one Erosion Field generated by your own Resonator can exist at a time.\nErosion Field pulls in nearby targets once every 4s, dealing Fusion DMG, considered Resonance Liberation DMG.\n\nVoid Particle\nWhen in the Breakdown Form while holding Void Particle, Normal Attack consumes Void Particle on hit and grants the following effects:\n- The skill DMG is considered Resonance Liberation DMG and the DMG Multiplier is increased by 50%.\n- Conformal Charge regenerates 100% faster.\n\nResonance Mode - Fusion Burst\nWhile in Resonance Mode - Fusion Burst, Denia gains the following effects:\n- Each time when the following skills deal damage, inflict 2 of Fusion Burst on the target. The same skill can only trigger this effect once every 2s against the same target.\nIntro Skill It's Been A While!, Intro Skill Knock Knock, Resonance Liberation Final Act - Stagecraft Form, Resonance Liberation Final Act - Breakdown Form, and Erosion Field.\n- Each time when the following skills deal damage, inflict Fusion Burst on the target. The same skill can only trigger this effect once every 2s against the same target.\nBasic Attack - Stagecraft Form Stage 3, Basic Attack - Stagecraft Form Stage 4, Basic Attack - Breakdown Form Stage 3, Basic Attack - Breakdown Form Stage 4, Mid-air Attack - Breakdown Form Stage 3, and Mid-air Attack - Breakdown Form Stage 4.\n- When Denia is in the team, if an enemy falls to Fusion Burst DMG, it counts as caused by the nearest active Resonator. \n\nResonance Mode - Tune Strain\nWhile in Resonance Mode - Tune Strain, Denia gains the following effects:\n- Each time when the following skills deal damage, inflict Tune Strain - Shifting on the target and reset the duration of Tune Strain - Interfered on the target. The same skill can only trigger this effect once every 2s against the same target.\nIntro Skill It's Been A While!, Intro Skill Knock Knock, Resonance Liberation Final Act - Stagecraft Form, Resonance Liberation Final Act - Breakdown Form, Erosion Field, Basic Attack - Stagecraft Form Stage 3, Basic Attack - Stagecraft Form Stage 4, Basic Attack - Breakdown Form Stage 3, Basic Attack - Breakdown Form Stage 4, Mid-air Attack - Breakdown Form Stage 3 and Mid-air Attack - Breakdown Form Stage 4.\n- When Resonators in the team inflict Tune Strain - Shifting on the target, this target's Off-Tune Level is increased by 50% of the max. This effect can only be triggered on the same target once every 300s. \n\nDark Core\n- Denia can hold up to 3 Dark Core.\n- While in the Entropy Shift states, Denia obtains 1 Dark Core every 12s.\nDenia obtains 1 Dark Core upon casting Intro Skill It's Been A While! and Intro Skill Knock Knock.\n\nVoid Particle\n- Denia can hold up to 100 of Void Particle.\n- While in Stagecraft Form, dealing damage through Normal Attack grants Void Particle.\n- Casting Intro Skill It's Been A While!, Intro Skill Knock Knock or Resonance Skill Phantom Bubble - Stagecraft Form grants 25 of Void Particle.\n\nConformal Charge\n- Denia can hold up to 100 points of Conformal Charge.\n- While in Breakdown Form, dealing damage through Normal Attack or Resonance Skill Beckon - Breakdown Form grants Conformal Charge.\n- Casting Resonance Skill Banish - Breakdown Form Stage 2 grants 40 of Conformal Charge."
+      }
+    },
+    {
+      "id": "denia-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Final Act"
+      },
+      "description": {
+        "en": "Final Act - Stagecraft Form\nDeal Fusion DMG.\nAfter performing this skill, obtain Entropy Shift: Breakdown Form for 12s, then switch to Breakdown Form.\n\nFinal Act - Breakdown Form\nWhen Conformal Charge is full, consume all Conformal Charge and Void Particle to perform this skill.\nDeal Fusion DMG. \nAfter casting this skill, obtain Entropy Shift: Stagecraft Form, which lasts for 30s, and then switch to Stagecraft Form.\nCan be performed in mid-air.\n\nEntropy Shift: Breakdown Form\nIncreases ATK by 30%.\nObtaining this effect removes the Entropy Shift: Stagecraft Form effect.\n\nEntropy Shift: Stagecraft Form\nGrants 1 point of Void Particle per second.\nObtaining this effect removes the Entropy Shift: Breakdown Form effect."
+      }
+    },
+    {
+      "id": "denia-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Formal Greetings"
+      },
+      "description": {
+        "en": "It's Been A While!\nAvailable in Stagecraft Form, dealing Fusion DMG.\nNormal Attack after casting this skill to cast Basic Attack - Stagecraft Form Stage 4.\n\nKnock Knock\nAvailable in Breakdown Form, dealing Fusion DMG.\nCasting this skill grants Entropy Shift: Breakdown Form for 12s."
+      }
+    },
+    {
+      "id": "denia-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Vestiges of Falsehood"
+      }
+    },
+    {
+      "id": "denia-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Etched Colors"
+      }
+    },
+    {
+      "id": "denia-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Unfinished Lies"
+      }
+    },
+    {
+      "id": "denia-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Shattered Hours"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Crit. DMG is increased by 30%.\n\nWhen performing Resonance Skill Phantom Bubble - Stagecraft Form, or Resonance Skill Banish - Breakdown Form, Basic Attack - Breakdown Form Stage 3, Basic Attack - Breakdown Form Stage 4, Mid-air Attack - Breakdown Form Stage 3, and Mid-air Attack - Breakdown Form Stage 4, Denia becomes immune to interruption.\n\nWhen Denia enters combat in Stagecraft Form, she obtains the Entropy Shift: Stagecraft Form effect for 30s.\nWhen Denia enters combat in Breakdown Form, she obtains the Entropy Shift: Breakdown Form effect for 12s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "When Denia is in Resonance Mode - Fusion Burst, after a Resonator in the team inflicts Fusion Burst on the target, they gain 50% Fusion DMG Bonus for 15s. After Fusion Burst is triggered on enemies near the active Resonator in the team, Denia gains 1 of Degenerate Voidmatter for 15s, up to 10 stacks. Each stack of Degenerate Voidmatter causes Denia to ignore 1% of the target's Fusion RES.\nThis effect ends when Denia switches modes.\n\nWhen Denia is in Resonance Mode - Tune Strain, her Forte Circuit effect is enhanced: After a Resonator in the team inflicts Tune Strain - Shifting on the target, their Tune Break Boost is increased by 20 for 15s, and the target's Off-Tune Level is increased by 100% of the max. This effect can only be triggered once per 300s on the same target.\nThis effect ends when Denia switches forms.\n\nThe DMG Multiplier of Resonance Skill Banish - Breakdown Form is increased by 40%."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Resonance Liberation Final Act - Breakdown Form is increased by 80%.\n\nDenia now holds up to 5 Dark Core. While in Entropy Shift, the shortest interval at which she can obtain Dark Core is reduced to 6s.\nThe Entropy Shift: Stagecraft Form effect is enhanced and now grants 4 points of Void Particle per second.\nThe Entropy Shift: Breakdown Form effect is enhanced: Casting Resonance Liberation Final Act - Breakdown Form additionally restores 30 points of Concerto Energy.\n\nDenia's Inherent Skill Vestiges of Falsehood is enhanced:\nUpon entering combat, Dark Core and Void Particle are restored to the max. This effect can be triggered once every 12s. \n\nWhen the number of Dark Core reaches the limit, casting Basic Attack - Stagecraft Form Stage 4 or Resonance Skill Phantom Bubble - Stagecraft Form consumes all Dark Core and increases the DMG Multiplier of this skill by 1200%. The DMG dealt is considered Resonance Liberation DMG."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The attack interval of Erosion Field is reduced to 3s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG of Resonance Liberation Final Act - Stagecraft Form is increased by 100%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "While in Entropy Shift states, gain 60% ATK increase and 60% Fusion DMG Bonus.\n\nWhile Denia is in Resonance Mode - Fusion Burst, after Erosion Field deals damage, trigger Fusion Burst on the target based on its max limit. The Fusion Burst DMG triggered gains a 200% DMG Multiplier increase against the main target and does not remove the Fusion Burst stacks on the targets hit. The effect can be triggered on the same target up to 1 . When the target is damaged by Resonance Liberation Final Act: Breakdown Form, the effect's trigger count is reset. The trigger count can be reset for the same target once every 2s.\n\nWhile Denia is in Resonance Mode - Tune Strain, when Resonators in the team deal Tune Break DMG to Mistuned enemies in Tune Strain - Shifting, they additionally inflict 1 of Tune Strain - Interfered on the target. This effect can only be triggered on the same target once every 3s."
+      }
+    }
+  ],
+  "introduced_in": "3.3",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill→Basic Attack*1→Resonance Skill→Resonance Liberation→Basic Attack*4→Resonance Skill*2→Resonance Liberation→Echo Skill→Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

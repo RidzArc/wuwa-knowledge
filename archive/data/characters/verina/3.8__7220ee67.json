@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "verina",
+  "entity_type": "character",
+  "names": {
+    "en": "Verina"
+  },
+  "summary": {
+    "en": "Verina is a 5-star Spectro Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1503 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1503",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1503 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1503",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Verina — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/deb60fc64c2de8328301b889518f593f.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/deb60fc64c2de8328301b889518f593f.png"
+  },
+  "skills": [
+    {
+      "id": "verina-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Cultivation"
+      },
+      "description": {
+        "en": "Basic Attack\n\nVerina performs up to 5 consecutive attacks with vines, dealing Spectro DMG.\n\nHeavy Attack\n\nVerina consumes STA to charge forward, dealing Spectro DMG.\n\nMid-air Attack\n\nVerina consumes STA to perform up to 3 consecutive attacks in mid-air, dealing Spectro DMG.\n\nMid-air Heavy Attack\n\nHold Basic Attack to consume STA and perform a mid-air Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "verina-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Botany Experiment"
+      },
+      "description": {
+        "en": "Verina converges an energy field in front to grow foliage, dealing Spectro DMG within the range."
+      }
+    },
+    {
+      "id": "verina-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Starflower Blooms"
+      },
+      "description": {
+        "en": "Heavy Attack: Starflower Blooms\n\nWhen casting Heavy Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nHeavy Attack: Starflower Blooms deals Spectro DMG, considered as Heavy Attack DMG.\n\nMid-air Attack: Starflower Blooms\n\nWhen casting Mid-air Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\n\nMid-air Attack: Starflower Blooms deals Spectro DMG, considered as Basic Attack DMG.\n\nVerina can cast Mid-air Attack: Starflower Blooms by using Basic Attack after casting Heavy Attack: Starflower Blooms.\n\nPhotosynthesis Energy\n\nVerina can hold up to 4 \"Photosynthesis Energy\".\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Basic Attack 5 on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Resonance Skill Botany Experiment on hit.\n\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Intro Skill Verdant Growth on hit."
+      }
+    },
+    {
+      "id": "verina-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Arboreal Flourish"
+      },
+      "description": {
+        "en": "Verina nourishes nearby foliage at rapid speed, dealing Spectro DMG while healing all Characters on teams nearby. A Photosynthesis Mark is applied to the target on hit.\n\nPhotosynthesis Mark\n\nWhenever a Character on a team nearby performs an attack on targets with a Photosynthesis Mark, Verina performs a Coordinated Attack, dealing Spectro DMG while healing the active Character dealing damage on a team nearby, triggered 1 time per second."
+      }
+    },
+    {
+      "id": "verina-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Verdant Growth"
+      },
+      "description": {
+        "en": "Verina attacks the target, dealing Spectro DMG."
+      }
+    },
+    {
+      "id": "verina-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Gift of Nature"
+      }
+    },
+    {
+      "id": "verina-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Grace of Life"
+      }
+    },
+    {
+      "id": "verina-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Blossom"
+      }
+    },
+    {
+      "id": "verina-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 11800,
+    "atk": 320,
+    "def": 1250
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Outro Skill Blossom grants the next character a continuous Healing effect, recovering HP by 20% of Verina's ATK every 5s for 30s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Resonance Skill Botany Experiment additionally grants 1 [Photosynthetic Energy] and 10 Concerto Energy."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Healing of Resonance Liberation's Photosynthesis Mark is increased by 12%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Heavy Attack Starflower Blooms, Mid-Air Attack Starflower Blooms, Resonance Liberation Arboreal Flourish and Outro Skill Blossom increases the Spectro DMG Bonus of all team members by 15% for 24s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "When Verina heals a team member with HP less than 50%, her Healing is increased by 20%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Heavy Attack Starflower Blooms and Mid-air Attack Starflower Blooms deal 20% more DMG. They will trigger Coordinated Attack 1 time and heal all characters nearby. The damage of this Coordinated Attack and the Healing are equal to those of the Resonance Liberation's Photosynthesis Mark."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Attack*5 → Resonance Skill → Jump → Basic Attack *3 → Echo Skill → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

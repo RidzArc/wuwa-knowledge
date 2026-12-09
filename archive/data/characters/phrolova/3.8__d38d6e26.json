@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "phrolova",
+  "entity_type": "character",
+  "names": {
+    "en": "Phrolova"
+  },
+  "summary": {
+    "en": "Phrolova is a 5-star Havoc Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1608 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1608",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1608 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1608",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Phrolova — Version 2.5",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/246a6e7486ae99e97fb5f9f1e28bf5c2.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/246a6e7486ae99e97fb5f9f1e28bf5c2.png"
+  },
+  "skills": [
+    {
+      "id": "phrolova-skill-2",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Movement of Life and Death"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Havoc DMG.\nWhen performing Basic Attack Stage 3, enter \"Reincarnate\" state.\n\nHeavy Attack\nConsume STA to attack the target, dealing Havoc DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nScarlet Coda\nPhrolova enters the Compose state every 25s.\nWhen the following 3 conditions are met, Heavy Attack is replaced with Scarlet Coda.\n- Has 6 \"Volatile Note\"Volatile Notes.\n- In the Compose state.\n- Not in the \"Resolving Chord\" state.\n\nScarlet Coda: Consume STA to deal Havoc DMG, Stagnating and pulling in nearby targets. This instance of damage is considered Resonance Skill DMG.\nEach stack of \"Aftersound\" additionally increases the DMG Multiplier of this instance of damage.\nCasting this skill is considered as casting Echo Skill.\nCasting this skill sends Compose state into cooldown and activates the Resolving Chord state.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\nNormal Attack after a successful Dodge to attack the target, dealing Havoc DMG.\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 3."
+      }
+    },
+    {
+      "id": "phrolova-skill-5",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Whispers in a Fleeting Dream"
+      },
+      "description": {
+        "en": "Attack the target and deal Havoc DMG.\n\nCasting this skill sends Phrolova into \"Reincarnate\"."
+      }
+    },
+    {
+      "id": "phrolova-skill-3",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Rhapsody of a New World"
+      },
+      "description": {
+        "en": "Basic Attack - Movement of Fate and Finality\n\nWhen in Reincarnate, Normal Attack on the ground to cast Movement of Fate and Finality, which Stagnates the target, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.\n\nResonance Skill - Murmurs in a Haunting Dream\n\nWhen in Reincarnate, Resonance Skill on the ground to cast Murmurs in a Haunting Dream, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.\n\nAftersound\n\nPhrolova can hold up to 24 stacks of Aftersound.\n\nWhen Phrolova is not the active Resonator, casting Enhanced Attack - Hecate: Strings, Enhanced Attack - Hecate: Winds, and Enhanced Attack - Hecate: Cadenza grants 1 of Aftersound.\n\nWhen Phrolova is out of combat, all stacks of Aftersound are removed every 30s.\n\nVolatile Note\n\nPhrolova can hold up to 6 Volatile Notes. When Volatile Notes reach the max number, gaining new Volatile Notes moves all Volatile Notes one slot to the left, and the leftmost Volatile Note - Strings or Volatile Note - Winds will be removed.\n\nHitting a target with Basic Attack Stage 3 or Movement of Fate and Finality grants 1 Volatile Note - Strings.\n\nHitting a target with Resonance Skill Whispers in a Fleeting Dream or Resonance Skill Murmurs in a Haunting Dream grants 1 Volatile Note - Winds.\n\nWhen Inherent Skill - Accidental is activated, casting Suite of Quietus, Suite of Immortality, or Echo Skill grants 1 Volatile Note - Cadenza.\n\nPhrolova cannot obtain Volatile Notes during Resolving Chord."
+      }
+    },
+    {
+      "id": "phrolova-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Waltz of Forsaken Depths"
+      },
+      "description": {
+        "en": "Waltz of Forsaken Depths\n\nPhrolova's max Resonance Energy is 0. Waltz of Forsaken Depths does not consume Resonance Energy.\n\nWhen in the \"Resolving Chord\" state, Waltz of Forsaken Depths becomes available.\n\nCasting this skill ends the Resolving Chord state, and Phrolova enters the Maestro state for 24s.\n\nMaestro\n\nGain 120% ATK increase.\n\nPhrolova floats in the air and commands Hecate to fight. Hecate will share Phrolova's stats and statuses, and damage dealt by Hecate will be considered coming from Phrolova. Hecate's attacks will not remove the target's Hazy Dream state.\n\nDuring this period, Phrolova plays the \"Volatile Note\"Volatile Notes in turn. Each Volatile Note holds for 4s.\n\nIf Phrolova is the active Resonator on the field, she can give the following cues to Hecate. Any damage taken by Hecate in this state affects Phrolova as well.\n\n- Cue - Basic Attack: Normal Attack to command Hecate to cast Basic Attack - Hecate. When Phrolova is the active Resonator on the field, for every 2 times Hecate casts Basic Attack - Hecate, the next Basic Attack - Hecate is replaced with Enhanced Attack - Hecate.\n\n- Cue - Dodge: Dodge to command Hecate to dodge an attack. Hecate takes no damage from a hit successfully Dodged.\n\n- Cue - Reset: Jump to reset Hecate's position.\n\n- Cue - Curtain Call: Resonance Liberation to command Hecate to cast Curtain Call and end the Maestro state.\n\nWhen Phrolova is not the active Resonator, Hecate takes no damage and automatically casts Basic Attack - Hecate to attack the target. When Resonators in the team cast Echo Skill, Hecate casts Enhanced Attack - Hecate to attack the target. This effect can be triggered up to 10 times in total during Phrolova's Maestro state. Echoes of the same name can trigger this effect 1 .\n\nSwitching back to Phrolova ends Maestro state.\n\nEnding Maestro state removes all Volatile Notes.\n\nBasic Attack - Hecate\n\nPerform up to 2 consecutive attacks, dealing Havoc DMG (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Strings\n\nWhen Phrolova plays Volatile Note - Strings, Hecate casts Enhanced Attack - Hecate: Strings when casting Enhanced Attack - Hecate, dealing Havoc DMG and Stagnating the targets (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Winds\n\nWhen Phrolova plays Volatile Note - Winds, Hecate casts Enhanced Attack - Hecate: Winds when casting Enhanced Attack - Hecate, dealing Havoc DMG, pulling the targets in (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Cadenza\n\nWhen Phrolova plays Volatile Note - Cadenza, Hecate casts Enhanced Attack - Hecate: Cadenza when casting Enhanced Attack - Hecate, dealing Havoc DMG, Stagnating and pulling the targets in (considered Echo Skill DMG).\n\nCurtain Call\n\nCurtain Call can be cast via the following 5 ways, Stagnating the targets and dealing Havoc DMG.\n\n- When Phrolova is the active Resonator on the field, end the Maestro state.\n\n- When Phrolova is in the Maestro state, switch to Phrolova without casting Intro Skill.\n\n- When Phrolova is not the active Resonator and the Maestro state ends, switch to Phrolova without casting Intro Skill.\n\n- When Phrolova is in the Maestro state, Resonance Liberation.\n\n- When Phrolova is in the Resolving Chord state, hold Resonance Liberation.\n\nWhen in Resolving Chord state, casting Curtain Call removes all Volatile Notes and ends the Resolving Chord state."
+      }
+    },
+    {
+      "id": "phrolova-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Suite of Quietus"
+      },
+      "description": {
+        "en": "Suite of Quietus\n\nAttack the target, dealing Havoc DMG.\n\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 3.\n\nSuite of Immortality\n\nWhen in the \"Maestro\" state, the next Suite of Quietus is replaced with Suite of Immortality. This replacement is cancelled if Curtain Call is cast while in this state. Suite of Immortality deals Havoc DMG (considered Resonance Skill DMG) and Stagnates the target.\n\nNormal Attack shortly after casting this skill to cast Basic Attack Stage 3."
+      }
+    },
+    {
+      "id": "phrolova-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Accidental"
+      }
+    },
+    {
+      "id": "phrolova-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Octet"
+      }
+    },
+    {
+      "id": "phrolova-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Unfinished Piece"
+      }
+    },
+    {
+      "id": "phrolova-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "The DMG Multiplier of Movement of Fate and Finality is increased by 80%.\nThe DMG Multiplier of Murmurs in a Haunting Dream is increased by 80%.\nIf Phrolova has less than 2 \"Volatile Note\"Volatile Notes when she is not in the \"Maestro\" state and stays out of combat for 4s, she gains Volatile Note - Cadenza until she has at least 2 Volatile Notes."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "The DMG Multiplier of Scarlet Coda is increased by 75%. \"Aftersound\" now additionally increases the DMG Multiplier of Scarlet Coda by 75%.\n\nCasting Scarlet Coda grants 14 of Aftersound."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Echo Skill DMG is Amplified by 80%.\n\nCasting Scarlet Coda will convert all \"Volatile Note\"Volatile Notes to Volatile Notes - Cadenza in turn. Targets hit by Enhanced Attack - Hecate: Cadenza will have their ATK reduced by 20% for 15s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Casting Echo Skill grants 20% Attribute DMG Bonus for all Resonators in the team for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Upon entering the \"Maestro\"Maestro state, generate a field to Stagnate the nearby targets, which lasts for 4s. Leaving the Maestro state or switching to other Resonators removes the Stagnation effect early.\n\nDamage taken during the Maestro state is reduced by 30%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The DMG Multiplier of Enhanced Attack - Hecate is increased by 24%. \n\n\n\nDuring Movement of Fate and Finality and Murmurs in a Haunting Dream, command Hecate to cast 1 Apparition of Beyond - Hecate, dealing Havoc DMG equal to 216.42% of Phrolova's ATK (considered Echo Skill DMG) and granting 8 of Aftersound on hit.\n\n\n\nIf Phrolova is not the active Resonator during the \"Maestro\"Maestro state, targets take 40% more DMG from Hecate and Phrolova. If Phrolova is the active Resonator during the \"Maestro\"Maestro state, gain 60% Havoc DMG Bonus."
+      }
+    }
+  ],
+  "introduced_in": "2.5",
+  "combat_combo": {
+    "en": "Basic Combo：Resonance Skill*2 → Basic Attack*3 → Enhanced Basic Attack → Basic Attack*3 → Enhanced Basic Attack → Echo Skill → Heavy Attack → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

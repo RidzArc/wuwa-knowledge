@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "lupa",
+  "entity_type": "character",
+  "names": {
+    "en": "Lupa"
+  },
+  "summary": {
+    "en": "Lupa is a 5-star Fusion Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1207 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-08",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1207",
+      "retrieved_at": "2026-12-08",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1207 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1207",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Lupa — Version 2.4",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.4."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/fe170cf89d5648970e857b721bb117f8.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/fe170cf89d5648970e857b721bb117f8.png"
+  },
+  "skills": [
+    {
+      "id": "lupa-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Flaming Star"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\n- After Basic Attack Stage 3, Normal Attack in the right time to cast Mid-air Attack Stage 1.\n\n- After Dodge Counter, Basic Attack Starfall, Resonance Skill Shewolf's Hunt, or Resonance Skill Feral Fang, Normal Attack in time to cast Basic Attack Stage 2.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Wolf's Gnawing\n\nWhen \"Wolflame\" reaches 50 points, Heavy Attack will be replaced by Wolf's Gnawing, consuming STA to attack the target and dealing Fusion DMG.\n\n- This attack does not restore \"Wolflame\". Consume 50 points of \"Wolflame\" to perform this attack and gain 1 of \"Wolfaith\".\n\nHeavy Attack - Wolf's Claw\n\nWhen \"Wolflame\" reaches 50 points and \"Wolfaith\" reaches 1 point, Heavy Attack will be replaced by Wolf's Claw, consuming STA to attack the target and dealing Fusion DMG.\n\n- If \"Wolflame\" reaches 50 points and \"Wolfaith\" reaches 1 point after performing Mid-air Attack - Firestrike or Heavy Attack - Wolf's Gnawing, Normal Attack in time to perform Heavy Attack - Wolf's Claw.\n\n- This attack does not restore \"Wolflame\". Consume 50 points of \"Wolflame\" to perform this attack and gain 1 of \"Wolfaith\".\n\nMid-air Attack \n\nConsume STA to perform up to 3 attacks in mid-air, dealing Fusion DMG. The Mid-air Attack cycle will not be reset.\n\nMid-air Attack - Firestrike\n\nWhen \"Wolflame\" reaches 50 points, Mid-air Attack Stage 3 will be replaced by Mid-air Attack - Firestrike, consuming STA to attack the target and dealing Fusion DMG (considered Heavy Attack DMG).\n\n- This attack does not restore \"Wolflame\". Consume 50 points of \"Wolflame\" to perform this attack and gain 1 of \"Wolfaith\".\n\nPlunging Attack\n\nHold Normal Attack while airborne to perform a Plunging Attack at the cost of STA, dealing Fusion DMG. After performing this attack, Normal Attack in time to perform Basic Attack Starfall.\n\n- If a Dodge is performed while casting Mid-air Attack Stage 3 or Mid-air Attack - Firestrike, Normal Attack to perform Plunging Attack in time at the cost of STA.\n\nBasic Attack - Starfall\n\nAttack the target, dealing Fusion DMG.\n\nDodge Counter\n\nNormal Attack after a successful Dodge to attack the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "lupa-skill-5",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Shewolf's Hunt"
+      },
+      "description": {
+        "en": "Lupa hurls her Wildfire Banner at the target, dealing Fusion DMG and restoring 15 points of \"Wolflame\". Mark the target for 8s. After performing Resonance Skill Shewolf's Hunt, Lupa can perform Feral Fang within a certain period of time.\n\nCan be performed in mid-air close to the ground.\n\n- Hold Resonance Skill to leap into the air, then Normal Attack in time to cast Mid-air Attack Stage 1.\n\nResonance Skill - Feral Fang\n\nLupa locks onto a target, dealing Fusion DMG and restoring 15 points of \"Wolflame\". The DMG Multiplier to marked targets is increased by 50%. Resonance Skill - Feral Fang enters cooldown if not cast in time or when Lupa is switched out.\n\nCan be performed in mid-air close to the ground."
+      }
+    },
+    {
+      "id": "lupa-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Ignis Lupa"
+      },
+      "description": {
+        "en": "Wildfire Banner\n\nLupa's ATK is increased by 12% for 8s when performing the following actions:\n\n- Casting Resonance Skill Feral Fang.\n\n- Casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.\n\n- Casting Resonance Liberation Fire-Kissed Glory.\n\n- Casting Dance With the Wolf and Dance With the Wolf: Climax.\n\nResonance Skill - Dance With the Wolf\n\nWhen \"Wolfaith\" reaches 2 points, Resonance Skill is replaced with Dance With the Wolf. Performing Dance With the Wolf consumes all \"Wolfaith\", dealing Fusion DMG (considered Resonance Liberation DMG).\n\nCan be performed in mid-air close to the ground.\n\nResonance Skill - Dance With the Wolf: Climax\n\nWhen \"Wolfaith\" reaches 2 points in the \"Burning Matchpoint\" state, Resonance Skill is replaced with Dance With the Wolf: Climax. Performing Dance With the Wolf: Climax consumes all \"Wolfaith\", dealing Fusion DMG (considered Resonance Liberation DMG). Burning Matchpoint is removed when the skill ends.\n\nCan be performed in mid-air close to the ground.\n\nResonance Skill - Set the Arena Ablaze\n\nWithin 8s after performing Dance With the Wolf or Dance With the Wolf: Climax, Lupa will remain on the field after switching to another Resonator and back up the active Resonator when they perform Resonance Liberation, dealing Fusion DMG (considered Resonance Skill DMG). This effect can only be triggered once in its duration.\n\nWolflame\n\nLupa can hold up to 100 points of Wolflame.\n\n- Restore Wolflame when Normal Attacks hit the target.\n\n- Restore Wolflame while casting Resonance Skill.\n\n- Restore Wolflame while casting Resonance Liberation.\n\nWolfaith\n\nLupa can hold up to 2 points of Wolfaith.\n\nWolfaith lasts for 10s. The duration is reset when Wolfaith is restored. At the end of its duration, each remaining point of Wolfaith becomes 50 points of Wolflame.\n\n- Restore 1 point of Wolfaith when casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike."
+      }
+    },
+    {
+      "id": "lupa-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Fire-Kissed Glory"
+      },
+      "description": {
+        "en": "Attack the target and deal Fusion DMG. Performing this attack consumes all \"Wolfaith\" and restores 100 points of \"Wolflame\". Use Basic Attack or Resonance Skill in time to cast Resonance Skill Foebreaker.\n\nCan be performed in mid-air close to the ground.\n\nPerforming this skill strengthens all Resonators in the team. Within 35s:\n\n- All Resonators in the team gain Pack Hunt effect.\n\n- If the active Resonator is hit or launched into the air, they immediately recover and are considered to have successfully dodged the attack when they are on the ground. Can be triggered up to 3 times.\n\nPack Hunt\n\nResonators with Pack Hunt gain a 6% ATK increase, and 10% Fusion DMG Bonus when they attack Overlord Class or Calamity Class targets (Both are non-stackable). If there are 3 Fusion Resonators in the team, the Fusion DMG Bonus against Overlord Class or Calamity Class targets additionally increases by 10%. When the active Resonator casts Intro Skill, Pack Hunt is enhanced, granting an additional 6% ATK increase to all Resonators in the team, up to a maximum of 18%.\n\nIf Lupa's Pack Hunt reaches its cap within its duration, she enters Wild Hunt and Intro Skill Nowhere to Run! becomes available. Wild Hunt can be triggered once per Pack Hunt.\n\nResonance Skill - Foebreaker\n\nConsume all \"Wolflame\" to perform Foebreaker, dealing Fusion DMG and entering Burning Matchpoint state. \n\nBurning Matchpoint\n\nNormal Attacks retore 500% more \"Wolflame\" on hit. Cannot perform Resonance Skill Shewolf's Hunt and Resonance Skill Feral Fang in this state."
+      }
+    },
+    {
+      "id": "lupa-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Try Focusing, Eh?"
+      },
+      "description": {
+        "en": "Attack the target, dealing Fusion DMG. Normal Attack following Intro Skill Try Focusing, Eh? to cast Mid-air Attack Stage 3.\n\nNowhere to Run!\n\nWhen Lupa enters the Wild Hunt state, her next Intro Skill is replaced with Nowhere to Run!. Casting Nowhere to Run! removes the \"Pack Hunt\" and \"Glory\" effects on all Resonators in the team, dealing Fusion DMG (considered Resonance Liberation DMG)."
+      }
+    },
+    {
+      "id": "lupa-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Remember My Name"
+      }
+    },
+    {
+      "id": "lupa-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Applause of Victory"
+      }
+    },
+    {
+      "id": "lupa-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Stand by Me, Warrior"
+      }
+    },
+    {
+      "id": "lupa-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Performing Resonance Skill Fire-Kissed Glory recovers 10 Concerto Energy for Lupa and increases Lupa's Crit. Rate by 20% for 10s.\n\nDance With the Wolf - Climax is immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Performing Fire-Kissed Glory, Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike gives 20% Fusion DMG Bonus to all Resonators in the team for 30s, stacking up to 2 times."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multiplier of Intro Skill Nowhere to Run! increases by 100%.\n\n- The 追猎 effect of Resonance Liberation now no longer requires 3 Fusion Resonators.\n\n- The 荣光 effect of Resonance Liberation is now modified as:\n\nCasting Resonance Liberation Fire-Kissed Glory additionally grants 荣光: Resonators in the team ignore 15% Fusion RES of targets for 35s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The DMG Multiplier of Dance With the Wolf - Climax increases by 125%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Performing Intro Skill Try Focusing, Eh? or Nowhere to Run! gives 15% Resonance Liberation DMG Bonus for 10s."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "- The damage dealt by Forte Circuit Dance With the Wolf - Climax, Resonance Liberation Fire-Kissed Glory, and Intro Skill Nowhere to Run! ignores 30% of the target's DEF.\n\n- Resonance Skill Feral Fang restores 100 points of 狼焰 on hit, triggered once per 20s.\n\n- Forte Circuit Dance With the Wolf is replaced with Dance With the Wolf - Climax. Dance With the Wolf - Climax can be performed when Lupa is not in 赛点沸腾 state.\n\n- Casting Intro Skill Nowhere to Run! no longer ends 追猎 and 荣光."
+      }
+    }
+  ],
+  "introduced_in": "2.4",
+  "combat_combo": {
+    "en": "Basic Combo：Resonance Skill*2 → Resonance Liberation → Resonance Skill → Echo Skill → Basic Attack*5 → Resonance Skill → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
