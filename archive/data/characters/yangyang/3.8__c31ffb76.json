@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "yangyang",
+  "entity_type": "character",
+  "names": {
+    "en": "Yangyang"
+  },
+  "summary": {
+    "en": "Yangyang is a 4-star Aero Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-09",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1402 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-09",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1402",
+      "retrieved_at": "2026-12-09",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1402 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1402",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Yangyang — Version 1.0",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.0."
+    }
+  ],
+  "rarity": 4,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "sub-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/87d919a165e38fd43355d8bbec5a3e2e.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/87d919a165e38fd43355d8bbec5a3e2e.png"
+  },
+  "skills": [
+    {
+      "id": "yangyang-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Feather as Blade"
+      },
+      "description": {
+        "en": "Basic Attack\n\nYangyang performs up to 4 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\n\nYangyang consumes STA to lunge forward, dealing Aero DMG.\n\nHeavy Attack: Zephyr Song\n\nUse Basic Attack after Heavy Attack or Dodge Counter to perform Heavy Attack Zephyr Song, dealing Aero DMG.\n\nMid-air Attack\n\nYangyang consumes STA to perform a Plunging Attack from mid-air, dealing Aero DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to thrust forward, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "yangyang-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Zephyr Domain"
+      },
+      "description": {
+        "en": "Yangyang wields her sword to create a whirling vortex of winds that pulls nearby enemies to the center, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "yangyang-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Echoing Feathers"
+      },
+      "description": {
+        "en": "Heavy Attack: Stormy Strike\n\nWhen Yangyang has 3 Melodies, she can cast Stormy Strike after Heavy Attack or Dodge Counter, dealing Aero DMG.\n\nMid-air Attack: Feather Release\n\nWhen Yangyang has 3 Melodies, cast Basic Attack in mid-air to consume all Melodies and perform consecutive strikes, diving from mid-air, dealing Aero DMG. As Yangyang lands, she sheathes her sword with an attack, dealing Aero DMG, considered as Basic Attack DMG.\n\nMelody\n\nYangyang can hold up to 3 Melodies\n\nYangyang obtains 1 Melody with every Basic Attack 4 on hit.\n\nYangyang obtains 1 Melody for every Heavy Attack Zephyr Song on hit.\n\nYangyang obtains 1 Melody for every Resonance Skill Zephyr Domain on hit.\n\nYangyang obtains 1 Melody upon casting Intro Skill Cerulean Song."
+      }
+    },
+    {
+      "id": "yangyang-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Wind Spirals"
+      },
+      "description": {
+        "en": "Yangyang conjures a mighty Cyclone that pulls nearby enemies, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "yangyang-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Cerulean Song"
+      },
+      "description": {
+        "en": "Yangyang sends the target into the air, dealing Aero DMG."
+      }
+    },
+    {
+      "id": "yangyang-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Compassion"
+      }
+    },
+    {
+      "id": "yangyang-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Lazuline Mercy"
+      }
+    },
+    {
+      "id": "yangyang-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Whispering Breeze"
+      }
+    },
+    {
+      "id": "yangyang-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 9500,
+    "atk": 365,
+    "def": 1080
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Intro Skill Cerulean Song increases Yangyang's Aero DMG Bonus by an additional 15% for 8s."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Heavy Attack recovers an additional 10 Resonance Energy for Yangyang when it hits a target, which can be triggered 1 time every 20s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Resonance Skill DMG Bonus is increased by 40%. The Wind Field's pulling effect on surrounding targets is enhanced, and the pulling range is expanded by 33%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Mid-air Attack Feather Release's damage is increased by 95%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Resonance Liberation Wind Spirals's damage is increased by 85%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "After casting Mid-air Attack Feather Release, the ATK of all team members is increased by 20% for 20s."
+      }
+    }
+  ],
+  "introduced_in": "1.0",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Basic Attack → Resonance Skill → Heavy Attack → Enhanced Basic Attack → Resonance Liberation"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
