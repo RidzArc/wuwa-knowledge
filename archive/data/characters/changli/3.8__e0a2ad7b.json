@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "changli",
+  "entity_type": "character",
+  "names": {
+    "en": "Changli"
+  },
+  "summary": {
+    "en": "Changli is a 5-star Fusion Sword Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1205 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-10",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1205",
+      "retrieved_at": "2026-12-10",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1205 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1205",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Changli — Version 1.1",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 1.1."
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/6b08d1da05d2ce8bf65033419bd3ab90.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/6b08d1da05d2ce8bf65033419bd3ab90.png"
+  },
+  "skills": [
+    {
+      "id": "changli-skill-4",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Blazing Enlightment"
+      },
+      "description": {
+        "en": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nAfter releasing Basic Attack 4, enter True Sight, lasting for 12s.\n\nMid-air Attack\n\nConsume Stamina to perform up to 4 consecutive attacks in mid-air, dealing Fusion DMG.\n\nAfter releasing Mid-air Attack 4, enter True Sight, lasting for 12s.\n\nHeavy Attack\n\nHold Basic Attack on the ground to perform an upward strike at the cost of Stamina, dealing Fusion DMG. Use Basic Attack within a certain time to release Mid-Air Attack 3.\n\nMid-air Heavy Attack\n\nShortly after holding Basic Attack in mid-air or using Basic Attack True Sight: Charge, use Basic Attack to perform a plunging attack at the cost of Stamina, dealing Fusion DMG. Use Basic Attack within a certain time to release Basic Attack 3.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG."
+      }
+    },
+    {
+      "id": "changli-skill-2",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Tripartite Flames"
+      },
+      "description": {
+        "en": "True Sight: Capture\n\nAfter releasing Resonance Skill, Changli dashes towards the enemy and enters True Sight, lasting for 12s. In the end, she releases a plunging attack, dealing Fusion DMG.\n\nTrue Sight: Capture has 2 initial charges and holds up to 2 charges at maximum. The number of charges is replenished by 1 every 12s.\n\nCan be cast in mid-air.\n\nBasic Attack: True Sight - Conquest\n\nWhen in True Sight, if Changli uses Ground Basic Attack, she releases True Sight: Conquest, dashing towards the enemy and dealing Fusion DMG, considered as Resonance Skill DMG. After releasing True Sight: Conquest, True Sight ends.\n\nBasic Attack: True Sight - Charge\n\nWhen in True Sight, if Changli jumps or uses Basic Attack in mid-air, she releases True Sight: Charge, dashing towards the enemy and dealing Fusion DMG, considered as Resonance Skill DMG. After releasing True Sight: Charge, True Sight ends."
+      }
+    },
+    {
+      "id": "changli-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Flaming Sacrifice"
+      },
+      "description": {
+        "en": "Heavy Attack: Flaming Sacrifice\n\nWhen releasing Heavy Attack, if Changli carries 4 stacks of Enflamement, she consumes all stacks of Enflamement to cast Flaming Sacrifice, dealing Fusion DMG, considered as Resonance Skill DMG.\n\nWhile casting Flaming Sacrifice, Changli takes 0.4 less DMG.\n\nEnflamement\n\nChangli can hold up to 4 stacks of Enflamement.\n\nChangli obtains 1 stack of Enflamement for every Basic Attack: True Sight - Conquest on hit.\n\nChangli obtains 1 stack of Enflamement for every Basic Attack: True Sight - Charge on hit.\n\nChangli obtains 4 stacks of Enflamement for every Resonance Liberation Radiance of Fealty."
+      }
+    },
+    {
+      "id": "changli-skill-3",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Radiance of Fealty"
+      },
+      "description": {
+        "en": "Deal Fusion DMG to nearby targets, obtaining 4 stacks of Enflamement, and entering Fiery Feather.\n\nCan be cast in mid-air.\n\nFiery Feather\n\nWhen Changli releases Heavy Attack Flaming Sacrifice within 10s, her ATK is increased by 0.25, after which Fiery Feather ends."
+      }
+    },
+    {
+      "id": "changli-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Obedience of Rules"
+      },
+      "description": {
+        "en": "Changli appears in mid-air, attacks the target, and enters True Sight, lasting for 12s."
+      }
+    },
+    {
+      "id": "changli-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Secret Strategist"
+      }
+    },
+    {
+      "id": "changli-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Sweeping Force"
+      }
+    },
+    {
+      "id": "changli-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Strategy of Duality"
+      }
+    },
+    {
+      "id": "changli-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Sword"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonance Skill Tripartite Flames and Heavy Attack Flaming Sacrifice increase Changli's DMG dealt by 10% and resistance to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Enflamement increases Changli's Crit. Rate by 25% for 8s."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Resonance Liberation Radiance of Fealty DMG is increased by 80%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "After Intro Skill is cast, all team members' ATK is increased by 20% for 30s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Heavy Attack Flaming Sacrifice's Multiplier is increased by 50% and its DMG dealt is increased by 50%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "Resonance Skill Tripartite Flames, Heavy Attack Flaming Sacrifice, and Resonance Liberation Radiance of Fealty ignore an additional 40% of the target's DEF when dealing damage."
+      }
+    }
+  ],
+  "introduced_in": "1.1",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Jump → Plunging Attack → Basic Attack*2 → Basic Attack → Resonance Skill → Jump → Resonance Skill → Basic Attack → Heavy Attack → Resonance Liberation → Heavy Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

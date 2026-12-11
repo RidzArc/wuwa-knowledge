@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "chisa",
+  "entity_type": "character",
+  "names": {
+    "en": "Chisa"
+  },
+  "summary": {
+    "en": "Chisa is a 5-star Havoc Broadblade Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1508 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-10",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1508",
+      "retrieved_at": "2026-12-10",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1508 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1508",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Chisa — Version 2.8",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 2.8."
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-dps"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/96574f5d80c21f91c18c0450608530eb/ba81bbe33358b2f73201b58f51df43bb.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/43865e670f6c369a47b31994276a5a4f/ba81bbe33358b2f73201b58f51df43bb.png"
+  },
+  "skills": [
+    {
+      "id": "chisa-skill-3",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Reign of Silence"
+      },
+      "description": {
+        "en": "Basic Attack\nPerform up to 2 consecutive attacks, dealing Havoc DMG.\nNormal Attack shortly after casting Basic Attack Stage 2 to cast Rending Lunge. \n\nRending Lunge\nDeal Havoc DMG.\nNormal Attack shortly after casting this skill on the ground to cast Death Snip.\nUse Normal Attack shortly after casting this skill in mid-air to cast Hanging Finality.\n\nDeath Snip\nOpen the scissors, dealing Havoc DMG. After a while, the scissors snip, dealing Havoc DMG and restoring HP for all nearby Resonators in the team.\nUse Normal Attack during this skill to deal additional Havoc DMG. Use Normal Attack again to immediately snip the target.\nThe skill DMG is considered Resonance Liberation DMG.\nNormal Attack shortly after casting Death Snip to cast Thread Withdrawn.\n\nThread Withdrawn\nDeal Havoc DMG. \nCan trigger successful Dodges within a certain time after being cast.\n\nHeavy Attack\nLeap into the air and consume STA to attack the target, dealing Havoc DMG.\nThis skill cannot be cast while in Chainsaw Mode.\nPerform the following actions within a certain time after casting this skill to cast Hanging Finality:\n- Normal Attack;\n- Cast Lifethread - Glide and Normal Attack before landing.\nHold Normal Attack before landing after casting Heavy Attack to cast Heavy Attack - Severed Facet.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Havoc DMG. \nWhile not in Chainsaw Mode, Normal Attack to cast Basic Attack Stage 2.\n\nHeavy Attack - Severed Facet\nDeal Havoc DMG. \nUse Normal Attack within a certain time after casting Heavy Attack - Severed Facet to cast Hanging Finality.\nIf interrupted, Heavy Attack - Severed Facet can be cast again by holding Normal Attack before landing. This effect can be triggered once only before landing.\n\nHanging Finality\nConsume STA to perform Plunging Attack, dealing Havoc DMG. \nNormal Attack shortly after casting this skill on the ground to cast Death Snip.\n\nDodge Counter\nNormal Attack right after a successful Dodge to attack the target, dealing Havoc DMG.\nNormal Attack shortly after casting this skill to cast Rending Lunge.\n\nDodge Counter - Eye of Unraveling: Retraction\nHold Dodge after a successful Dodge on the ground to cast Dodge Counter - Eye of Unraveling: Retraction to attack and Stagnate the target, dealing Havoc DMG.\n- While not in Chainsaw Mode, after casting this skill, Normal Attack on the ground or use Normal Attack in mid-air to cast Rending Lunge. This effect is removed when Chisa enters Chainsaw Mode.\n- While in Chainsaw Mode, Normal Attack to cast Sawring - Blitz Stage 3."
+      }
+    },
+    {
+      "id": "chisa-skill-4",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Fractured Composition"
+      },
+      "description": {
+        "en": "Eye of Unraveling\nStagnate and deal Havoc DMG.\n- While not in Chainsaw Mode, after casting this skill, Normal Attack on the ground or use Normal Attack in mid-air to cast Rending Lunge. This effect is removed when Chisa enters Chainsaw Mode.\n- While in Chainsaw Mode and on the ground, Normal Attack shortly after casting this skill to cast Sawring - Blitz Stage 2.\nCan be cast in mid-air.\n\nSerrated Loop\nWhile on the ground and \"Ring of Chainsaw\" is full, Resonance Skill is replaced with Serrated Loop.\nStagnate targets, and deal Havoc DMG and pull in nearby targets.\nCasting this skill sends Chisa into Chainsaw Mode and replaces Resonance Skill with Eye of Unraveling.\nNormal Attack shortly after casting this skill to cast Sawring - Blitz Stage 2.\nHold Resonance Skill while casting this skill to continuously attack and pull in nearby targets. Release the Resonance Skill button in the duration or keep holding it for a certain period of time to cast Sawring - Blitz Stage 1."
+      }
+    },
+    {
+      "id": "chisa-skill-1",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Sight of Unraveling - Oblivion"
+      },
+      "description": {
+        "en": "Unseen Snare\nChisa inflicts Unseen Snare on the target for 30s in the following 4 ways:\n- Hitting a target with Resonance Skill.\n- Hitting a target within a certain period of time after casting Serrated Loop.\n- Hitting a target with Dodge Counter - Eye of Unraveling: Retraction.\n- Locking on to a target.\nWhen targets marked by Unseen Snare take direct damage from Resonators, Chisa inflicts 1 of \"Havoc Bane\" on them. This effect can be triggered up to once every 2s.\n\nThread of Bane\nWhen dealing damage to targets affected by \"Unseen Snare\", ingore 18% of their DEF.\n\nChainsaw Mode\nWhile in Chainsaw Mode, Chisa unlocks Sawring - Blitz, Sawring - Eradication, Chainsaw Mode - Dodge Counter.\nSawring - Blitz and Chainsaw Mode - Dodge Counter consume \"Ring of Chainsaw\" on hit.\n\nSawring - Blitz\nSawring - Blitz chains up to 3 consecutive attacks, dealing Havoc DMG. \nNormal Attack to start the combo from Sawring - Blitz Stage 1. Hold Normal Attack to start from Sawring - Blitz Stage 2.\nHold Normal Attack while casting Sawring - Blitz Stage 2 to continuously attack the target. Sawring - Blitz Stage 2 is automatically followed by Sawring - Blitz Stage 3.\nWhile casting Sawring - Blitz Stage 2, release the Normal Attack button or Dodge without directional input to automatically cast Sawring - Blitz Stage 2: Discordance, dealing Havoc DMG. Shortly after casting Sawring - Blitz Stage 2: Discordance, successful Dodges can be triggered.\nNormal Attack shortly after casting Sawring - Blitz Stage 2: Discordance to cast Sawring - Blitz Stage 3.\nWhile casting Sawring - Blitz Stage 3, hold Normal Attack to continuously attack the target. Sawring - Blitz Stage 3 is automatically followed by Sawring - Eradication.\nRelease Normal Attack during Sawring - Blitz Stage 3 to automatically cast Sawring - Blitz Stage 3: Falltone, dealing Havoc DMG.\nSawring - Blitz DMG is considered Resonance Liberation DMG.\n\nChainsaw Mode - Dodge Counter\nWhile in Chainsaw Mode, Normal Attack following a successful Dodge to cast Chainsaw Mode - Dodge Counter, dealing Havoc DMG.\nNormal Attack following Chainsaw Mode - Dodge Counter to cast Sawring - Blitz Stage 3.\nHold Normal Attack while casting Chainsaw Mode - Dodge Counter to sustain the attack. When Chainsaw Mode - Dodge Counter ends, cast Sawring - Blitz Stage 3 automatically.\nRelease the Normal Attack button or Dodge backwards while casting Chainsaw Mode - Dodge Counter to cast Sawring - Blitz Stage 2: Discordance automatically.\nChainsaw Mode - Dodge Counter deals Resonance Liberation DMG.\n\nSawring - Eradication\nWhile in Chainsaw Mode, Chisa casts Sawring - Eradication in the following 2 ways:\n- Normal Attack after casting Sawring - Blitz Stage 3: Falltone.\n- Normal Attack after consuming all \"Ring of Chainsaw\" with Sawring - Blitz or Chainsaw Mode - Dodge Counter.\nAttacking targets with Sawring - Eradication deals Havoc DMG and grants Shields to all nearby Resonators in the team for 30s.\nThe skill DMG is considered Resonance Liberation DMG.\nEvery 1 point of \"Ring of Chainsaw\" consumed by Sawring - Blitz and Chainsaw Mode - Dodge Counter increases the DMG Multiplier of the next Sawring - Eradication. Up to 100 points will be counted toward this effect.\nCasting this skill consumes all \"Ring of Chainsaw\" and ends Chainsaw Mode.\n\nChainsaw Fever\nWhile in Chainsaw Mode, \"Lifethread - Jetstream\" is replaced with Chainsaw Fever.\nChainsaw Fever is at 100% by default.\nWhen Chisa goes on for a period without dealing any damage, Chainsaw Fever will rapidly deplete. Once it reaches 0, Chisa enters the Burnout State and exits Chainsaw Mode.\nWhile in Chainsaw Mode, Chisa resets Chainsaw Fever when dealing damage or when casting Resonance Liberation Moment of Nihility, Intro Skill Reverberance - Return and Sawring - Blitz Stage 3: Falltone.\nWhile in the Burnout State, \"Ring of Chainsaw\" will rapidly deplete. Once it reaches 0, Chisa exits the Burnout State.\nWhen in Burnout State, Chisa exits the state upon dealing damage, or casting Resonance Liberation Moment of Nihility and Intro Skill Reverberance - Return.\n\nLifethread - Glide\nWhen Chisa is not in Chainsaw Mode and has more than 10 points of \"Lifethread - Jetstream\", she can consume 50 points of \"Lifethread - Jetstream\" to cast Lifethread - Glide in the following 5 ways:\n- Dodge in mid-air before landing after casting Heavy Attack.\n- While in mid-air, Dodge before landing after casting Resonance Skill Eye of Unraveling or Rending Lunge.\n- Dodge forward shortly after casting Thread Withdrawn.\n- Dodge before landing when launched into mid-air.\n- Dodge before landing after casting Lifethread - Glide.\nCasting this skill can pull in nearby enemies marked by \"Unseen Snare\".\nDuring the skill, hold Dodge to glide a short distance on the weapon.\nCan trigger successful Dodges within a certain time after casting this skill.\n\nRing of Chainsaw\nChisa can hold up to 100 points of Ring of Chainsaw.\nHitting a target with Normal Attack and Resonance Skill Eye of Unraveling grants Ring of Chainsaw.\nCasting Resonance Liberation Moment of Nihility grants 40 points of Ring of Chainsaw.\nCasting Intro Skill Reverberance - Return grants 20 points of Ring of Chainsaw.\n\nLifethread - Jetstream\nChisa can hold up to 100 points of Lifethread - Jetstream. \nChisa continuously obtains Lifethread - Jetstream over time.\nChisa obtains 100 points of Lifethread - Jetstream upon defeating a target. \nExiting Chainsaw Mode resets Lifethread - Jetstream to the max limit.\nChisa cannot obtain Lifethread - Jetstream passively for a short period of time after casting Lifethread - Glide."
+      }
+    },
+    {
+      "id": "chisa-skill-2",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Moment of Nihility"
+      },
+      "description": {
+        "en": "Deal Havoc DMG and recover HP for all nearby Resonators in the team. \nCasting this skill sends Chisa into \"Woven Myriad - Convergence\" for 15s.\nWhile not in Chainsaw Mode, Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\nCan be cast in mid-air close to the ground.\n\nWoven Myriad - Convergence\nThe DMG Multipliers of Sawring - Blitz, Chainsaw Mode - Dodge Counter, and Sawring - Eradication are increased by 120%.\nThe bonus DMG Multiplier for Sawring - Eradication granted by Sawring- Blitz and Chainsaw Mode - Dodge Counter when \"Ring of Chainsaw\" is consumed additionally increases by 120%.\nCasting Sawring - Eradication ends Woven Myriad - Convergence."
+      }
+    },
+    {
+      "id": "chisa-skill-5",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Reverberance - Return"
+      },
+      "description": {
+        "en": "Attack the target, dealing Havoc DMG.\nWhile not in Chainsaw Mode, Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\nWhile in Chainsaw Mode, use Normal Attack shortly after casting this skill to cast Basic Attack Stage 2."
+      }
+    },
+    {
+      "id": "chisa-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Inescapable Fate"
+      }
+    },
+    {
+      "id": "chisa-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "All Ends Here"
+      }
+    },
+    {
+      "id": "chisa-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Unraveling - Law Zero"
+      }
+    },
+    {
+      "id": "chisa-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Broadblade"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 10450,
+    "atk": 435,
+    "def": 1150
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Chisa is immune to interruption during Sawring - Blitz, Sawring - Eradication, and Chainsaw Mode - Dodge Counter\n\nInflicting \"Unseen Snare\" grants the following additional effects:\n- Chisa's ATK is increased by 30% for 15s.\n- Deal fixed 61803 points of Havoc DMG. The target's HP can be reduced to 61.80% at most and each target can take this damage only once. This instance of damage is considered Basic Attack DMG that does not bear any effect from damage bonuses."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "Ignore 10% of the target's Havoc RES when dealing damage.\nNearby Resonators in the team with \"Thread of Bane\" gain 50% All-Attribute DMG Bonus."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "The DMG Multipliers of Sawring - Blitz, Chainsaw Mode - Dodge Counter and Sawring - Eradication are increased by 120%. This effect is mutually stackable with that of Woven Myriad - Convergence.\nThe bonus DMG Multiplier for Sawring - Eradication granted by Sawring- Blitz and Chainsaw Mode - Dodge Counter when \"Ring of Chainsaw\" is consumed is increased by 120%. This effect is mutually stackable with that of Woven Myriad - Convergence.\nThe Vibration Strength Reduction Rate of Sawring - Blitz, Chainsaw Mode - Dodge Counter and Sawring - Eradication is increased by 50%."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "The effect of \"Unseen Snare\" becomes:\nWhen targets marked by \"Unseen Snare\" take direct damage from Resonators, Chisa inflicts 1 of \"Havoc Bane\" on them. This effect is triggered up to once every 1s."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "Resonance Liberation Moment of Nihility gains 100% DMG Bonus.\nLifethread - Glide costs 50% less \"Lifethread - Jetstream\"."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "When Chisa takes a fatal blow during Sawring - Blitz, Sawring - Eradication, and Chainsaw Mode - Dodge Counter, she will remain standing with at least 1 HP.\n\n\"Unseen Snare\" becomes Unseen Snare - Finality, which has the following effects:\n- Unseen Snare - Finality has all the effects of Unseen Snare.\n- Targets affected by Unseen Snare - Finality takes 30% Amplified DMG from Negative Statuses.\n- Targets affected by Unseen Snare - Finality takes 40% increased DMG from Chisa."
+      }
+    }
+  ],
+  "introduced_in": "2.8",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Resonance Liberation → Resonance Skill → Basic Attack*4 → Enhanced Resonance Skill → Hold - Basic Attack → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}

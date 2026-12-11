@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "id": "suisui",
+  "entity_type": "character",
+  "names": {
+    "en": "Suisui"
+  },
+  "summary": {
+    "en": "Suisui is a 5-star Glacio Rectifier Resonator in Wuthering Waves."
+  },
+  "record_status": "verified",
+  "fact_class": "official",
+  "last_verified_version": "3.8",
+  "last_verified_at": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /role/info?roleGbId=1110 — official Kuro guide: identity, element, rarity, skill names/descriptions, artwork references",
+      "retrieved_at": "2026-12-10",
+      "note": "Collected by collectors.kuro_guide_resonators from official Kuro guide endpoint."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by /role/info?roleGbId=1110",
+      "retrieved_at": "2026-12-10",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "kuro-guide-server",
+      "locator": "GET /introduction/info?roleGbId=1110 — bundled official Kuro guide export: identity, base stats, skill descriptions, artwork references, sequence nodes",
+      "retrieved_at": "2026-11-23",
+      "note": "Generated from the app's bundled export of Kuro's official guide data. Identity, stats, skills, artwork and sequence nodes are official guide data; the debut version is sourced separately in /introduced_in."
+    },
+    {
+      "source_id": "kuro-guide-res-cdn",
+      "locator": "Splash art and card portrait URLs referenced by the guide record for roleGbId 1110",
+      "retrieved_at": "2026-11-23",
+      "note": "Artwork URLs only; images are not rehosted."
+    },
+    {
+      "source_id": "senseos-wuwa",
+      "url": "https://senseos.gg/wiki/wuthering-waves/resonators/",
+      "locator": "All Resonators — Suisui — Version 3.5",
+      "retrieved_at": "2026-11-23",
+      "note": "Verifies introduced_in = 3.5."
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "support"
+  ],
+  "artwork": {
+    "splash_art": "https://guide-res.aki-game.net/introduction/material/a86ded28e834a8be7a7a8b74c2ce7bfa/6941a971665e80a206db56b0ad3c59b7.png",
+    "card_portrait": "https://guide-res.aki-game.net/introduction/material/5776bc9b9fe180db76ecf76add47bf44/6941a971665e80a206db56b0ad3c59b7.png"
+  },
+  "skills": [
+    {
+      "id": "suisui-skill-5",
+      "type": "Normal Attack",
+      "names": {
+        "en": "Unraveled Spring"
+      },
+      "description": {
+        "en": "Basic Attack - Zephyr Stance\nrepeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Cloud Breath on hit.\n\nMid-air Attack - Zephyr Stance\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nDodge Counter - Zephyr Stance\nNormal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG and restoring Cloud Breath on hit.\nNormal Attack shortly after casting this skill to perform Basic Attack - Zephyr Stance Stage 4."
+      }
+    },
+    {
+      "id": "suisui-skill-3",
+      "type": "Resonance Skill",
+      "names": {
+        "en": "Vernal Screen"
+      },
+      "description": {
+        "en": "Resonance Skill - Zephyr Stance\nWhile in Zephyr Stance and Cloud Breath is not full, Resonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Cloud Breath.\nCan be cast in mid-air close to the ground.\nThis skill shares a Cooldown with Resonance Skill - Drizzle Stance.\n\nAwakening Spring\nWhile in Zephyr Stance and at full Cloud Breath, Resonance Skill - Zephyr Stance is replaced with Awakening Spring. Casting this skill consumes all Cloud Breath, pulls in nearby targets, and sends Suisui into Drizzle Stance, dealing Glacio DMG and inflicting Glacio Chafe on the target 1 time on hit.\n\nEnrichment\nCasting Awakening Spring or Intro Skill - Tinkling Jade grants all nearby Resonators in the team 1 stack of Enrichment. This effect can be triggered once every 25s. Incoming Resonators receive healing from Suisui at the cost of Enrichment.\n\nResonance Skill - Drizzle Stance\nWhile in Drizzle Stance, Resonance Skill - Zephyr Stance is replaced with Resonance Skill - Drizzle Stance.\nResonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Floral Epistle.\nCan be cast in mid-air close to the ground.\nThis skill shares a Cooldown with Resonance Skill - Zephyr Stance."
+      }
+    },
+    {
+      "id": "suisui-skill-2",
+      "type": "Forte Circuit",
+      "names": {
+        "en": "Lambent Gold"
+      },
+      "description": {
+        "en": "Zephyr Stance\nSuisui is in Zephyr Stance by default. When in Zephyr Stance, Suisui can obtain Cloud Breath through certain skills.\n\nDrizzle Stance\nEntering Drizzle Stance clears all Floral Epistle.\nDuring Drizzle Stance:\n- Suisui unlocks new combat moves and restores Floral Epistle through certain skills.\n-Suisui gains increased resistance to interruption.\n- Normal Attack within a certain time after triggering a successful Dodge via Dodge skills to cast Basic Attack - Drizzle Stance Stage 1.\nAfter entering Drizzle Stance for 15s, Suisui ends Drizzle Stance and clears all Floral Epistle upon exiting the state.\n\nDodge - Parting Mist\nWhile performing attacks on the ground, Dodge to cast Dodge - Parting Mist at the cost of STA.\nWhen in Zephyr Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Cloud Breath. Normal Attack shortly after triggering the Dodge to cast Dodge Counter - Zephyr Stance.\n- When in Drizzle Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Floral Epistle, and does not reset the cycle of Basic Attack - Drizzle Stance within a certain period.\n\nBasic Attack - Drizzle Stance\nWhen in Drizzle Stance, Basic Attack - Zephyr Stance is replaced with Basic Attack - Drizzle Stance.\nNormal Attack repeatedly to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Floral Epistle on hit.\nWhen casting Basic Attack - Drizzle Stance Stage 3, continuously pull in nearby targets.\nBasic Attack - Drizzle Stance Stage 4 inflicts Glacio Chafe 1 time on the target on hit.\n\nHeavy Attack - Drizzle Stance\nConsume STA to attack the target, dealing Glacio DMG and restoring Floral Epistle on hit.\n\nIlluminating Dew\nWhen in Drizzle Stance, keep holding Normal Attack after casting Heavy Attack - Drizzle Stance to cast this skill.\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nSwallow's Cut\nWhen in Drizzle Stance, cast this skill in one of the following ways:\n- Release the Normal Attack button while casting Heavy Attack - Drizzle Stance.\n- Normal Attack while Suisui is mid-air.\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nCloud Breath\nMax 120 points.\nWhen in Zephyr Stance: \n- Basic Attack - Zephyr Stance and Dodge Counter - Zephyr Stance restore Cloud Breath on hit.\n- Casting Resonance Skill - Zephyr Stance restores 40 of Cloud Breath when Suisui is the active Resonator in the team.\n- Triggering a successful Dodge while casting Dodge - Parting Mist restores 35 of Cloud Breath.\n\nFloral Epistle\nMax 600 points.\nWhen in Drizzle Stance:\n- Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance restore Floral Epistle on hit.\n- Casting Resonance Skill - Drizzle Stance restores 100 of Floral Epistle when Suisui is the active Resonator in the team.\n- Triggering a successful Dodge while casting Dodge - Parting Mist restores 102 of Floral Epistle."
+      }
+    },
+    {
+      "id": "suisui-skill-1",
+      "type": "Resonance Liberation",
+      "names": {
+        "en": "Song of Thoroughfare"
+      },
+      "description": {
+        "en": "Casting the skill deploys Ceaseless Landscape that lasts for 30s. When Ceaseless Landscape is active, Suisui enters the Roaming Transcendent state when casting Outro Skill - Rippling Waters.\nCeaseless Landscape grants all nearby Resonators in the team the following enhancements:\n- Inflicting a target with Spectro Frazzle, Fusion Burst, Glacio Chafe, and Aero Erosion, or dealing the corresponding Negative Status DMG increases the max stack limit of the corresponding Negative Status the target can receive by 3 for 15s. This effect does not stack.\n- Inflicting a target with Electro Flare or dealing the corresponding Negative Status DMG increases the max stack limits of Electro Flare and Electro Rage the target can receive by 3 for 15s. This effect does not stack.\n- Consuming Havoc Bane stacks on the target after landing a skill allows the Resonator's Havoc DMG to ignore the target's DEF by 6% and Havoc RES by 12% for 30s. This effect does not stack.\nCan be cast in mid-air close to the ground."
+      }
+    },
+    {
+      "id": "suisui-skill-4",
+      "type": "Intro Skill",
+      "names": {
+        "en": "Tinkling Jade"
+      },
+      "description": {
+        "en": "Attack the target, dealing Glacio DMG, and inflict Glacio Chafe 1 time on the target.\nWhile casting this skill, consume all Cloud Breath to pull in nearby targets and enter Drizzle Stance."
+      }
+    },
+    {
+      "id": "suisui-skill-6",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Sky Over Water"
+      }
+    },
+    {
+      "id": "suisui-skill-7",
+      "type": "Inherent Skill",
+      "names": {
+        "en": "Glimmering Gold"
+      }
+    },
+    {
+      "id": "suisui-skill-8",
+      "type": "Outro Skill",
+      "names": {
+        "en": "Rippling Waters"
+      }
+    },
+    {
+      "id": "suisui-skill-9",
+      "type": "Tune Break",
+      "names": {
+        "en": "Tune Break: Rectifier"
+      }
+    }
+  ],
+  "stats": {
+    "hp": 11800,
+    "atk": 320,
+    "def": 1250
+  },
+  "sequence_nodes": [
+    {
+      "node": "S1",
+      "description": {
+        "en": "Resonators with Undulating Mist also gain ATK increase after inflicting Negative Status or dealing Negative Status DMG.\nThe duration of Reflecting Shadows obtained through the third Plume Step is extended by 100%.\nBasic Attack - Drizzle Stance, Heavy Attack - Drizzle Stance, Plunging Attack - Illuminating Dew and Plunging Attack - Swallow's Cut are immune to interruption."
+      }
+    },
+    {
+      "node": "S2",
+      "description": {
+        "en": "All nearby Resonators in the team within the Ceaseless Landscape have their Crit. DMG increased by 50% for 30s after performing the following actions:\n- Inflicting Spectro Frazzle, Fusion Burst, Glacio Chafe, Aero Erosion, and Electro Flare, or dealing the corresponding Negative Status DMG.\n- Consuming Havoc Bane stacks on the target.\nWhen the active Resonator is not in the Ceaseless Landscape, this Crit. DMG bonus effect is disabled."
+      }
+    },
+    {
+      "node": "S3",
+      "description": {
+        "en": "Normal Attack shortly after casting Resonance Skill - Drizzle Stance to cast Basic Attack - Drizzle Stance Stage 4.\n\nCasting Resonance Skill - Drizzle Stance grants Kingfisher. Switching to another Resonator ends this effect. Casting Basic Attack - Drizzle Stance Stage 4 consumes Kingfisher to restore 20 points of Concerto Energy and 350 points of Floral Epistle. Kingfisher can be consumed up to once every 25s."
+      }
+    },
+    {
+      "node": "S4",
+      "description": {
+        "en": "Healing provided by Enrichment and Spring's Birth are increased by 50%."
+      }
+    },
+    {
+      "node": "S5",
+      "description": {
+        "en": "The DMG Multipliers of Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance are increased by 100%."
+      }
+    },
+    {
+      "node": "S6",
+      "description": {
+        "en": "The Crit. DMG of Intro Skill - Tinkling Jade and Resonance Skill - Awakening Spring is increased by 500%."
+      }
+    }
+  ],
+  "introduced_in": "3.5",
+  "combat_combo": {
+    "en": "Basic Combo：Intro Skill → Echo Skill → Plunging Attack → Enhanced Basic Attack*4 → Resonance Liberation → Outro Skill"
+  },
+  "field_provenance": {
+    "/introduced_in": {
+      "fact_class": "community_verified",
+      "source_ids": [
+        "senseos-wuwa"
+      ],
+      "note": "Debut version from SenseOS's roster, compiled from Kuro's patch notes and Convene notices; not individually cross-checked against an official patch note for this Resonator."
+    }
+  }
+}
