@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "sanhua",
+  "entity_type": "character",
+  "names": {
+    "en": "Sanhua"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/sanhua.json",
+      "locator": "wuthering-waves/character/sanhua.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "glacio",
+  "weapon_type": "sword",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-dmg-amplification"
+  ],
+  "stats": {
+    "base_hp": 10062.5,
+    "base_atk": 275.0,
+    "base_def": 941.09
+  }
+}

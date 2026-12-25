@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "jinhsi",
+  "entity_type": "character",
+  "names": {
+    "en": "Jinhsi"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jinhsi.json",
+      "locator": "wuthering-waves/character/jinhsi.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-skill-damage",
+    "unison"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Being the Magistrate of Jinzhou, Jinhsi bears her noble and weighty share of duties.\nThrough repeated ages, the Lament has preyed upon mankind's vulnerable hope.\nYet, grasping the nettle, she strives with all her might to forge a path toward tomorrow."
+    },
+    "personality": {
+      "en": "A kindhearted and driven young woman, Jinhsi is an altruistic figure who cares deeply for those in Jinzhou. Since her youth, it's been made clear that Jinhsi seeks for a peaceful world and strives to reach out for such an ideal. Being driven, she seeks out those who could support and aid her, such as her mentor, Changli, and isn't afraid to ask for help. Whenever she is presented with a problem, she muses over a solution, and is guided in helping those in need. Throughout her position as Magistrate, Jinhsi would always put others before her, holding no ulterior motives and only wishes to uphold her people's wishes and happiness. Being particularly compulsive to the point where at times she neglects her own health, causing some worry among those who care for her. Jinhsi's earnest wish to bring peace is enough that when faced with a crisis, such as the one coming from Mt. Firmament, she is willing to risk her own life. However, Jinhsi acclaims that while she may endanger herself, she would only do so as a last resort and is willing to find alternative solutions.\n\nJinhsi is also protective of those she has grown attached towards. From the people of Jinzhou, to Jué, whom she willingly defied if it meant ensuring the Sentinel's life is safe, having no desire for a solution that simply ends in death as the first proposal. Instead, she decides that defying fate and overcoming the odds as her preferable choice if it means she can protect all she cares for and lead Jinzhou into an age where the Sentinels may not be needed for constant defense. This outlook and her continuous actions in caring for others have thus garnered forth much respect, whereas before many had once doubted her due to her age."
+    }
+  },
+  "stats": {
+    "base_hp": 10825.0,
+    "base_atk": 412.5,
+    "base_def": 1258.87
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "ages-of-harvest",
+      "relation": "signature_weapon"
+    }
+  ]
+}

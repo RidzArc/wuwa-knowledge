@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "lingyang",
+  "entity_type": "character",
+  "names": {
+    "en": "Lingyang"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lingyang.json",
+      "locator": "wuthering-waves/character/lingyang.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-damage-dealer"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Lingyang is a sincere, compassionate foreign visitor of the human community.\nHe joined the Liondance Troupe in Jinzhou by chance, aspiring to dispel fear and dread for others through his electrifying \"Liondance\"."
+    },
+    "personality": {
+      "en": "To be added"
+    }
+  },
+  "stats": {
+    "base_hp": 10387.5,
+    "base_atk": 437.5,
+    "base_def": 1209.98
+  }
+}

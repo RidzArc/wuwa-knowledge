@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "aemeath",
+  "entity_type": "character",
+  "names": {
+    "en": "Aemeath"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/aemeath.json",
+      "locator": "wuthering-waves/character/aemeath.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-liberation-damage",
+    "tune-rupture-response",
+    "fusion-burst",
+    "dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Aemeath, once a Synchronist at Startorch Academy, is now a digital ghost visible to none.\nShe has a bubbly personality and a wide range of interests; she enjoys campus life and wants to share her joy with others."
+    },
+    "personality": {
+      "en": "Aemeath is a bubbly, cheerful, playful, outgoing, and affectionate young woman with a carefree and optimistic outlook on life. She is sociable, humorous, mischievous, and warm-hearted, enjoying games, music, technology, friendly competition, and spending time with others. She possesses a naturally charming personality and loves bringing happiness to those around her. Beneath her lighthearted demeanour, however, she is intelligent, compassionate, empathetic, courageous, and exceptionally strong-willed. Deeply protective and devoted to her loved ones, she is willing to put their happiness and safety above her own. Although she dreams of living an ordinary, carefree life, she also possesses an unwavering heroic idealism and an overwhelming desire to become a saviour. She conceals her loneliness, sadness, and emotional struggles behind humour and a radiant smile, making her a selfless, resilient, and quietly melancholic individual."
+    }
+  },
+  "stats": {
+    "base_hp": 11025.0,
+    "base_atk": 425.0,
+    "base_def": 1148.87
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "everbright-polestar",
+      "relation": "signature_weapon"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "chisa",
+  "entity_type": "character",
+  "names": {
+    "en": "Chisa"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/chisa.json",
+      "locator": "wuthering-waves/character/chisa.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "support-and-healer",
+    "resonance-liberation-damage",
+    "havoc-bane"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Chisa is a conscientious, level-headed student from the Startorch Academy.\nTo her, everything can be broken down, analyzed, and resolved, with the exception of human bonding. Bonds can be severed, but this fragility is what makes them precious."
+    }
+  },
+  "stats": {
+    "base_hp": 10775.0,
+    "base_atk": 437.5,
+    "base_def": 1136.65
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "kumokiri",
+      "relation": "signature_weapon"
+    }
+  ]
+}

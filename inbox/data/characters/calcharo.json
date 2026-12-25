@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "calcharo",
+  "entity_type": "character",
+  "names": {
+    "en": "Calcharo"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/calcharo.json",
+      "locator": "wuthering-waves/character/calcharo.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-liberation-damage"
+  ],
+  "profile": {
+    "personality": {
+      "en": "Due to the many betrayals, hardships, loss, competition that has plagued him since his early years, Calcharo is an aloof, serious, but determined man who displays experiences through his speech and fights. His fierce reputation as a mercenary has garnered attention from many people from internationally and also generated absurd and exaggerated rumors about him. Calcharo's is a committed mercenary who tries to ensure satisfaction for both parties, in exchange for what he deems a fair price.\n\nHis past also makes him resentful towards any form of betrayal and promises that he will come back to the ones who initiates the act, providing any potential threats he could do to any of them. He is also untrusting and bitter as a result of his experiences as well, he was initially cautious of Jiyan during their first interaction and is very hostile towards nobles of the New Federation as seen on his \"About Mortefi\" dialogue saying that they are pretentious, arrogant and snooty like the former. However, overall, Calcharo has shown to be able to be a kind man, shown where he only charges 1 Shell Credit whenever the dealer is poor, he also cares for his group as he secretly watches them to ensure they are safe upon leaving, and giving rare seeds to Verina, demonstrating that despite his hostile background, Calcharo is still capable of merits."
+    }
+  },
+  "stats": {
+    "base_hp": 10500.0,
+    "base_atk": 437.5,
+    "base_def": 1185.53
+  }
+}

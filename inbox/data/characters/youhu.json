@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "youhu",
+  "entity_type": "character",
+  "names": {
+    "en": "Youhu"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/youhu.json",
+      "locator": "wuthering-waves/character/youhu.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "glacio",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "support-and-healer",
+    "resonance-skill-damage",
+    "vibration-strength-reduction",
+    "coordinated-attack-dmg-amplification"
+  ],
+  "stats": {
+    "base_hp": 9975.0,
+    "base_atk": 262.5,
+    "base_def": 1051.09
+  }
+}

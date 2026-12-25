@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "jiyan",
+  "entity_type": "character",
+  "names": {
+    "en": "Jiyan"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jiyan.json",
+      "locator": "wuthering-waves/character/jiyan.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "heavy-attack-damage",
+    "traction"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Jiyan is the General of Midnight Rangers stationed in Jinzhou, embracing strong sense of justice and resolution.\nBorn in a family devoted to medicine, Jiyan is both skilled and attentive.\nLater, in a bid to fend off the encroaching Tacet Discords, he relinquished his role in medicine and took up arms as a soldier."
+    },
+    "personality": {
+      "en": "To be added"
+    }
+  },
+  "stats": {
+    "base_hp": 10487.5,
+    "base_atk": 437.5,
+    "base_def": 1185.53
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "verdant-summit",
+      "relation": "signature_weapon"
+    }
+  ]
+}

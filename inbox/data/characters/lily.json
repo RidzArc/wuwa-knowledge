@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "lily",
+  "entity_type": "character",
+  "names": {
+    "en": "Lily"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lily.json",
+      "locator": "wuthering-waves/character/lily.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "support-and-healer",
+    "traction",
+    "dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "A young perfumer swept up in the Federated Cities' Resonator War, whose rare Resonance Ability made her a psychotherapist to the soldiers around her. She could not stop the war. What a gentle girl could do was save whoever stood in front of her, with everything she had."
+    },
+    "personality": {
+      "en": "Lily Grace was a perfumer before being drafted to become a medic and psychotherapist for the Resonator War. She presents a soft-spoken, almost martyr-like complex. From her Resonator Showcase, she exhibits symptoms of implied complex post-traumatic stress disorder (C-PTSD), such as flashbacks of gunfire, ants crawling out of bodies, and intense stress during her psychiatric evaluation. Beneath her gentle exterior, she carries deep empathy for all those whom she has nursed and was brought onto the warfare just to perish. Lily carries this as almost her own suffering, struggling to separate her own view from others'suffering.\n\nOver the course of the story, Lily begins to confront this self-destructive mindset with the help of Rover. Rather than continuing to shoulder everyone else's pain, she learns to let go. Lily once made a deal with Meta to boosted her Resonance Ability inside the Somnoire so her dreamlands could last nearly forever. Allowing her to purify the corrupted, cursed frequencies of dead soldiers aboard the Train of Souls so they could rest in peace. In return, Lily asked that for when the day came that she became a monster, Meta would destroy her. This deal is later broken, when Meta purges the frequencies so she could live in the real world. Beginning her journey as an auditing student for Startorch Academy in Lahai-Roi."
+    }
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "lullaby",
+      "relation": "signature_weapon"
+    }
+  ]
+}

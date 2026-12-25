@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "hiyuki",
+  "entity_type": "character",
+  "names": {
+    "en": "Hiyuki"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/hiyuki.json",
+      "locator": "wuthering-waves/character/hiyuki.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-liberation-damage",
+    "glacio-chafe",
+    "glacio-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Hiyuki, a member of the Special Response Force, is the embodiment of icy purity.\nThe wishes entrusted to her in her brief encounters with others drive her on, carving a path forward."
+    },
+    "personality": {
+      "en": "Hiyuki is a calm, elegant, and dignified woman whose gentle nature lies beneath an exceptionally composed exterior. As the Miko of Flaming Sakura, she carries herself with the quiet authority and grace expected of someone who has spent a very long time bearing an important responsibility. She rarely allows her emotions to overwhelm her, even when confronted with danger, loss, or difficult decisions, and tends to speak and act with deliberate restraint. However, her composure should not be mistaken for coldness or indifference. Hiyuki is deeply compassionate and empathetic, genuinely caring about the people around her and showing her affection more through her actions than through openly emotional displays. She is strongly duty-driven and possesses an unwavering sense of responsibility, willingly placing the protection of others and the preservation of what she has sworn to defend above her own personal desires. This devotion also gives her a self-sacrificing side, as she is willing to endure hardship and loneliness without complaining if she believes doing so is necessary. Beneath her serene and almost untouchable demeanor, however, Hiyuki carries considerable emotional weight. There is a melancholic and introspective quality to her, as though the long years of responsibility, loss, and the passage of time have left wounds that she rarely allows others to see. She can therefore come across as distant at first, but those who earn her trust are likely to discover someone remarkably warm, considerate, and quietly affectionate. Hiyuki is also strong-willed and determined; once she has accepted something as her responsibility, she does not easily abandon it. Overall, she is a sophisticated combination of serenity, compassion, strength, loyalty, and hidden loneliness—a woman who maintains an almost flawless sense of composure while carrying burdens that she would rather bear herself than place upon someone else."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "frostburn",
+      "relation": "signature_weapon"
+    }
+  ]
+}

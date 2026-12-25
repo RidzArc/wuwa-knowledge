@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "cairn",
+  "entity_type": "character",
+  "names": {
+    "en": "Cairn"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/cairn.json",
+      "locator": "wuthering-waves/character/cairn.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Upcoming)"
+    }
+  ],
+  "role_tags": [
+    "n",
+    "o",
+    "d",
+    "a",
+    "t",
+    "a",
+    "y",
+    "e",
+    "t"
+  ]
+}

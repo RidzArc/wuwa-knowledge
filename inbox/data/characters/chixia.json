@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "id": "chixia",
+  "entity_type": "character",
+  "names": {
+    "en": "Chixia"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/chixia.json",
+      "locator": "wuthering-waves/character/chixia.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "fusion",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-damage-dealer"
+  ],
+  "profile": {
+    "personality": {
+      "en": "Chixia is a cheerful, energetic woman who is very supportive of her friends, especially Yangyang, Baizhi and Rover."
+    }
+  },
+  "stats": {
+    "base_hp": 9087.5,
+    "base_atk": 300.0,
+    "base_def": 953.32
+  }
+}
