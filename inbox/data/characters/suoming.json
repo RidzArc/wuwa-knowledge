@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "suoming",
+  "entity_type": "character",
+  "names": {
+    "en": "Suoming"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/suoming.json",
+      "locator": "wuthering-waves/character/suoming.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "sword",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "unison",
+    "electro-dmg-amplification",
+    "resonance-skill-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Born in Huating, Mengzhou, she founded the Ten Seals Covenant as its Seal Master to liberate her homeland from the Evil Miasma.\nLater, by the Sentinel's decree, she served as Intendant of the Ministry of Sentinel Affairs, watching over all of Mengzhou."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "unspoken-rue",
+      "relation": "signature_weapon"
+    }
+  ]
+}

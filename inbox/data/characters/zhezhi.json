@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "zhezhi",
+  "entity_type": "character",
+  "names": {
+    "en": "Zhezhi"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/zhezhi.json",
+      "locator": "wuthering-waves/character/zhezhi.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "coordinated-attack",
+    "glacio-dmg-amplification",
+    "resonance-skill-dmg-amplification",
+    "resonance-liberation-regeneration"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Zhezhi is a commissioned painter, quiet and shy with a dedication to her craft.\nShe's not very eloquent, but her persistence and love for painting speak volumes."
+    }
+  },
+  "stats": {
+    "base_hp": 12250.0,
+    "base_atk": 375.0,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "rime-draped-sprouts",
+      "relation": "signature_weapon"
+    }
+  ]
+}

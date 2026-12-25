@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "sigrika",
+  "entity_type": "character",
+  "names": {
+    "en": "Sigrika"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/sigrika.json",
+      "locator": "wuthering-waves/character/sigrika.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-damage-dealer",
+    "traction",
+    "echo-skill-damage"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Sigrika, a student of Startorch Academy and a Resonator of Royan Runes.\nOn the path to becoming a true Solsworn, strewn as it is with confusion and misery, Sigrika devotes herself fully to every challenge, to solving every puzzle presented to her."
+    }
+  },
+  "stats": {
+    "base_hp": 10775.0,
+    "base_atk": 437.5,
+    "base_def": 1136.65
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "solsworn-ciphers",
+      "relation": "signature_weapon"
+    }
+  ]
+}

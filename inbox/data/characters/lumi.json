@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "lumi",
+  "entity_type": "character",
+  "names": {
+    "en": "Lumi"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lumi.json",
+      "locator": "wuthering-waves/character/lumi.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "basic-attack-damage",
+    "resonance-skill-dmg-amplification"
+  ],
+  "profile": {
+    "personality": {
+      "en": "Lumi wields a broadblade and leads a transport squad team in the Yuezhou branch of Lollo Logistics. Her warm and caring nature has earned her the respect and admiration of those around her, making her a valued member of the team. Born in a mountain village, she grew up surrounded by nature's beauty and developed a deep appreciation for the simple joys of life.\n\nOn the surface, Lumi appears to be a sweet, cheerful, and friendly individual, radiating positivity and warmth through her constant smiles. However, beneath her cheerful exterior lies a heartfelt compassion and deep care for those around her. Lumi's genuine concern and desire to prioritize the well-being of others is evident in her considerate actions and genuine expressions of empathy. She not only gives the impression of being sweet but also possesses a kind and generous spirit that goes beyond appearances."
+    }
+  },
+  "stats": {
+    "base_hp": 8500.0,
+    "base_atk": 337.5,
+    "base_def": 879.98
+  }
+}

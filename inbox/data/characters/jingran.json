@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "jingran",
+  "entity_type": "character",
+  "names": {
+    "en": "Jingran"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jingran.json",
+      "locator": "wuthering-waves/character/jingran.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "heavy-attack-damage"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "A Nethermancer from Mengzhou. An explorer wandering amid Mirage Realms and forgotten ruins. With his own eyes, he beholds the world's lingering echoes and the ancient traces it left behind.\nHe follows no sect and bows to no doctrine, heeding neither gods nor decrees. Through Mirage Realms and shadowed lands he walks, judging right from wrong by his own heart alone, and in doing so, he has forged a path entirely his own."
+    }
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "thousandfold-deliverance",
+      "relation": "signature_weapon"
+    }
+  ]
+}

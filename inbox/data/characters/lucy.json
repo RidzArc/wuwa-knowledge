@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "lucy",
+  "entity_type": "character",
+  "names": {
+    "en": "Lucy"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lucy.json",
+      "locator": "wuthering-waves/character/lucy.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-damage-dealer",
+    "heavy-attack-damage",
+    "basic-attack-dmg-amplification",
+    "hack-response"
+  ],
+  "profile": {
+    "personality": {
+      "en": "Lucy is quite introverted and doesn't like to talk much about her past. Although she seems unconcerned, she won't hesitate to kill a person in a heartbeat if they threaten her. Lucy also considers Night City a prison, and dreams of one day leaving it for the Moon."
+    }
+  }
+}

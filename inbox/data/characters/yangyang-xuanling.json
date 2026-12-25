@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "yangyang-xuanling",
+  "entity_type": "character",
+  "names": {
+    "en": "Yangyang: Xuanling"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yangyang-xuanling.json",
+      "locator": "wuthering-waves/character/yangyang-xuanling.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "heavy-attack-damage",
+    "havoc-bane",
+    "traction"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Born the second daughter of a renowned musical family in Mingting, she is gentle yet strong, pure of heart and romantic, a lady who draws her sword in the name of justice.\nAs a \"Votary of the Voice,\" she can commune with the Streams. Once an Outrider of the Midnight Rangers in Jinzhou, she now serves as an acting Xuan Watcher of Xuanfang Hold. Free as a breeze, bold in her chivalry, her life and her blade exist only to protect."
+    }
+  },
+  "stats": {
+    "base_hp": 11025.0,
+    "base_atk": 425.0,
+    "base_def": 1148.87
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "azure-oath",
+      "relation": "signature_weapon"
+    }
+  ]
+}

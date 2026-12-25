@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "jianxin",
+  "entity_type": "character",
+  "names": {
+    "en": "Jianxin"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/jianxin.json",
+      "locator": "wuthering-waves/character/jianxin.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "support-and-healer",
+    "heavy-attack-damage",
+    "traction",
+    "resonance-liberation-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "✦Jianxin✦\n\nJianxin, a Taoist monk and successor of Fengyiquan, has dedicated her life to mastering the ultimate martial art. With the power to harness and transform environmental Chi, she can create protective barriers that purify both body and mind."
+    }
+  },
+  "stats": {
+    "base_hp": 14112.5,
+    "base_atk": 337.5,
+    "base_def": 1124.42
+  }
+}

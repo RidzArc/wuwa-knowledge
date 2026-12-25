@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "phoebe",
+  "entity_type": "character",
+  "names": {
+    "en": "Phoebe"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/phoebe.json",
+      "locator": "wuthering-waves/character/phoebe.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-damage-dealer",
+    "concerto-efficiency",
+    "spectro-frazzle"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Phoebe, an Acolyte of the Order of the Deep, always carries herself with warmth and grace.\nDevout and steadfast in her adherence to the Order's doctrines, she embodies exceptional self-discipline. Yet beneath her composed exterior burns a vibrant spirit, alight with heartfelt joy for all she holds dear."
+    }
+  },
+  "stats": {
+    "base_hp": 10825.0,
+    "base_atk": 412.5,
+    "base_def": 1258.87
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "luminous-hymn",
+      "relation": "signature_weapon"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "brant",
+  "entity_type": "character",
+  "names": {
+    "en": "Brant"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/brant.json",
+      "locator": "wuthering-waves/character/brant.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "support-and-healer",
+    "basic-attack-damage",
+    "fusion-dmg-amplification",
+    "resonance-skill-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "As captain of the Fool's Troupe, Brant exudes a carefree, easygoing charm, unbound by convention. Beneath his flamboyant persona lies a genuine heart, deeply devoted to his family and companions. His life is dedicated to securing a safe haven for the Troupe's members."
+    },
+    "personality": {
+      "en": "Brant has a boundless passion and theatrical flair, embodying both the performer and the dreamer in equal measure. As the captain of Rinascita’s Troupe of Fools, he thrives in chaos, reveling in the unpredictable nature of both the stage and life itself. His charisma is effortless; larger than life yet never insincere. He is a free spirit who dances between the whimsical and the profound, unafraid to embrace the absurd yet always carrying a quiet depth beneath his exuberance.\n\nBrant’s romantic nature extends beyond love; he is enamored with the world itself, seeing beauty in every fleeting moment. He believes that life, like a performance, should be embraced fully: boldly, passionately, and without restraint. He slips effortlessly into roles, crafting illusions with his words and presence, yet when the curtain falls, he is remarkably genuine. His loyalty to his troupe and those he cares for is steadfast, and while he may jest and tease, his warmth is undeniable. Though he appears carefree, he is a man who carries his own burdens in silence, choosing to shoulder them with a smile rather than darken the spirits of those around him."
+    }
+  },
+  "stats": {
+    "base_hp": 11675.0,
+    "base_atk": 375.0,
+    "base_def": 1307.75
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "unflickering-valor",
+      "relation": "signature_weapon"
+    }
+  ]
+}

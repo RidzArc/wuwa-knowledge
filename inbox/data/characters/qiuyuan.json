@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "qiuyuan",
+  "entity_type": "character",
+  "names": {
+    "en": "Qiuyuan"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/qiuyuan.json",
+      "locator": "wuthering-waves/character/qiuyuan.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "concerto-efficiency",
+    "heavy-attack-damage",
+    "echo-skill-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Qiuyuan, a swordsman of cool resilience and absolute integrity, wandering Huanglong alone...\nHe seeks not fame nor high office, but mastery of swordsmanship and a life guided by high morals."
+    }
+  },
+  "stats": {
+    "base_hp": 12237.5,
+    "base_atk": 375.0,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "emerald-sentence",
+      "relation": "signature_weapon"
+    }
+  ]
+}

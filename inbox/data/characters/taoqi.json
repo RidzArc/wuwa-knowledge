@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "taoqi",
+  "entity_type": "character",
+  "names": {
+    "en": "Taoqi"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/taoqi.json",
+      "locator": "wuthering-waves/character/taoqi.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "havoc",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "support-and-healer",
+    "resonance-liberation-damage",
+    "resonance-skill-dmg-amplification"
+  ],
+  "stats": {
+    "base_hp": 8950.0,
+    "base_atk": 225.0,
+    "base_def": 1564.42
+  }
+}

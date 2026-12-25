@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "changli",
+  "entity_type": "character",
+  "names": {
+    "en": "Changli"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/changli.json",
+      "locator": "wuthering-waves/character/changli.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-skill-damage",
+    "fusion-dmg-amplification",
+    "resonance-liberation-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Counselor to the Jinzhou Magistrate, Changli excels at leveraging human nature to corner her enemies into traps.\nBeing the mentor to Jinhsi, she is persuasive and patient.\nShe entertains an unwavering aspiration, holding her ground in the endless game against time and chaos."
+    },
+    "personality": {
+      "en": "Changli appears to be a woman of warm taste, she is a patient, and deeply calculated strategist who presents a gentle, warm exterior while hiding a piercingly sharp mind. As the former Secretary-General of the capital and current Counselor to Jinhsi, she acts as a master coordinator who operates like a grandmaster playing a game of chess, using her understanding of human nature to outmaneuver what she does.\n\nBesides her soft demeanor, she lies a chilling level of perception, treating Jinzhou generals and ordinary citizens with equal kindness, always maintaining a gentle smile. while creating traps to any threat. She also possesses an absolute sense of integrity regarding her word in forms of bringing justice after having quite a hard life."
+    }
+  },
+  "stats": {
+    "base_hp": 10387.5,
+    "base_atk": 462.5,
+    "base_def": 1099.98
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "blazing-brilliance",
+      "relation": "signature_weapon"
+    }
+  ]
+}

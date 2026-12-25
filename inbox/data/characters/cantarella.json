@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "cantarella",
+  "entity_type": "character",
+  "names": {
+    "en": "Cantarella"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/cantarella.json",
+      "locator": "wuthering-waves/character/cantarella.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "coordinated-attack",
+    "havoc-dmg-amplification",
+    "resonance-skill-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "The Fisalia family's thirty-sixth head, Cantarella Fisalia.\nShe locks your gaze with eyes as deep as the ocean, where dark tides seem to surge and swirl.\nFor a moment, you think you glimpse something in the ocean's depths—but you are unsure if it is the shadow of a giant sea creature... or the tail feathers of the Celestial Steed."
+    },
+    "personality": {
+      "en": "Cantarella's personality is a tapestry of contradictory threads. Her bearing is poised and elegant, her unruffled calm unbroken even when discussing unsettling topics. She is mysterious and alluring, her beauty \"captivating as it is dangerous\", and her eyes \"as deep as the ocean\". Her skill and intellect are evident in her sophisticated command of her Forte and her ability to make complex elixirs, with the knowledge that \"any situation can be resolved with the proper steps at the proper time\". Her philosophical and reflective insight is constantly examining the nature of dreams, reality, and the human spirit.\n\nBeneath this, Cantarella has a nurturing and protective instinct, albeit expressed through her own unique filter of poisons and illusions. She offers solutions to others and wants them to be at peace, albeit in unusual ways. This nurturing is offered to Rover, who she sees as an \"immortal jellyfish\" banishing shadows with a \"gentle light\", a grounding force giving her \"peace and happiness\".\n\nShe can also be teasing and playful, with a morbid sense of humor, as seen in her gruesome suggestions for creating elixirs or her challenge to \"touch\" the jellyfish, but this playful façade has a tendency to conceal an inner vulnerability and traumatic history, as suggested by her \"irreparable damage\" and the \"whispers\" that tormented her family. Her desire for \"a breath of fresh air above the surface\" speaks of a deep longing to be free from her stifling past."
+    }
+  },
+  "stats": {
+    "base_hp": 11600.0,
+    "base_atk": 400.0,
+    "base_def": 1099.98
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "whispers-of-sirens",
+      "relation": "signature_weapon"
+    }
+  ]
+}

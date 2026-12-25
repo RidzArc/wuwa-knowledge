@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "hsin",
+  "entity_type": "character",
+  "names": {
+    "en": "Hsin"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/hsin.json",
+      "locator": "wuthering-waves/character/hsin.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-skill-damage",
+    "unison",
+    "electro-flare",
+    "coordinated-attack"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Sentinel Hsin, guide of Mengzhou's civilization.\nDeeply emotional and fond of worldly joys, She has long kept the fires of mortal life burning amid the bustle of trade and the shifting of seasons."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "blooming-jadehaven",
+      "relation": "signature_weapon"
+    }
+  ]
+}

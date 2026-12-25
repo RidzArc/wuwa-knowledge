@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "yuanwu",
+  "entity_type": "character",
+  "names": {
+    "en": "Yuanwu"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yuanwu.json",
+      "locator": "wuthering-waves/character/yuanwu.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "electro",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "concerto-efficiency",
+    "coordinated-attack",
+    "interruption-resistance-boost",
+    "vibration-strength-reduction"
+  ],
+  "stats": {
+    "base_hp": 8525.0,
+    "base_atk": 225.0,
+    "base_def": 1637.75
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "verina",
+  "entity_type": "character",
+  "names": {
+    "en": "Verina"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/verina.json",
+      "locator": "wuthering-waves/character/verina.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "coordinated-attack",
+    "dmg-amplification"
+  ],
+  "stats": {
+    "base_hp": 14237.5,
+    "base_atk": 337.5,
+    "base_def": 1099.98
+  }
+}

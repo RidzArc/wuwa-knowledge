@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "lynae",
+  "entity_type": "character",
+  "names": {
+    "en": "Lynae"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lynae.json",
+      "locator": "wuthering-waves/character/lynae.json",
+      "retrieved_at": "2026-12-25",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "dmg-amplification",
+    "resonance-liberation-dmg-amplification",
+    "tune-rupture-response",
+    "tune-strain-response",
+    "tune-break-boost"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Lynae, a Preparatory Program student at Startorch Academy, is a free spirit with passion in her soul.\nShe drives fast and \"paints\" boldly. Her dearest wish is for her trouble-free campus life to last forever."
+    },
+    "personality": {
+      "en": "Lynae was a mercenary born in the lawless zone, hired by the New Federation government, one of whose missions was to kill the real \"Lynae.\" Like other mercenaries, she was cold and ruthless, believing that anything that wasn't a weapon or equipment was \"dead weight.\" During her mission, she found an acceptance letter from Startorch Academy and took it, faking her death and assuming the identity of \"Lynae.\" Once isolated, now carefree and vibrant, Lynae developed an affection for Startorch Academy and wished to remain a student, alongside her friends. Some old habits, however, still reminded her of who she once was."
+    }
+  },
+  "stats": {
+    "base_hp": 12237.5,
+    "base_atk": 375.0,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "spectrum-blaster",
+      "relation": "signature_weapon"
+    }
+  ]
+}
