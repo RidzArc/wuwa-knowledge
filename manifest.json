@@ -36187,8 +36187,8 @@
     {
       "path": "sources/sources.json",
       "kind": "source_registry",
-      "sha256": "6717a36f756aa4b831c9d07f273b7bb2d3b3b80077b67750228412e0f8df2e1a",
-      "bytes": 5530
+      "sha256": "efc2fb9200b4b94f4abcc519dbed80035804481e81dd04380fc89a082b5e1154",
+      "bytes": 6422
     }
   ]
 }
