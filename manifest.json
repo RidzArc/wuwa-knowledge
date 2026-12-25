@@ -3,7 +3,7 @@
   "project": "wuwa-knowledge",
   "game": "Wuthering Waves",
   "tracked_game_version": "3.8",
-  "knowledge_updated": "2026-12-17",
+  "knowledge_updated": "2026-12-25",
   "schema_bundle_sha256": "2e9af0932428243c7b7d421508ff5b0ce6f8400ad6a51dc73b3f0bc63d4777e8",
   "counts": {
     "total": 2990,
@@ -15410,8 +15410,8 @@
       "fact_class": "official",
       "introduced_in": "2.2",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-17",
-      "sha256": "41ac200d5116178e420317e234debab6234d755825a4d5c74ec1ab2725f3609e",
+      "last_verified_at": "2026-12-25",
+      "sha256": "4d820880f5ec5f8def461bec7e2c21a93b44a00b649b38050851400482266ce8",
       "bytes": 8268
     },
     {
@@ -15423,8 +15423,8 @@
       "fact_class": "official",
       "introduced_in": "3.5",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-17",
-      "sha256": "1a439db6f90c85591262c11bebf92b3f8e5a0285f8cecdd4284b5ac8292b1ee7",
+      "last_verified_at": "2026-12-25",
+      "sha256": "a68db636ba45cf4da959d2ca38d6405bbf9c98ea0da2e415f2c4f6998ab5a8a0",
       "bytes": 10866
     },
     {
@@ -15436,8 +15436,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-17",
-      "sha256": "776a8670ff0712ee599720cf51c0eb1c32352545c73e6850093a3d6eb9867cc5",
+      "last_verified_at": "2026-12-25",
+      "sha256": "6359af57d837720bc8b34c22981d5bdf56129bcf2f0942babb72ae7899068d3a",
       "bytes": 7443
     },
     {
@@ -15449,8 +15449,8 @@
       "fact_class": "official",
       "introduced_in": "1.0",
       "last_verified_version": "3.8",
-      "last_verified_at": "2026-12-17",
-      "sha256": "532fde892754588047f8f78d9419460d75ca01d74e6360e91e1b255f7bbfdb7f",
+      "last_verified_at": "2026-12-25",
+      "sha256": "abe2dcd5df531bca61cb58e51891f1ef2533dc0ff1c03564db53080afba9f178",
       "bytes": 5190
     },
     {
