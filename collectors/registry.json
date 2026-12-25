@@ -10,6 +10,15 @@
         "kuro-guide-server",
         "kuro-guide-res-cdn"
       ]
+    },
+    {
+      "id": "tag-resonators",
+      "module": "collectors.tag_resonators",
+      "enabled": true,
+      "description": "Collect Resonator candidate data, stats, and lore from SoraichCore/tag into inbox candidates.",
+      "sources": [
+        "soraichcore-tag"
+      ]
     }
   ]
 }

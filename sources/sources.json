@@ -96,6 +96,18 @@
       "license_note": "Community datamine of game files. Attribute the source, summarise text, and do not redistribute artwork.",
       "status": "active",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "soraichcore-tag",
+      "title": "TAG — SoraichCore/tag Wuthering Waves Character Dataset",
+      "publisher": "SoraichCore",
+      "url": "https://soraichcore.github.io/tag/",
+      "source_type": "community_tool",
+      "default_fact_class": "community_verified",
+      "reliability_note": "Community-maintained static character dataset served through jsDelivr CDN and GitHub. Contains base stats per level/ascension, limited signature weapon associations, role tags, and character lore (introduction, personality, and stories derived from in-game/wiki texts with CC BY-SA attribution). Used for cross-referencing Resonator base stats, lore, and artwork.",
+      "license_note": "Unofficial fan project. Lore text is CC BY-SA from Fandom Wiki; in-game text belongs to Kuro Games. Cite with attribution.",
+      "status": "active",
+      "added_at": "2026-12-25"
     }
   ]
 }
