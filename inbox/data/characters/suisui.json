@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "suisui",
+  "entity_type": "character",
+  "names": {
+    "en": "Suisui"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/suisui.json",
+      "locator": "wuthering-waves/character/suisui.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "dmg-amplification",
+    "glacio-chafe"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Born into a noble family of Mingting, she is the brilliant young director of the Zhaoming Commerce Guild.\nWielding a water fan, she weaves business deals into a grand tapestry of trade. Though she knows no swordplay, her financial mastery stitches together a lasting peace for the world."
+    }
+  },
+  "stats": {
+    "base_hp": 16712.5,
+    "base_atk": 287.5,
+    "base_def": 1099.98
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "firstlight-s-herald",
+      "relation": "signature_weapon"
+    }
+  ]
+}

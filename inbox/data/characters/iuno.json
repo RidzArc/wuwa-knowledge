@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "iuno",
+  "entity_type": "character",
+  "names": {
+    "en": "Iuno"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/iuno.json",
+      "locator": "wuthering-waves/character/iuno.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "support-and-healer",
+    "concerto-efficiency",
+    "resonance-liberation-damage",
+    "heavy-attack-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Iuno is a Priestess and well-known in Septimont for being a prodigy. She is blessed with the infallible ability to see the future by studying how moonlight changes."
+    },
+    "personality": {
+      "en": "A brilliant, strong-willed, compassionate, and independent priestess with a curious mind and a playful side. She is thoughtful and perceptive, yet stubborn when defending her beliefs. Although she initially appears composed and confident in her prophetic abilities, she is deeply troubled by the limitations of fate. Rather than passively accepting the future, she chooses to challenge it, even at tremendous personal cost. Beneath her priestess responsibilities, she is an idealistic young woman who values human freedom, friendship, and the possibility of changing one's destiny."
+    }
+  },
+  "stats": {
+    "base_hp": 10525.0,
+    "base_atk": 450.0,
+    "base_def": 1124.42
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "moongazer-s-sigil",
+      "relation": "signature_weapon"
+    }
+  ]
+}

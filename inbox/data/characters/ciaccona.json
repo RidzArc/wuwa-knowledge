@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "ciaccona",
+  "entity_type": "character",
+  "names": {
+    "en": "Ciaccona"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/ciaccona.json",
+      "locator": "wuthering-waves/character/ciaccona.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "concerto-efficiency",
+    "traction",
+    "aero-erosion"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Ciaccona, the bard of Rinascita, is free-spirited, romantic, sincere, and passionate.\nOn her journey, she sang radiant poems of saints and heroes, weaving tales of people, miracles, turmoil, and suffering—along with the sorrow of death and farewell."
+    }
+  },
+  "stats": {
+    "base_hp": 11612.5,
+    "base_atk": 475.0,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "woodland-aria",
+      "relation": "signature_weapon"
+    }
+  ]
+}

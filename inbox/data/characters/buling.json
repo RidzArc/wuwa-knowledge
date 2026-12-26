@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "buling",
+  "entity_type": "character",
+  "names": {
+    "en": "Buling"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/buling.json",
+      "locator": "wuthering-waves/character/buling.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "electro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "dmg-amplification",
+    "electro-flare"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Buling is a Black Shores Consultant, known as the \"Spiritchaser Taoist,\" who wanders far and wide investigating and sharing the strange and mysterious.\nShe is a master of fortune-telling, feng shui, and other arts of divination.\nTo cover the expenses in her travels, she sells talismans and offers her divination services, which she thinks of as a sort of guidance for those in need."
+    }
+  }
+}

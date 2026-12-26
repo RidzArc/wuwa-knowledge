@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "anna",
+  "entity_type": "character",
+  "names": {
+    "en": "Anna"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/anna.json",
+      "locator": "wuthering-waves/character/anna.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Upcoming)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "n",
+    "o",
+    "d",
+    "a",
+    "t",
+    "a",
+    "y",
+    "e",
+    "t"
+  ]
+}

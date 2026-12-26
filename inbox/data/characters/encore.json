@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "encore",
+  "entity_type": "character",
+  "names": {
+    "en": "Encore"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/encore.json",
+      "locator": "wuthering-waves/character/encore.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-damage-dealer",
+    "basic-attack-damage"
+  ],
+  "stats": {
+    "base_hp": 10512.5,
+    "base_atk": 425.0,
+    "base_def": 1246.64
+  }
+}

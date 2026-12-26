@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "lupa",
+  "entity_type": "character",
+  "names": {
+    "en": "Lupa"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lupa.json",
+      "locator": "wuthering-waves/character/lupa.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "concerto-efficiency",
+    "resonance-liberation-damage",
+    "fusion-dmg-amplification",
+    "basic-attack-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "The star gladiator of Septimont, a warrior with a pure heart, untamed spirit, intense passion, and immense potential.\nShe will relentlessly pursue the things she admires, cherishing each moment that allows her to indulge in competition and self-expression on stage."
+    }
+  },
+  "stats": {
+    "base_hp": 11912.5,
+    "base_atk": 387.5,
+    "base_def": 1185.53
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "wildfire-mark",
+      "relation": "signature_weapon"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "shorekeeper",
+  "entity_type": "character",
+  "names": {
+    "en": "Shorekeeper"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/shorekeeper.json",
+      "locator": "wuthering-waves/character/shorekeeper.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "traction",
+    "dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "The Shorekeeper of the Black Shores, a mysterious divine being governing the essence of aloofness, emerges in response to your summon. Having spent eons in guardianship, the first stirrings of emotion and desire awaken within her heart, fostering a firm determination to connect with the world — and with you."
+    },
+    "personality": {
+      "en": "The enigmatic leader of the Black Shores, known as The Shorekeeper, seems to have been greatly influenced by the dystopian setting of the game. As the head of the organization, The Shorekeeper embraces the moniker \"The Shorekeeper\" wholeheartedly, as it encapsulates her mission and purpose.\n\nThe Shorekeeper exudes a refined elegance, her physical beauty enhanced by the regal aura that surrounds her. She carries herself with grace and poise, her every movement a dance of subtlety and charm. Her fair skin and blue-purple eyes, adorned with a hint of red and blue, add an alluring mystique to her already captivating presence. The Shorekeeper is a picture of elegance and beauty, her countenance a testament to her grace and refinement.\n\nIn a brave and selfless act, Shorekeeper sacrifices herself to ensure that Rover can continue on their journey. With great bravery and courage, she steps forward to protect them, knowing that she may not survive the ordeal. As she makes this sacrifice, a deep sense of determination and resolve seeps through every fiber of her being, filling her with a strength that surpasses her physical bounds.\n\nUnder Rover's guidance, Shorekeeper also became aware that the Black Shores wasn't the sole focus of her duty. As they formed a bond and learned from each other, Shorekeeper came to understand that her dedication and responsibility extended beyond the confines of her position within the organization. Rover's love and support helped her realize that her true purpose was not limited to her role in the Black Shores, but could include other meaningful commitments and connections.\n\nIn a touching moment during a quest, Shorekeeper finally declared her enduring love for Rover and tenderly bid them farewell, expressing her deepest emotions. This heartfelt admission and the impending separation conveyed the depth of Shorekeeper's affection and the profound significance of their bond. As their paths diverged, the words of goodbye lingered in the air, tinged with a bittersweet mix of grief and hope."
+    }
+  },
+  "stats": {
+    "base_hp": 16712.5,
+    "base_atk": 287.5,
+    "base_def": 1099.98
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "stellar-symphony",
+      "relation": "signature_weapon"
+    }
+  ]
+}

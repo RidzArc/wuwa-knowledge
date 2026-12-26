@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "lucilla",
+  "entity_type": "character",
+  "names": {
+    "en": "Lucilla"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/lucilla.json",
+      "locator": "wuthering-waves/character/lucilla.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "echo-skill-damage",
+    "glacio-chafe",
+    "echo-skill-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Lucilla, President of Startorch Academy. An idealist who tackles her matters one step at a time. She quietly watches over her students and strives to create a space where they can chase their dreams freely."
+    }
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "freeze-frame",
+      "relation": "signature_weapon"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "denia",
+  "entity_type": "character",
+  "names": {
+    "en": "Denia"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/denia.json",
+      "locator": "wuthering-waves/character/denia.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "fusion",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "concerto-efficiency",
+    "resonance-liberation-damage",
+    "traction",
+    "fusion-burst",
+    "tune-break-boost",
+    "tune-strain-response"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Denia, a Department of Voidmatters student at Startorch Academy, has a \"gentle\" smile for one and all, and is liable to make witticisms.\nThough a professional slacker, she's a keen observer. The sight of smiling faces around her always warms her heart."
+    }
+  },
+  "stats": {
+    "base_hp": 11025.0,
+    "base_atk": 425.0,
+    "base_def": 1148.87
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "forged-dwarf-star",
+      "relation": "signature_weapon"
+    }
+  ]
+}

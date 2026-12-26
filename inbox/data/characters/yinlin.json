@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "yinlin",
+  "entity_type": "character",
+  "names": {
+    "en": "Yinlin"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yinlin.json",
+      "locator": "wuthering-waves/character/yinlin.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "concerto-efficiency",
+    "resonance-skill-damage",
+    "coordinated-attack",
+    "electro-dmg-amplification",
+    "resonance-liberation-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Previously known as an outstanding Jinzhou Patroller, Yinlin is steady and reliable, yet harbors hidden depths of secrets.\nShe excels at exploiting resources at her disposal to uncover lurking crimes.\nBeneath her aloof and flamboyant exterior, Yinlin possesses a heart of gold, reserved only for those she deems trustworthy."
+    },
+    "personality": {
+      "en": "To be added"
+    }
+  },
+  "stats": {
+    "base_hp": 11000.0,
+    "base_atk": 400.0,
+    "base_def": 1283.31
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "stringmaster",
+      "relation": "signature_weapon"
+    }
+  ]
+}

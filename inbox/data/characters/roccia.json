@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "roccia",
+  "entity_type": "character",
+  "names": {
+    "en": "Roccia"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/roccia.json",
+      "locator": "wuthering-waves/character/roccia.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "concerto-efficiency",
+    "heavy-attack-damage",
+    "traction",
+    "havoc-dmg-amplification",
+    "basic-attack-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Roccia is a gifted improvisational comedian and the First Mate of the Fool's Troupe, known for her mastery of stage props.\nWith a tranquil, composed disposition, she navigates the ship's quarters, perched atop her giant box, meticulously ensuring the Troupe remains orderly and tidy."
+    }
+  },
+  "stats": {
+    "base_hp": 12250.0,
+    "base_atk": 375.0,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "tragicomedy",
+      "relation": "signature_weapon"
+    }
+  ]
+}

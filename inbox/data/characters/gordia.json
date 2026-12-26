@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "gordia",
+  "entity_type": "character",
+  "names": {
+    "en": "Gordia"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/gordia.json",
+      "locator": "wuthering-waves/character/gordia.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Upcoming)"
+    }
+  ],
+  "role_tags": [
+    "n",
+    "o",
+    "d",
+    "a",
+    "t",
+    "a",
+    "y",
+    "e",
+    "t"
+  ]
+}

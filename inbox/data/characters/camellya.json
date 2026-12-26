@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "camellya",
+  "entity_type": "character",
+  "names": {
+    "en": "Camellya"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/camellya.json",
+      "locator": "wuthering-waves/character/camellya.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "concerto-efficiency",
+    "basic-attack-damage"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Bloom Bearer from the Black Shores, Camellya is a laid-back character free from shackles, with her personal aroma of \"danger.\"\nIntrigued by the belief in fate, she wanders the lands of her own accord, following such a chain of scenarios and its vague guidance."
+    },
+    "personality": {
+      "en": "At Camellya's core, she is someone who seeks entertainment and fun for her own amusement. In contrast to her fellow Black Shore members, Camellya views her employment as an obligation and little else. She is a hedonist that has a great joy for finding those she considers \"promising seeds\", and hunts them down to sate her pleasure in battle. She extends this interest in not just recruits the Tethys System considers as candidates, but also civilians and criminals. Being willing to attack them in an attempt to see if they hold the potential to catch her eye, being extremely joyful if they hold promise and laughs at their potential strength when challenging her back. Though if they are lacking in a specific trait, she considers them a lost cause and loses interest through boredom. At the same time, if her expectations are shot when they show fear, she ruthlessly kills them with no regret - although this seems to extend primarily towards criminals she fights.\n\nAs such, for those she does find an interest in, like the Rover, Camellya feels joyful and satisfied at the thought of someone she considers a worthy opponent. Ignoring personal space while at the same time observes from a distance, with Camellya admitting she can only trust the Rover and nobody else, including herself. Becoming joyful when she and the Rover discover that they're always fated to meet. However, this causes Camellya to hold great expectations towards them, where should she defeat the Rover, whom she sees as stronger than her, it produces a mental breakdown that she considers a nightmare until she's snapped out of it.\n\nCamellya also has a great displeasure towards those she deem weak, which includes herself whenever she falls ill to her Overclock symptoms. She is also confused by those such as the Shorekeeper or Jinhsi, who are constantly dedicated towards their duties, feeling they are burdening themselves over such complications. Finding responsibilities and ideals as a false high that are all lies, and that one should live in the present in order to live. With Camellya even describing her actions as nothing more but instincts as animals and plants possess. Even so, despite Camellya's dislike towards any form of responsibility, as all things die in the end, she holds respect towards the Shorekeeper who helped her many times in the past, thus continues her duties as a Bloom Bearer for the Black Shores.\n\nAs Lady Flora, Camellya's past-self, she holds almost the exact same traits as her present-self including her interest in the Rover, considering them a friend, and shadowed them wherever they went. Though while Lady Flora may have similar traits as her present-day self, such as holding a disdain for the weak, and enjoying battle with those who hold promise, Lady Flora is described as being more sentimental by the present Camellya, as Lady Flora was hurt when the Rover decided to erase their memories of everything. Lady Flora also held an attachment to her adopted home, Petalfall Village. While she had seen them as weak crybabies, Lady Flora did her best to save the villagers when they were under threat as a favor for taking her in when she had lost all memories. And despite claiming she didn't care for them after the event, different timeline junctures reveal that depending on the outcome of her former home's fate, Lady Flora's personality could have changed greatly.\n\nAfter the Rover left, realizing she would not get better from her Overclocking symptoms, Lady Flora declared that she'd rather die than becoming a helpless weakling, and feared the idea of gaining the Rover's affection and love from pity in such a state. As such, she chose to seal her own memory to stabilize her health, something her present-day self, Camellya, agrees with and claims that she won't bother searching for Lady Flora's memories unless they reappear naturally."
+    }
+  },
+  "stats": {
+    "base_hp": 10325.0,
+    "base_atk": 450.0,
+    "base_def": 1161.09
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "red-spring",
+      "relation": "signature_weapon"
+    }
+  ]
+}

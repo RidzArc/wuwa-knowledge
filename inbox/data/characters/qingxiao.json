@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "qingxiao",
+  "entity_type": "character",
+  "names": {
+    "en": "Qingxiao"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/qingxiao.json",
+      "locator": "wuthering-waves/character/qingxiao.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "main-damage-dealer",
+    "tune-strain-response"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "A reclusive sword cultivator who holds the nominal title of Xuan Paragon of Xuanfang Hold, and a peerless master of both qin and sword. Aloof and distant, she seems untouched by emotion.\nThe world knows her as the Sword Transcendent. For years beyond counting, she has stood guard over these lands, and the cold light of her blade remains as keen as the day she first drew it."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "glint-of-clouds",
+      "relation": "signature_weapon"
+    }
+  ]
+}

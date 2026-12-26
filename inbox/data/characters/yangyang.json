@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "yangyang",
+  "entity_type": "character",
+  "names": {
+    "en": "Yangyang"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/yangyang.json",
+      "locator": "wuthering-waves/character/yangyang.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "aero",
+  "weapon_type": "sword",
+  "role_tags": [
+    "concerto-efficiency",
+    "traction",
+    "resonance-liberation-regeneration"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Yangyang journeyed far away from home to become an Outrider in Jinzhou.\nInstead of seeking the spotlight, Yangyang chooses to provide comfort through quiet companionship for others.\nAfter enduring hardships and anguish, she has found a clear purpose: to be a beacon of guidance and an aiding presence in a world still in need of healing."
+    },
+    "personality": {
+      "en": "Introduced as a soft-spoken woman of few words, Yangyang is also a gentle and empathetic individual that shows faith in fierce inner strength. Being deeply reliable and higly protective towards Rover, as seen through her Forte she perceives subtle air currents, allowing her to read the emotional states and needs of people around her.\n\nShe is also noticed by her kindness that stays firm and obstinate when protecting others through harsh times."
+    }
+  },
+  "stats": {
+    "base_hp": 10200.0,
+    "base_atk": 250.0,
+    "base_def": 1099.98
+  }
+}

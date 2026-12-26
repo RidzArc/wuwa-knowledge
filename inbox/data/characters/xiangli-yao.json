@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "xiangli-yao",
+  "entity_type": "character",
+  "names": {
+    "en": "Xiangli Yao"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/xiangli-yao.json",
+      "locator": "wuthering-waves/character/xiangli-yao.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-liberation-damage"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Huaxu Academy's Principal Investigator, Xiangli Yao, displays exceptional expertise in various research fields despite his young age.\nHe is a gentle yet rational soul, embracing unique insights and commitment to the research of Automata Mechanics."
+    },
+    "personality": {
+      "en": "To be added"
+    }
+  },
+  "stats": {
+    "base_hp": 10625.0,
+    "base_atk": 425.0,
+    "base_def": 1222.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "verity-s-handle",
+      "relation": "signature_weapon"
+    }
+  ]
+}

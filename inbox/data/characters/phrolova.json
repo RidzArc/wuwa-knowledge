@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "phrolova",
+  "entity_type": "character",
+  "names": {
+    "en": "Phrolova"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/phrolova.json",
+      "locator": "wuthering-waves/character/phrolova.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "havoc",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-skill-damage",
+    "havoc-dmg-amplification",
+    "heavy-attack-dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "The silent and somber Overseer of the Fractsidus, Phrolova carries an endless sadness that envelops everyone around her.\nShe weaves music that bridges the gap between life and death, crafting an ideal world within her heart."
+    },
+    "personality": {
+      "en": "Phrolova is a very melancholic and enigmatic person, whose presence is filled with a pervasive sadness that seems to extend to everyone around her. This utter despair comes from a background of intense suffering, betrayal, and loss, which ultimately drove her to become a Fractsidus member. Her political affiliation with this faction seems to be motivated by a single, driving passion: to somehow reclaim or reawaken a lost past, one from which she is the lone survivor. She is the personification of the conversion of personal tragedy into an incredible and singular ability.\n\nAt her very core is being a conductor, not of an orchestra per se, but of having dominion over the fundamental frequencies of the universe itself. Phrolova's own demise coincided with the awakening as a Resonator, granting her the incredible ability to shape and alter these frequencies, basically conducting the \"symphonies of souls\". With the stroke of an apparently effortless hand, she can shape reality, capable of weaving a new, better world and, with equal facility, summon the forces of destruction. This intrinsic duality, the capability for profound creation and eventual devastation, becomes a defining characteristic. Her overwhelming talent is organically linked to her physical state, yet she demonstrates exceptional self-control, even when trying to push her abilities to the extreme, indicating a very high mental tolerance and a possibility to teach others to wield unstable powers.\n\nPhrolova's very essence is inextricable from mortality and the outside world. The Tacet Discord mutation that is directly caused by her awakening has rendered her ageless, with only the visible difference being the slight hue alteration of her left iris. Her body is endowed with a wondrous ability to regenerate, further attesting to her transcendence from ordinary mortality. Within her, there exists a huge and chaotic universe of frequencies but one that is not harmed by her; instead fluctuating in correspondence with her emotional and mental self. This suggests an inner world as chaotic and as complex as the outside worlds that she governs. She is described as a \"Mutant Resonator\", suggesting a unique and unreplicable path to her abilities.\n\nDespite a serious demeanor, Phrolova possesses a rich internal life philosophically and aesthetically. Her past life as a musician can also be seen in her most valued possessions, a violin and sheet music. The philosophical definition of the reason being torn, and the breaking and rebirth of the notes into a distorted form in the sheet music, allegorically depicts her own destruction and rebirth. The \"exalted cries\" and \"repeated demises\" of the violin are symbols of cycles of death and rebirth, perhaps meaning that she is the one who sorts and bears the death of things. She has her secret obsession of mastering musical phrasing and dynamics skillfully, driving an orchestra to a peak where no one can escape, all in pursuit of the \"perfect form\" of the symphony in her mind. This is testimony to an underlying desire for complete control and perfection, not just in the act of creation, but over reality itself.\n\nHer monologues provide us with more information about her multifaceted personality. She is performative, inviting others to witness a \"wild side\" and become complicit with her \"show\", yet she also carries a rich undertow of nostalgia and longing, as she speaks about the clean, warm sound of a fountain forming the sense of \"meeting an old friend\". Phrolova considers abstract ideals, like the reflected paths of Ferris wheel houses that long to touch but never do, which could represent her own sense of disconnection or a more allegorical commentary on connection. A transient spark of vulnerability shows itself in questioning her own sanity, feeling her thoughts blown away by the wind, implying a mind under constant battle with suffocating internal and external realities.\n\nPhrolova's philosophical outlook is particularly interesting. She views extreme states, even death, not as an absolute end, but as a portal to a \"different kind of rebirth\", to a reign of being greater than mere mortality. This perception is the complete reverse of the common human fear of death and self-preservation tendencies. Her ultimate objective is to learn about the cycle of life by experiencing it over and over again, a relentless pursuit of knowledge of existence. She is deeply sympathetic with Hecate, her called-upon friend, regarding Hecate as her own self from another \"other world\", a guardian of boundaries who perceives all existences. This self-identification supports her status as a liminal creature, one who travels freely across the borders of life and death, and between planes of existence.\n\nIn her relations with others, Phrolova is practical and discerning. She recognizes a relation of mutual usefulness to the Grand Architect, whom she regards as an important point of reference. She is skeptical of unadulterated idealism, and she feels that \"blind will\" without a pragmatic basis is ultimately ephemeral. She despises disordered and unpredictable people, and she likes order and control. Her jealousy of Cartethyia, an offspring of Divinity with a \"whole will\", suggests a want of the ultimate knowledge of being or absolute state of existence, possibly related to her own ongoing search for significance and a \"universal truth\".\n\nEven her tastes in food give slight clues as to her character: that she can accept the \"sour and bitter\" taste of redcurrants suggests a tolerance, even a subdued fondness, for hard or complicated things, having grown \"accustomed to it\". Her half-hearted distaste for death-smoked or roasted flesh, however, betrays a past trauma or an inherent distaste for rot and endings, as opposed to her existential acceptance of death as rebirth."
+    }
+  },
+  "stats": {
+    "base_hp": 10775.0,
+    "base_atk": 437.5,
+    "base_def": 1136.65
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "lethean-elegy",
+      "relation": "signature_weapon"
+    }
+  ]
+}

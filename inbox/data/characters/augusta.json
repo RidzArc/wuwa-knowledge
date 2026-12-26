@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "augusta",
+  "entity_type": "character",
+  "names": {
+    "en": "Augusta"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/augusta.json",
+      "locator": "wuthering-waves/character/augusta.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "broadblade",
+  "role_tags": [
+    "main-damage-dealer",
+    "heavy-attack-damage",
+    "dmg-amplification"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Augusta is the undefeated gladiator in the arena and a fearless leader with a will of iron. She is a mere mortal, but has reached heights of glory attempted by only a few, and her blade speaks her power loud and clear."
+    },
+    "personality": {
+      "en": "An undefeated warrior in battle, Augusta is fearless; this trait makes her a worthy leader of her people. Although an ordinary human, Augusta shows that she can rise to great power through dedication and strength."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "thunderflare-dominion",
+      "relation": "signature_weapon"
+    }
+  ]
+}

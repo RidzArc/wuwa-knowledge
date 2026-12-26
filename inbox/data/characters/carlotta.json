@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "carlotta",
+  "entity_type": "character",
+  "names": {
+    "en": "Carlotta"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/carlotta.json",
+      "locator": "wuthering-waves/character/carlotta.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "glacio",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "main-damage-dealer",
+    "resonance-skill-damage"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Carlotta, the second daughter of the esteemed Montelli family, embodies innate nobility and a refined appreciation for art. Her elegance is matched by her unconventional spirit, unshackled by tradition. To ensure her family’s future, she alternates between dual roles, addressing delicate \"troubles\" behind the scenes."
+    },
+    "personality": {
+      "en": "Carlotta is an independent and ambitious girl, who won't stop until she achieves what she has her sights set on. On the outside, she is mysterious and may seem merciless, but in reality, she is quite kind. The girl is also adaptable, acting and behaving on the accord of her surroundings. Carlotta is a bold strategist, and efficient worker, always calculating and pragmatic before acting. The Montelli's daughter perfectly balances poise and power."
+    }
+  },
+  "stats": {
+    "base_hp": 12450.0,
+    "base_atk": 462.5,
+    "base_def": 1197.76
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "the-last-dance",
+      "relation": "signature_weapon"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "luuk-herssen",
+  "entity_type": "character",
+  "names": {
+    "en": "Luuk Herssen"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/luuk-herssen.json",
+      "locator": "wuthering-waves/character/luuk-herssen.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "spectro",
+  "weapon_type": "gauntlets",
+  "role_tags": [
+    "main-damage-dealer",
+    "basic-attack-damage",
+    "tune-strain-response"
+  ],
+  "profile": {
+    "introduction": {
+      "en": "Luuk Herssen, attending doctor and counselor at Startorch Academy, is warm and friendly.\nHis past is one of blood and lies, but he refuses to be defined by his past, never relenting in his effort to cut open lies to reveal the truth within."
+    }
+  },
+  "stats": {
+    "base_hp": 10300.0,
+    "base_atk": 462.5,
+    "base_def": 1112.2
+  },
+  "related": [
+    {
+      "type": "weapon",
+      "id": "daybreaker-s-spine",
+      "relation": "signature_weapon"
+    }
+  ]
+}

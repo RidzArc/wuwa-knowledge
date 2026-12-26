@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "rebecca",
+  "entity_type": "character",
+  "names": {
+    "en": "Rebecca"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/rebecca.json",
+      "locator": "wuthering-waves/character/rebecca.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 5,
+  "element": "electro",
+  "weapon_type": "pistols",
+  "role_tags": [
+    "concerto-efficiency",
+    "basic-attack-damage",
+    "heavy-attack-dmg-amplification",
+    "tune-break-boost",
+    "hack-response"
+  ],
+  "profile": {
+    "personality": {
+      "en": "Rebecca was a very sharp-tongued young woman, and has a tendency to be extreme and unpredictable. She was often shown going all out in fights, sometimes even laughing manically. Nevertheless, Rebecca is loyal and does everything for the crew of Maine, including supporting newcomer David where she can.\n\nRebecca has feelings for David Martinez, as she mentions that she wasn't okay \"playing just friends,\" and sarcastically comments to Kiwi that perhaps she should change her appearance and attitude to seem more like David's girlfriend Lucy.\n\nDespite her apparent immaturity, she was rather perceptive, being the first to notice when David is beginning to suffer from cyberpsychosis. She also handles her romantic interest in David maturely, never violating his boundaries beyond flirting. Though jealous, she eventually gives up and helps him reunite with Lucy, noting the strength of their bond. She becomes the secondary muscle of the group following Maine and Dorio's passing, demonstrating her extreme skills with firearms and ability to survive in combat despite having relatively little cyberware."
+    }
+  }
+}

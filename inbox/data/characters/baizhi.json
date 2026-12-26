@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "baizhi",
+  "entity_type": "character",
+  "names": {
+    "en": "Baizhi"
+  },
+  "record_status": "draft",
+  "fact_class": "community_verified",
+  "sources": [
+    {
+      "source_id": "soraichcore-tag",
+      "url": "https://cdn.jsdelivr.net/gh/SoraichCore/tag@main/wuthering-waves/character/baizhi.json",
+      "locator": "wuthering-waves/character/baizhi.json",
+      "retrieved_at": "2026-12-26",
+      "note": "Character dataset from TAG (status: Released)"
+    }
+  ],
+  "rarity": 4,
+  "element": "glacio",
+  "weapon_type": "rectifier",
+  "role_tags": [
+    "support-and-healer",
+    "coordinated-attack",
+    "dmg-amplification"
+  ],
+  "stats": {
+    "base_hp": 12812.5,
+    "base_atk": 212.5,
+    "base_def": 1002.2
+  }
+}
